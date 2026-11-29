@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-08.42.04_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-16.29.57_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[AnoZu] Star Detective Precure! S01E43 1080p CR WEB-DL AAC 2.0 H.264` | **853.71 MB** | [🌐 Tosho](https://animetosho.net/view/708418) • [🐱 Nyaa](https://nekobt.to/torrents/15417941231879) |
-| `[SubsPlease] Meitantei Precure! - 43 (1080p) [E1D792E9].mkv` | **859.43 MB** | [🌐 Tosho](https://animetosho.net/view/708420) • [🐱 Nyaa](https://nyaa.si/view/2191543) |
-| `[Erai-raws] Meitantei Precure - 43 [1080p CR WEB-DL AVC AAC][0CF52623]` | **854.20 MB** | [🌐 Tosho](https://animetosho.net/view/708415) • [🐱 Nyaa](https://nekobt.to/torrents/15417916860418) |
-| `[Doomdos] - Taigu Shen Zun - S01E39 [1080p IQ WEB-DL] [Primeval Ove...` | **213.53 MB** | [🌐 Tosho](https://animetosho.net/view/708419) • [🐱 Nyaa](https://nyaa.si/view/2191534) |
-| `[ItaRemuxxer] Isekai Nonbiri Nouka S01E10 [1080p BD-Rip x265] [Sub-...` | **213.22 MB** | [🌐 Tosho](https://animetosho.net/view/708414) • [🐱 Nyaa](https://animetosho.net/view/708414) |
-| `[ItaRemuxxer] Isekai Nonbiri Nouka S01E09 [1080p BD-Rip x265] [Sub-...` | **197.52 MB** | [🌐 Tosho](https://animetosho.net/view/708413) • [🐱 Nyaa](https://animetosho.net/view/708413) |
-| `[ItaRemuxxer] Isekai Nonbiri Nouka S01E08 [1080p BD-Rip x265] [Sub-...` | **205.82 MB** | [🌐 Tosho](https://animetosho.net/view/708412) • [🐱 Nyaa](https://animetosho.net/view/708412) |
-| `[ItaRemuxxer] Isekai Nonbiri Nouka S01E07 [1080p BD-Rip x265] [Sub-...` | **185.42 MB** | [🌐 Tosho](https://animetosho.net/view/708411) • [🐱 Nyaa](https://animetosho.net/view/708411) |
-| `[ItaRemuxxer] Isekai Nonbiri Nouka S01E06 [1080p BD-Rip x265] [Sub-...` | **224.58 MB** | [🌐 Tosho](https://animetosho.net/view/708410) • [🐱 Nyaa](https://animetosho.net/view/708410) |
-| `[SubsNoJutsu] Black Clover - S02E09 (1080p WEB x265 AAC) [CB98D922]` | **592.33 MB** | [🌐 Tosho](https://animetosho.net/view/708408) • [🐱 Nyaa](https://nekobt.to/torrents/15415916915973) |
-| `[T1GGR] Kageki Shojo!! - S01 [Bluray-1080p][AV1][Opus-2.0][EN+JA][D...` | **3436.10 MB** | [🌐 Tosho](https://animetosho.net/view/708406) • [🐱 Nyaa](https://nekobt.to/torrents/15415736861956) |
-| `[Erai-raws] Magical Explorer - 10 [1080p CR WEBRip HEVC AAC][MultiS...` | **482.07 MB** | [🌐 Tosho](https://animetosho.net/view/708407) • [🐱 Nyaa](https://nekobt.to/torrents/15415731502085) |
-| `[FrixySubs] Chainsaw Man - S01 [1080p BD HEVC-10bit FLAC] [Napisy PL]` | **45229.55 MB** | [🌐 Tosho](https://animetosho.net/view/708405) • [🐱 Nyaa](https://nekobt.to/torrents/15415312428292) |
-| `[DKB] Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu - S01E09 ...` | **335.17 MB** | [🌐 Tosho](https://animetosho.net/view/708404) • [🐱 Nyaa](https://nyaa.si/view/2191514) |
-| `[DKB] Ranma ½ (2024) - S03E09 [1080p][HEVC x265 10bit][Dual-Audio][...` | **386.57 MB** | [🌐 Tosho](https://animetosho.net/view/708402) • [🐱 Nyaa](https://nyaa.si/view/2191513) |
+| `[SubsNoJutsu] Shangri-La Frontier - S01E24 (1080p BD x265 OPUS) [EA...` | **659.57 MB** | [🌐 Tosho](https://animetosho.net/view/708476) • [🐱 Nyaa](https://nekobt.to/torrents/15425113796864) |
+| `[Onalrie] Yozakura-san Chi no Daisakusen S02 Part 2 - E08 [1080p WE...` | **194.01 MB** | [🌐 Tosho](https://animetosho.net/view/708475) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2155354) |
+| `[Erai-raws] Ao no Hako Season 2 - 08 [1080p NF WEBRip HEVC EAC3][Mu...` | **578.50 MB** | [🌐 Tosho](https://animetosho.net/view/708474) • [🐱 Nyaa](https://nyaa.si/view/2191631) |
+| `Aoashi S02E06 MULTi AD 1080p CR WEB-DL AAC2.0 x264-Tsundere-Raws (V...` | **1497.24 MB** | [🌐 Tosho](https://animetosho.net/view/708473) • [🐱 Nyaa](https://nekobt.to/torrents/15424941193984) |
+| `[AnoZu] Aoashi S02E09 1080p CR WEB-DL AAC 2.0 H.264` | **1453.96 MB** | [🌐 Tosho](https://animetosho.net/view/708471) • [🐱 Nyaa](https://nekobt.to/torrents/15424896023055) |
+| `[AnoZu] Ace of Diamond S04E21 1080p CR WEB-DL AAC 2.0 H.264` | **959.11 MB** | [🌐 Tosho](https://animetosho.net/view/708468) • [🐱 Nyaa](https://nekobt.to/torrents/15424892629002) |
+| `Aoashi S02E09 SUBFRENCH 1080p CR WEB-DL AAC2.0 x264-Tsundere-Raws (...` | **1432.01 MB** | [🌐 Tosho](https://animetosho.net/view/708469) • [🐱 Nyaa](https://nekobt.to/torrents/15424888340239) |
+| `Ace of the Diamond S04E21 The Makings of an Ace 1080p CR WEB-DL AAC...` | **962.22 MB** | [🌐 Tosho](https://animetosho.net/view/708467) • [🐱 Nyaa](https://nyaa.si/view/2191623) |
+| `[SubsPlease] Ao Ashi S2 - 09 (1080p) [B5E2B3BF].mkv` | **1426.94 MB** | [🌐 Tosho](https://animetosho.net/view/708462) • [🐱 Nyaa](https://nyaa.si/view/2191622) |
+| `[SubsPlease] Ace of Diamond Act II S2 - 21 (1080p) [C7C38D13].mkv` | **961.22 MB** | [🌐 Tosho](https://animetosho.net/view/708463) • [🐱 Nyaa](https://nyaa.si/view/2191621) |
+| `[ToonsHub] Ace of Diamond S04E20 1080p NF WEB-DL AAC2.0 H.264 (Mult...` | **862.39 MB** | [🌐 Tosho](https://animetosho.net/view/708464) • [🐱 Nyaa](https://nekobt.to/torrents/15424865783310) |
+| `Ace of Diamond S04E21 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264-Tsunde...` | **955.53 MB** | [🌐 Tosho](https://animetosho.net/view/708465) • [🐱 Nyaa](https://nekobt.to/torrents/15424857903373) |
+| `[ToonsHub] Aoashi S02E09 1080p NF WEB-DL AAC2.0 H.264 (Multi-Subs)` | **897.65 MB** | [🌐 Tosho](https://animetosho.net/view/708459) • [🐱 Nyaa](https://nekobt.to/torrents/15424841056780) |
+| `[ToonsHub] Aoashi S02E09 1080p CR WEB-DL AAC2.0 H.264 (Multi-Subs)` | **1475.75 MB** | [🌐 Tosho](https://animetosho.net/view/708460) • [🐱 Nyaa](https://nekobt.to/torrents/15424840292619) |
+| `Aoashi S02E09 Premier League Match 13-Tokyo Vans Youth 1080p NF WEB...` | **897.66 MB** | [🌐 Tosho](https://animetosho.net/view/708450) • [🐱 Nyaa](https://nyaa.si/view/2191611) |
 
 ---
 <div align="center">
