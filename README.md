@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-03.43.21_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-08.42.04_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `Tougen Anki S02E01 Let the Training Begin 1080p NF WEB-DL DUAL AAC2...` | **873.46 MB** | [🌐 Tosho](https://animetosho.net/view/708392) • [🐱 Nyaa](https://nyaa.si/view/2191495) |
-| `Magic Repo Man Dumped by My Party Ill Cash In With a Cute Support F...` | **1214.75 MB** | [🌐 Tosho](https://animetosho.net/view/708391) • [🐱 Nyaa](https://nyaa.si/view/2191494) |
-| `Black Clover S02E07 Beyond Tenacity 1080p CR WEB-DL DUAL AAC2.0 H.2...` | **1774.16 MB** | [🌐 Tosho](https://animetosho.net/view/708390) • [🐱 Nyaa](https://nyaa.si/view/2191493) |
-| `[Judas] Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu (Magic ...` | **263.25 MB** | [🌐 Tosho](https://animetosho.net/view/708387) • [🐱 Nyaa](https://nyaa.si/view/2191492) |
-| `A Tale of the Secret Saint S01E10 Lament of Sutherland 1080p CR WEB...` | **906.66 MB** | [🌐 Tosho](https://animetosho.net/view/708388) • [🐱 Nyaa](https://nyaa.si/view/2191491) |
-| `Romelia War Chronicle S01E09 A Story of the Future 1080p CR WEB-DL ...` | **925.65 MB** | [🌐 Tosho](https://animetosho.net/view/708389) • [🐱 Nyaa](https://nyaa.si/view/2191490) |
-| `A Wild Last Boss Appeared S02E10 The Goddess Pawn Appeared 1080p CR...` | **1407.33 MB** | [🌐 Tosho](https://animetosho.net/view/708386) • [🐱 Nyaa](https://nyaa.si/view/2191489) |
-| `Im Looking for a Zombie S01E08 Im Looking For Zomko 1080p CR WEB-DL...` | **1415.06 MB** | [🌐 Tosho](https://animetosho.net/view/708385) • [🐱 Nyaa](https://nyaa.si/view/2191488) |
-| `Magical Explorer S01E10 Undies Dungeon 1080p CR WEB-DL DUAL AAC2.0 ...` | **921.78 MB** | [🌐 Tosho](https://animetosho.net/view/708383) • [🐱 Nyaa](https://nyaa.si/view/2191487) |
-| `HORROR COLLECTOR S01E08 The Road to Despair 1080p CR WEB-DL AAC2.0 ...` | **1022.28 MB** | [🌐 Tosho](https://animetosho.net/view/708384) • [🐱 Nyaa](https://nyaa.si/view/2191486) |
-| `HORROR COLLECTOR S01E06 The Wandering Dog 1080p CR WEB-DL DUAL AAC2...` | **960.63 MB** | [🌐 Tosho](https://animetosho.net/view/708382) • [🐱 Nyaa](https://nyaa.si/view/2191485) |
-| `VERTEX FORCE S01E09 40320 Kilometers Per Hour 1080p CR WEB-DL AAC2....` | **1433.98 MB** | [🌐 Tosho](https://animetosho.net/view/708380) • [🐱 Nyaa](https://nyaa.si/view/2191484) |
-| `The Vermilion Mask S01E08 The Space Between Life and Death 1080p CR...` | **1216.60 MB** | [🌐 Tosho](https://animetosho.net/view/708381) • [🐱 Nyaa](https://nyaa.si/view/2191483) |
-| `[Ironclad] A Wild Last Boss Appeared! - S02E10 (WEB 1080p AV1) | Ya...` | **413.57 MB** | [🌐 Tosho](https://animetosho.net/view/708379) • [🐱 Nyaa](https://nekobt.to/torrents/15412589406732) |
-| `[Erai-raws] Shuiro no Kamen - 08 [1080p CR WEBRip HEVC AAC][MultiSu...` | **598.60 MB** | [🌐 Tosho](https://animetosho.net/view/708378) • [🐱 Nyaa](https://nyaa.si/view/2191481) |
+| `[AnoZu] Star Detective Precure! S01E43 1080p CR WEB-DL AAC 2.0 H.264` | **853.71 MB** | [🌐 Tosho](https://animetosho.net/view/708418) • [🐱 Nyaa](https://nekobt.to/torrents/15417941231879) |
+| `[SubsPlease] Meitantei Precure! - 43 (1080p) [E1D792E9].mkv` | **859.43 MB** | [🌐 Tosho](https://animetosho.net/view/708420) • [🐱 Nyaa](https://nyaa.si/view/2191543) |
+| `[Erai-raws] Meitantei Precure - 43 [1080p CR WEB-DL AVC AAC][0CF52623]` | **854.20 MB** | [🌐 Tosho](https://animetosho.net/view/708415) • [🐱 Nyaa](https://nekobt.to/torrents/15417916860418) |
+| `[Doomdos] - Taigu Shen Zun - S01E39 [1080p IQ WEB-DL] [Primeval Ove...` | **213.53 MB** | [🌐 Tosho](https://animetosho.net/view/708419) • [🐱 Nyaa](https://nyaa.si/view/2191534) |
+| `[ItaRemuxxer] Isekai Nonbiri Nouka S01E10 [1080p BD-Rip x265] [Sub-...` | **213.22 MB** | [🌐 Tosho](https://animetosho.net/view/708414) • [🐱 Nyaa](https://animetosho.net/view/708414) |
+| `[ItaRemuxxer] Isekai Nonbiri Nouka S01E09 [1080p BD-Rip x265] [Sub-...` | **197.52 MB** | [🌐 Tosho](https://animetosho.net/view/708413) • [🐱 Nyaa](https://animetosho.net/view/708413) |
+| `[ItaRemuxxer] Isekai Nonbiri Nouka S01E08 [1080p BD-Rip x265] [Sub-...` | **205.82 MB** | [🌐 Tosho](https://animetosho.net/view/708412) • [🐱 Nyaa](https://animetosho.net/view/708412) |
+| `[ItaRemuxxer] Isekai Nonbiri Nouka S01E07 [1080p BD-Rip x265] [Sub-...` | **185.42 MB** | [🌐 Tosho](https://animetosho.net/view/708411) • [🐱 Nyaa](https://animetosho.net/view/708411) |
+| `[ItaRemuxxer] Isekai Nonbiri Nouka S01E06 [1080p BD-Rip x265] [Sub-...` | **224.58 MB** | [🌐 Tosho](https://animetosho.net/view/708410) • [🐱 Nyaa](https://animetosho.net/view/708410) |
+| `[SubsNoJutsu] Black Clover - S02E09 (1080p WEB x265 AAC) [CB98D922]` | **592.33 MB** | [🌐 Tosho](https://animetosho.net/view/708408) • [🐱 Nyaa](https://nekobt.to/torrents/15415916915973) |
+| `[T1GGR] Kageki Shojo!! - S01 [Bluray-1080p][AV1][Opus-2.0][EN+JA][D...` | **3436.10 MB** | [🌐 Tosho](https://animetosho.net/view/708406) • [🐱 Nyaa](https://nekobt.to/torrents/15415736861956) |
+| `[Erai-raws] Magical Explorer - 10 [1080p CR WEBRip HEVC AAC][MultiS...` | **482.07 MB** | [🌐 Tosho](https://animetosho.net/view/708407) • [🐱 Nyaa](https://nekobt.to/torrents/15415731502085) |
+| `[FrixySubs] Chainsaw Man - S01 [1080p BD HEVC-10bit FLAC] [Napisy PL]` | **45229.55 MB** | [🌐 Tosho](https://animetosho.net/view/708405) • [🐱 Nyaa](https://nekobt.to/torrents/15415312428292) |
+| `[DKB] Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu - S01E09 ...` | **335.17 MB** | [🌐 Tosho](https://animetosho.net/view/708404) • [🐱 Nyaa](https://nyaa.si/view/2191514) |
+| `[DKB] Ranma ½ (2024) - S03E09 [1080p][HEVC x265 10bit][Dual-Audio][...` | **386.57 MB** | [🌐 Tosho](https://animetosho.net/view/708402) • [🐱 Nyaa](https://nyaa.si/view/2191513) |
 
 ---
 <div align="center">
