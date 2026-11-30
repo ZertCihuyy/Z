@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-07.24.47_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-15.50.16_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -27,21 +27,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `Gintama.the.Movie.Yoshiwara.in.Flames.2026.1080p.AMZN.WEB-DL.DDP2.0...` | **4393.22 MB** | [🌐 Tosho](https://animetosho.net/view/708746) • [🐱 Nyaa](https://nyaa.si/view/2192034) |
-| `[Erai-raws] Kanata kara - 09 [1080p CR WEBRip HEVC AAC][MultiSub][B...` | **549.79 MB** | [🌐 Tosho](https://animetosho.net/view/708745) • [🐱 Nyaa](https://nekobt.to/torrents/15438518959109) |
-| `[Erai-raws] HOTEL INHUMANS S02E09 [1080p CR WEBRip HEVC AAC][MultiS...` | **682.98 MB** | [🌐 Tosho](https://animetosho.net/view/708742) • [🐱 Nyaa](https://nekobt.to/torrents/15437255274754) |
-| `[Erai-raws] As a Reincarnated Aristocrat, I'll Use My Appraisal Ski...` | **325.98 MB** | [🌐 Tosho](https://animetosho.net/view/708741) • [🐱 Nyaa](https://nekobt.to/torrents/15436250939396) |
-| `[DKB] Hotel Inhumans - S02E09 [1080p][HEVC x265 10bit][Multi-Subs][...` | **485.41 MB** | [🌐 Tosho](https://animetosho.net/view/708738) • [🐱 Nyaa](https://nyaa.si/view/2191979) |
-| `[Erai-raws] Tank Chair - 09 [1080p AMZN WEBRip HEVC EAC3][MultiSub]...` | **555.76 MB** | [🌐 Tosho](https://animetosho.net/view/708736) • [🐱 Nyaa](https://nekobt.to/torrents/15435566902787) |
-| `[DKB] Tensei Kizoku, Kantei Skill de Nariagaru - S03E10 [1080p][HEV...` | **215.14 MB** | [🌐 Tosho](https://animetosho.net/view/708735) • [🐱 Nyaa](https://nyaa.si/view/2191973) |
-| `[Anime Time] Overgeared - S01E10 [1080p][HEVC 10bit x265][AAC][Dual...` | **665.98 MB** | [🌐 Tosho](https://animetosho.net/view/708734) • [🐱 Nyaa](https://nyaa.si/view/2191967) |
-| `[Judas] Dragon Ball Super - Beerus - S01E08 [1080p][HEVC x265 10bit...` | **445.79 MB** | [🌐 Tosho](https://animetosho.net/view/708732) • [🐱 Nyaa](https://nyaa.si/view/2191964) |
-| `Reborn as a Space Mercenary I Woke Up Piloting the Strongest Starsh...` | **1505.33 MB** | [🌐 Tosho](https://animetosho.net/view/708731) • [🐱 Nyaa](https://nyaa.si/view/2191961) |
-| `[Erai-raws] Dragon Ball Super: Beerus - 08 [1080p CR WEBRip HEVC AA...` | **487.40 MB** | [🌐 Tosho](https://animetosho.net/view/708730) • [🐱 Nyaa](https://nekobt.to/torrents/15434448989195) |
-| `Aoashi S02E06 Teach Me 1080p CR WEB-DL MULTi AAC2.0 H.264-VARYG (Ao...` | **1562.39 MB** | [🌐 Tosho](https://animetosho.net/view/708729) • [🐱 Nyaa](https://nyaa.si/view/2191959) |
-| `Overgeared S01E10 Perfect Metal 1080p CR WEB-DL MULTi AAC2.0 H.264-...` | **1505.36 MB** | [🌐 Tosho](https://animetosho.net/view/708728) • [🐱 Nyaa](https://nyaa.si/view/2191958) |
-| `[Ironclad] I'm Dating a Dark Summoner - S01E09 (WEB 1080p AV1) | Da...` | **182.69 MB** | [🌐 Tosho](https://animetosho.net/view/708727) • [🐱 Nyaa](https://nekobt.to/torrents/15434277469193) |
-| `[DKB] Tempal: Item no Chikara - S01E10 [1080p][HEVC x265 10bit][Mul...` | **440.87 MB** | [🌐 Tosho](https://animetosho.net/view/708715) • [🐱 Nyaa](https://nyaa.si/view/2191950) |
+| `[Onalrie] Meitantei Precure - S01E43 [1080p WEBRip AV1]` | **484.34 MB** | [🌐 Tosho](https://animetosho.net/view/708770) • [🐱 Nyaa](https://onalrie.app/torrent/547151e4-54fb-4c8b-b3f7-8d51e33b19e9) |
+| `[Mira] Goodbye, Lara - Season 1 - (BD 1080p Opus AV1) | Sayonara Lara` | **10454.40 MB** | [🌐 Tosho](https://animetosho.net/view/708768) • [🐱 Nyaa](https://nyaa.si/view/2192106) |
+| `[Mira] Goodbye, Lara - Season 1 - (BD 1080p FLAC x265) | Sayonara Lara` | **37562.81 MB** | [🌐 Tosho](https://animetosho.net/view/708769) • [🐱 Nyaa](https://nyaa.si/view/2192105) |
+| `[ToonsHub] The Square (2026) 1080p NF WEB-DL DDP5.1 H.264` | **2885.62 MB** | [🌐 Tosho](https://animetosho.net/view/708767) • [🐱 Nyaa](https://nekobt.to/torrents/15443373511435) |
+| `[Headpatter] I Parry Everything Season 1 (BD 1080p HEVC 10-bit Opus...` | **13538.15 MB** | [🌐 Tosho](https://animetosho.net/view/708766) • [🐱 Nyaa](https://nekobt.to/torrents/15442804373761) |
+| `[Headpatter] RWBY: Ice Queendom Season 1 (BD 1080p HEVC 10-bit Opus...` | **11288.42 MB** | [🌐 Tosho](https://animetosho.net/view/708765) • [🐱 Nyaa](https://nekobt.to/torrents/15442616052743) |
+| `[Headpatter] Brave Express Might Gaine Season 1 (BD 1080p x264 8-bi...` | **94961.67 MB** | [🌐 Tosho](https://animetosho.net/view/708764) • [🐱 Nyaa](https://nekobt.to/torrents/15442436482050) |
+| `[ILikeTrains] TETSURYO! Meet With Tetsudou Musume - S01E06 1080p WE...` | **923.83 MB** | [🌐 Tosho](https://animetosho.net/view/708763) • [🐱 Nyaa](https://nekobt.to/torrents/15442152160006) |
+| `[Headpatter] The World Ends with You: The Animation Season 1 (BD 10...` | **46293.67 MB** | [🌐 Tosho](https://animetosho.net/view/708762) • [🐱 Nyaa](https://nekobt.to/torrents/15441970634501) |
+| `[ToonsHub] A Record of Mortals Journey to Immortality S08E26 1080p ...` | **629.09 MB** | [🌐 Tosho](https://animetosho.net/view/708761) • [🐱 Nyaa](https://nekobt.to/torrents/15441624657162) |
+| `[Doomdos] - Fanren Xiu Xian Zhuan - S05E202 [1080p BILIBILI INTERNA...` | **620.87 MB** | [🌐 Tosho](https://animetosho.net/view/708760) • [🐱 Nyaa](https://nyaa.si/view/2192088) |
+| `[ToonsHub] Pandorobo S01E09 1080p AMZN WEB-DL DDP2.0 H.264` | **380.72 MB** | [🌐 Tosho](https://animetosho.net/view/708759) • [🐱 Nyaa](https://nekobt.to/torrents/15441436558089) |
+| `[DKB] Dragon Ball Super: Beerus - S01E08 [1080p][HEVC x265 10bit][M...` | **590.47 MB** | [🌐 Tosho](https://animetosho.net/view/708757) • [🐱 Nyaa](https://nyaa.si/view/2192080) |
+| `[DKB] Dark Summoner to Dekiteiru - S01E09 [1080p][HEVC x265 10bit][...` | **177.69 MB** | [🌐 Tosho](https://animetosho.net/view/708756) • [🐱 Nyaa](https://nyaa.si/view/2192079) |
+| `[High10MayDie] Yuru Camp△ (BD Remux 1080p H264 FLAC) | Laid-Back Ca...` | **81687.10 MB** | [🌐 Tosho](https://animetosho.net/view/708755) • [🐱 Nyaa](https://nekobt.to/torrents/15440608985600) |
 
 ---
 <div align="center">
