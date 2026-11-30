@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-15.50.16_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-04.57.29_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -9,39 +9,40 @@
 
 ---
 
-### 📅 Jadwal Rilis Hari Ini: **Senin**
+### 📅 Jadwal Rilis Hari Ini: **Selasa**
 | Poster | Jam (WIB) | Judul Anime | Genre |
 | :---: | :---: | --- | --- |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218217-crIGlnQDg0bJ.png" width="45" style="border-radius: 4px;"> | `01.00` | **[JK Dark Summoner to Deki......Dei Nai!?](https://anilist.co/anime/218217)** | *Comedy, Ecchi, Fantasy, Romance* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137653-1wHbCVvABGOr.png" width="45" style="border-radius: 4px;"> | `09.00` | **[Xian Ni](https://anilist.co/anime/137653)** | *Action, Adventure, Drama, Fantasy* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png" width="45" style="border-radius: 4px;"> | `09.00` | **[Yuusanchi! from Yuuhachi](https://anilist.co/anime/214593)** | *Comedy, Slice of Life* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188753-Rkuiizca4QFD.png" width="45" style="border-radius: 4px;"> | `10.00` | **[Gekkan! Nanmono Anime](https://anilist.co/anime/188753)** | *Comedy, Slice of Life* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218532-I1GCprJrJ5sm.png" width="45" style="border-radius: 4px;"> | `10.00` | **[Maomao no Hitorigoto 3rd Season](https://anilist.co/anime/218532)** | *Comedy* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218938-i29Q90gbQcZQ.png" width="45" style="border-radius: 4px;"> | `16.00` | **[Hotaru no Yomeiri: Choitashi](https://anilist.co/anime/218938)** | *Comedy, Romance* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg" width="45" style="border-radius: 4px;"> | `19.30` | **[Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.](https://anilist.co/anime/207191)** | *Fantasy, Romance* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg" width="45" style="border-radius: 4px;"> | `20.00` | **[Tensei Goblin Dakedo Shitsumon Aru?](https://anilist.co/anime/209219)** | *Action, Adventure, Comedy, Drama, Fantasy, Romance* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b220237-tZymLbI9fNBK.jpg" width="45" style="border-radius: 4px;"> | `21.00` | **[Evergreen](https://anilist.co/anime/220237)** | *-* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213188-zwmmMVqqUjh8.png" width="45" style="border-radius: 4px;"> | `09.00` | **[Jueshi Zhan Hun 2](https://anilist.co/anime/213188)** | *Action, Adventure, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png" width="45" style="border-radius: 4px;"> | `19.25` | **[Kyouran Reijou Nia Liston](https://anilist.co/anime/206949)** | *Action, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg" width="45" style="border-radius: 4px;"> | `20.00` | **[Shiotaiou no Satou-san ga Ore ni dake Amai](https://anilist.co/anime/209502)** | *Comedy, Romance* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200294-E6KIgkFaJOfG.jpg" width="45" style="border-radius: 4px;"> | `21.00` | **[Choujun! Choujou Senpai](https://anilist.co/anime/200294)** | *Comedy, Slice of Life* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187990-tNyQPmr9TkYi.png" width="45" style="border-radius: 4px;"> | `21.00` | **[Battle Spirits [Re] Zekkai no Kuu](https://anilist.co/anime/187990)** | *Action, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198727-BL0JTpg0G8tq.jpg" width="45" style="border-radius: 4px;"> | `21.00` | **[Chitose-kun wa Ramune Bin no Naka Part 2](https://anilist.co/anime/198727)** | *Comedy, Romance* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187316-jucYCojVTjSY.jpg" width="45" style="border-radius: 4px;"> | `21.30` | **[Gensou Suikoden](https://anilist.co/anime/187316)** | *Action, Adventure, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png" width="45" style="border-radius: 4px;"> | `22.00` | **[Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?](https://anilist.co/anime/207329)** | *Adventure, Comedy, Fantasy, Slice of Life* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207809-cpS7CAyjN7iP.jpg" width="45" style="border-radius: 4px;"> | `23.35` | **[Sora wa Akai Kawa no Hotori](https://anilist.co/anime/207809)** | *Action, Adventure, Drama, Fantasy, Romance* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx179876-Wg62CAzp5WQ1.jpg" width="45" style="border-radius: 4px;"> | `23.45` | **[DARK MACHINE: The Animation](https://anilist.co/anime/179876)** | *Mecha, Sci-Fi* |
 
 ### 📥 Rilisan Terbaru (1080p)
 > *Otomatis dipindai dari database Animetosho XYZ & Nyaa.*
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Onalrie] Meitantei Precure - S01E43 [1080p WEBRip AV1]` | **484.34 MB** | [🌐 Tosho](https://animetosho.net/view/708770) • [🐱 Nyaa](https://onalrie.app/torrent/547151e4-54fb-4c8b-b3f7-8d51e33b19e9) |
-| `[Mira] Goodbye, Lara - Season 1 - (BD 1080p Opus AV1) | Sayonara Lara` | **10454.40 MB** | [🌐 Tosho](https://animetosho.net/view/708768) • [🐱 Nyaa](https://nyaa.si/view/2192106) |
-| `[Mira] Goodbye, Lara - Season 1 - (BD 1080p FLAC x265) | Sayonara Lara` | **37562.81 MB** | [🌐 Tosho](https://animetosho.net/view/708769) • [🐱 Nyaa](https://nyaa.si/view/2192105) |
-| `[ToonsHub] The Square (2026) 1080p NF WEB-DL DDP5.1 H.264` | **2885.62 MB** | [🌐 Tosho](https://animetosho.net/view/708767) • [🐱 Nyaa](https://nekobt.to/torrents/15443373511435) |
-| `[Headpatter] I Parry Everything Season 1 (BD 1080p HEVC 10-bit Opus...` | **13538.15 MB** | [🌐 Tosho](https://animetosho.net/view/708766) • [🐱 Nyaa](https://nekobt.to/torrents/15442804373761) |
-| `[Headpatter] RWBY: Ice Queendom Season 1 (BD 1080p HEVC 10-bit Opus...` | **11288.42 MB** | [🌐 Tosho](https://animetosho.net/view/708765) • [🐱 Nyaa](https://nekobt.to/torrents/15442616052743) |
-| `[Headpatter] Brave Express Might Gaine Season 1 (BD 1080p x264 8-bi...` | **94961.67 MB** | [🌐 Tosho](https://animetosho.net/view/708764) • [🐱 Nyaa](https://nekobt.to/torrents/15442436482050) |
-| `[ILikeTrains] TETSURYO! Meet With Tetsudou Musume - S01E06 1080p WE...` | **923.83 MB** | [🌐 Tosho](https://animetosho.net/view/708763) • [🐱 Nyaa](https://nekobt.to/torrents/15442152160006) |
-| `[Headpatter] The World Ends with You: The Animation Season 1 (BD 10...` | **46293.67 MB** | [🌐 Tosho](https://animetosho.net/view/708762) • [🐱 Nyaa](https://nekobt.to/torrents/15441970634501) |
-| `[ToonsHub] A Record of Mortals Journey to Immortality S08E26 1080p ...` | **629.09 MB** | [🌐 Tosho](https://animetosho.net/view/708761) • [🐱 Nyaa](https://nekobt.to/torrents/15441624657162) |
-| `[Doomdos] - Fanren Xiu Xian Zhuan - S05E202 [1080p BILIBILI INTERNA...` | **620.87 MB** | [🌐 Tosho](https://animetosho.net/view/708760) • [🐱 Nyaa](https://nyaa.si/view/2192088) |
-| `[ToonsHub] Pandorobo S01E09 1080p AMZN WEB-DL DDP2.0 H.264` | **380.72 MB** | [🌐 Tosho](https://animetosho.net/view/708759) • [🐱 Nyaa](https://nekobt.to/torrents/15441436558089) |
-| `[DKB] Dragon Ball Super: Beerus - S01E08 [1080p][HEVC x265 10bit][M...` | **590.47 MB** | [🌐 Tosho](https://animetosho.net/view/708757) • [🐱 Nyaa](https://nyaa.si/view/2192080) |
-| `[DKB] Dark Summoner to Dekiteiru - S01E09 [1080p][HEVC x265 10bit][...` | **177.69 MB** | [🌐 Tosho](https://animetosho.net/view/708756) • [🐱 Nyaa](https://nyaa.si/view/2192079) |
-| `[High10MayDie] Yuru Camp△ (BD Remux 1080p H264 FLAC) | Laid-Back Ca...` | **81687.10 MB** | [🌐 Tosho](https://animetosho.net/view/708755) • [🐱 Nyaa](https://nekobt.to/torrents/15440608985600) |
+| `[Sylvar] Call of the Night Season 2 (BD 1080p HEVC 10-bit Opus) [Du...` | **34844.99 MB** | [🌐 Tosho](https://animetosho.net/view/708853) • [🐱 Nyaa](https://nyaa.si/view/2192284) |
+| `[High10MayDie] Tamako Market - S00E01-E03 -  Tamako Market - Dela's...` | **2958.41 MB** | [🌐 Tosho](https://animetosho.net/view/708852) • [🐱 Nyaa](https://nekobt.to/torrents/15458262637839) |
+| `[SubsNoJutsu] Aoashi - S02E09 (1080p WEBRip x265 AAC) [6F6156BB]` | **424.75 MB** | [🌐 Tosho](https://animetosho.net/view/708849) • [🐱 Nyaa](https://nekobt.to/torrents/15456688475406) |
+| `[ToonsHub] Yuusanchi from Yuuhachi S01E15-E16 1080p ADN WEB-DL AAC2...` | **53.46 MB** | [🌐 Tosho](https://animetosho.net/view/708848) • [🐱 Nyaa](https://nekobt.to/torrents/15456315776271) |
+| `[Judas] Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu ...` | **200.81 MB** | [🌐 Tosho](https://animetosho.net/view/708847) • [🐱 Nyaa](https://nyaa.si/view/2192244) |
+| `[ToonsHub] BLEACH Thousand-Year Blood War S01E41-E50 1080p CR WEB-D...` | **14684.21 MB** | [🌐 Tosho](https://animetosho.net/view/708846) • [🐱 Nyaa](https://nekobt.to/torrents/15456126094605) |
+| `[ToonsHub] MAGICAL GIRL RAISING PROJECT restart S01E09 1080p OV WEB...` | **311.08 MB** | [🌐 Tosho](https://animetosho.net/view/708845) • [🐱 Nyaa](https://nekobt.to/torrents/15455975175168) |
+| `[Doomdos] - Magical Girl Raising Project Restart - S01E09 [1080p OV...` | **311.59 MB** | [🌐 Tosho](https://animetosho.net/view/708844) • [🐱 Nyaa](https://nyaa.si/view/2192238) |
+| `[DKB] Tensei Goblin dakedo Shitsumon Aru? - S01E09 [1080p][HEVC x26...` | **327.62 MB** | [🌐 Tosho](https://animetosho.net/view/708843) • [🐱 Nyaa](https://nyaa.si/view/2192226) |
+| `[ZoroSenpai] Mumei no Jinsei 2025 [BD 1080p AVC EAC3 5.1]` | **3976.98 MB** | [🌐 Tosho](https://animetosho.net/view/708842) • [🐱 Nyaa](https://nyaa.si/view/2192224) |
+| `[Knight-Subs] Bleach Thousand-Year Blood War - E50 - Death & Strawb...` | **1435.88 MB** | [🌐 Tosho](https://animetosho.net/view/708840) • [🐱 Nyaa](https://nekobt.to/torrents/15454815315724) |
+| `[SonicMaster] Jujutsu Kaisen Season 3 (BD 1080p HEVC) [Multi-Audio]...` | **75510.02 MB** | [🌐 Tosho](https://animetosho.net/view/708839) • [🐱 Nyaa](https://nyaa.si/view/2192222) |
+| `[ToonsHub] Reborn as a Space Mercenary I Woke Up Piloting the Stron...` | **1567.54 MB** | [🌐 Tosho](https://animetosho.net/view/708838) • [🐱 Nyaa](https://nekobt.to/torrents/15454516015876) |
+| `BLEACH.Thousand.Year.Blood.War.S04E10.DEATH.and.STRAWBERRY.1080p.HU...` | **859.72 MB** | [🌐 Tosho](https://animetosho.net/view/708837) • [🐱 Nyaa](https://nyaa.si/view/2192219) |
+| `[ToonsHub] BLEACH Thousand-Year Blood War S01E50 1080p DSNP WEB-DL ...` | **950.81 MB** | [🌐 Tosho](https://animetosho.net/view/708836) • [🐱 Nyaa](https://nekobt.to/torrents/15454271317517) |
 
 ---
 <div align="center">
