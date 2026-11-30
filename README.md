@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-01.11.59_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-07.24.47_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -27,21 +27,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Ironclad] TANK CHAIR - S01E09 [WEB.1080p.AV1] | TANK CHAIR (Multi-...` | **631.71 MB** | [🌐 Tosho](https://animetosho.net/view/708680) • [🐱 Nyaa](https://nyaa.si/view/2191926) |
-| `[Onalrie] Tank Chair - S01E09 [1080p WEBRip AV1]` | **428.03 MB** | [🌐 Tosho](https://animetosho.net/view/708677) • [🐱 Nyaa](https://onalrie.app/torrent/e188f0bc-ca87-450e-af23-9281e1232d9d) |
-| `[ASW] Dragon Ball Super - Beerus - 08 [1080p HEVC x265 10Bit][AAC]` | **499.93 MB** | [🌐 Tosho](https://animetosho.net/view/708676) • [🐱 Nyaa](https://nyaa.si/view/2191921) |
-| `[Onalrie] Dragon Ball Super Beerus - S01E08 [1080p WEBRip AV1]` | **422.18 MB** | [🌐 Tosho](https://animetosho.net/view/708675) • [🐱 Nyaa](https://onalrie.app/torrent/aa91dccf-930b-459e-9381-43ff623ffa6b) |
-| `[Judas] Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku (Ful...` | **262.76 MB** | [🌐 Tosho](https://animetosho.net/view/708674) • [🐱 Nyaa](https://nyaa.si/view/2191919) |
-| `[ASW] Kanata kara - 09 [1080p HEVC x265 10Bit][AAC]` | **295.75 MB** | [🌐 Tosho](https://animetosho.net/view/708673) • [🐱 Nyaa](https://nyaa.si/view/2191918) |
-| `[Onalrie] Hotel Inhumans - S02E09 [1080p WEBRip AV1]` | **261.91 MB** | [🌐 Tosho](https://animetosho.net/view/708670) • [🐱 Nyaa](https://onalrie.app/torrent/96ecdb8f-720a-4ac0-9e2b-b2aa7dff38b8) |
-| `[Erai-raws] Dragon Ball Super: Beerus - 08 [1080p CR WEB-DL AVC AAC...` | **926.73 MB** | [🌐 Tosho](https://animetosho.net/view/708671) • [🐱 Nyaa](https://nyaa.si/view/2191915) |
-| `[Erai-raws] Tank Chair - 09 [1080p AMZN WEB-DL AVC EAC3][MultiSub][...` | **1119.44 MB** | [🌐 Tosho](https://animetosho.net/view/708668) • [🐱 Nyaa](https://nyaa.si/view/2191910) |
-| `[Headpatter] Rosario + Vampire Season 2 (BD 1080p x264 8-bit Opus) ...` | **17497.00 MB** | [🌐 Tosho](https://animetosho.net/view/708661) • [🐱 Nyaa](https://nyaa.si/view/2191906) |
-| `[Headpatter] Yowamushi Pedal Season 4 (BD 1080p x264 8-bit Opus) | ...` | **48544.18 MB** | [🌐 Tosho](https://animetosho.net/view/708662) • [🐱 Nyaa](https://nyaa.si/view/2191905) |
-| `[Erai-raws] Dragon Ball Super: Beerus - 08 [1080p CR WEB-DL AVC AAC...` | **926.40 MB** | [🌐 Tosho](https://animetosho.net/view/708665) • [🐱 Nyaa](https://nyaa.si/view/2191901) |
-| `[Onalrie] Dark Summoner to Dekiteiru - S01E09 [1080p WEBRip AV1]` | **100.25 MB** | [🌐 Tosho](https://animetosho.net/view/708660) • [🐱 Nyaa](https://onalrie.app/torrent/29780d69-ca7f-4732-a9cd-1c80aac86fae) |
-| `[ASW] Tempal - Item no Chikara - 10 [1080p HEVC x265 10Bit][AAC]` | **354.60 MB** | [🌐 Tosho](https://animetosho.net/view/708659) • [🐱 Nyaa](https://nyaa.si/view/2191895) |
-| `[FSP] Douluo Dalu II - Soul Land 2 - 181 [1080p]` | **599.90 MB** | [🌐 Tosho](https://animetosho.net/view/708656) • [🐱 Nyaa](https://nyaa.si/view/2191894) |
+| `Gintama.the.Movie.Yoshiwara.in.Flames.2026.1080p.AMZN.WEB-DL.DDP2.0...` | **4393.22 MB** | [🌐 Tosho](https://animetosho.net/view/708746) • [🐱 Nyaa](https://nyaa.si/view/2192034) |
+| `[Erai-raws] Kanata kara - 09 [1080p CR WEBRip HEVC AAC][MultiSub][B...` | **549.79 MB** | [🌐 Tosho](https://animetosho.net/view/708745) • [🐱 Nyaa](https://nekobt.to/torrents/15438518959109) |
+| `[Erai-raws] HOTEL INHUMANS S02E09 [1080p CR WEBRip HEVC AAC][MultiS...` | **682.98 MB** | [🌐 Tosho](https://animetosho.net/view/708742) • [🐱 Nyaa](https://nekobt.to/torrents/15437255274754) |
+| `[Erai-raws] As a Reincarnated Aristocrat, I'll Use My Appraisal Ski...` | **325.98 MB** | [🌐 Tosho](https://animetosho.net/view/708741) • [🐱 Nyaa](https://nekobt.to/torrents/15436250939396) |
+| `[DKB] Hotel Inhumans - S02E09 [1080p][HEVC x265 10bit][Multi-Subs][...` | **485.41 MB** | [🌐 Tosho](https://animetosho.net/view/708738) • [🐱 Nyaa](https://nyaa.si/view/2191979) |
+| `[Erai-raws] Tank Chair - 09 [1080p AMZN WEBRip HEVC EAC3][MultiSub]...` | **555.76 MB** | [🌐 Tosho](https://animetosho.net/view/708736) • [🐱 Nyaa](https://nekobt.to/torrents/15435566902787) |
+| `[DKB] Tensei Kizoku, Kantei Skill de Nariagaru - S03E10 [1080p][HEV...` | **215.14 MB** | [🌐 Tosho](https://animetosho.net/view/708735) • [🐱 Nyaa](https://nyaa.si/view/2191973) |
+| `[Anime Time] Overgeared - S01E10 [1080p][HEVC 10bit x265][AAC][Dual...` | **665.98 MB** | [🌐 Tosho](https://animetosho.net/view/708734) • [🐱 Nyaa](https://nyaa.si/view/2191967) |
+| `[Judas] Dragon Ball Super - Beerus - S01E08 [1080p][HEVC x265 10bit...` | **445.79 MB** | [🌐 Tosho](https://animetosho.net/view/708732) • [🐱 Nyaa](https://nyaa.si/view/2191964) |
+| `Reborn as a Space Mercenary I Woke Up Piloting the Strongest Starsh...` | **1505.33 MB** | [🌐 Tosho](https://animetosho.net/view/708731) • [🐱 Nyaa](https://nyaa.si/view/2191961) |
+| `[Erai-raws] Dragon Ball Super: Beerus - 08 [1080p CR WEBRip HEVC AA...` | **487.40 MB** | [🌐 Tosho](https://animetosho.net/view/708730) • [🐱 Nyaa](https://nekobt.to/torrents/15434448989195) |
+| `Aoashi S02E06 Teach Me 1080p CR WEB-DL MULTi AAC2.0 H.264-VARYG (Ao...` | **1562.39 MB** | [🌐 Tosho](https://animetosho.net/view/708729) • [🐱 Nyaa](https://nyaa.si/view/2191959) |
+| `Overgeared S01E10 Perfect Metal 1080p CR WEB-DL MULTi AAC2.0 H.264-...` | **1505.36 MB** | [🌐 Tosho](https://animetosho.net/view/708728) • [🐱 Nyaa](https://nyaa.si/view/2191958) |
+| `[Ironclad] I'm Dating a Dark Summoner - S01E09 (WEB 1080p AV1) | Da...` | **182.69 MB** | [🌐 Tosho](https://animetosho.net/view/708727) • [🐱 Nyaa](https://nekobt.to/torrents/15434277469193) |
+| `[DKB] Tempal: Item no Chikara - S01E10 [1080p][HEVC x265 10bit][Mul...` | **440.87 MB** | [🌐 Tosho](https://animetosho.net/view/708715) • [🐱 Nyaa](https://nyaa.si/view/2191950) |
 
 ---
 <div align="center">
