@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-04.57.29_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-17.29.12_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -28,21 +28,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[SubsNoJutsu] Shangri-La Frontier - S02E01 (1080p BD x265 OPUS) [DE...` | **633.70 MB** | [🌐 Tosho](https://animetosho.net/view/708870) • [🐱 Nyaa](https://nekobt.to/torrents/15470230198023) |
+| `[FrixySubs] Tokyo Revengers - S04E09 [1080p DSNP WEB-DL H.264 AAC] ...` | **818.62 MB** | [🌐 Tosho](https://animetosho.net/view/708869) • [🐱 Nyaa](https://nekobt.to/torrents/15470098617615) |
+| `[FrixySubs] Tokyo Revengers - S04E08 [1080p DSNP WEB-DL H.264 AAC] ...` | **778.82 MB** | [🌐 Tosho](https://animetosho.net/view/708868) • [🐱 Nyaa](https://nekobt.to/torrents/15469468881934) |
+| `Futsutsuka.na.Akujo.de.wa.Gozaimasu.ga.Suuguu.Chouso.Torikae.Den.20...` | **1861.70 MB** | [🌐 Tosho](https://animetosho.net/view/708867) • [🐱 Nyaa](https://nyaa.si/view/2192336) |
+| `[Kekkan] Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu...` | **589.04 MB** | [🌐 Tosho](https://animetosho.net/view/708866) • [🐱 Nyaa](https://nekobt.to/torrents/15469061780736) |
+| `[ToonsHub] Welsh and Shedar S01 1080p NF WEB-DL DUAL AAC2.0 H.264 (...` | **9901.61 MB** | [🌐 Tosho](https://animetosho.net/view/708865) • [🐱 Nyaa](https://nekobt.to/torrents/15468843791620) |
+| `[ToonsHub] Magical Girl Raising Project Restart S01E09 1080p AMZN W...` | **1197.75 MB** | [🌐 Tosho](https://animetosho.net/view/708864) • [🐱 Nyaa](https://nekobt.to/torrents/15467221431812) |
+| `[Seigyoku] Mahou no Shimai LuluttoLilly - 21 (WEB 1080p H264 E-AC3)...` | **570.79 MB** | [🌐 Tosho](https://animetosho.net/view/708860) • [🐱 Nyaa](https://nekobt.to/torrents/15464678910989) |
+| `[URD] Youjo Senki: Movie (Saga of Tanya the Evil: The Movie) (2019)...` | **1096.10 MB** | [🌐 Tosho](https://animetosho.net/view/708861) • [🐱 Nyaa](https://nyaa.si/view/2192313) |
+| `[URD] Youjo Senki (Saga of Tanya the Evil) S00E17 - Operation Deser...` | **215.31 MB** | [🌐 Tosho](https://animetosho.net/view/708859) • [🐱 Nyaa](https://nyaa.si/view/2192312) |
+| `[Judas] Tensei Goblin dakedo Shitsumon Aru? (So What's Wrong with G...` | **291.45 MB** | [🌐 Tosho](https://animetosho.net/view/708856) • [🐱 Nyaa](https://nyaa.si/view/2192289) |
+| `[BlackRabbit] Rosario + Vampire (2008) - S02 v2 [Bluray-1080p][Opus...` | **5497.44 MB** | [🌐 Tosho](https://animetosho.net/view/708855) • [🐱 Nyaa](https://nekobt.to/torrents/15459004563466) |
+| `[BlackRabbit] Rosario + Vampire (2008) - S01 v2 [Bluray-1080p][Opus...` | **5429.81 MB** | [🌐 Tosho](https://animetosho.net/view/708854) • [🐱 Nyaa](https://nekobt.to/torrents/15458980445195) |
 | `[Sylvar] Call of the Night Season 2 (BD 1080p HEVC 10-bit Opus) [Du...` | **34844.99 MB** | [🌐 Tosho](https://animetosho.net/view/708853) • [🐱 Nyaa](https://nyaa.si/view/2192284) |
 | `[High10MayDie] Tamako Market - S00E01-E03 -  Tamako Market - Dela's...` | **2958.41 MB** | [🌐 Tosho](https://animetosho.net/view/708852) • [🐱 Nyaa](https://nekobt.to/torrents/15458262637839) |
-| `[SubsNoJutsu] Aoashi - S02E09 (1080p WEBRip x265 AAC) [6F6156BB]` | **424.75 MB** | [🌐 Tosho](https://animetosho.net/view/708849) • [🐱 Nyaa](https://nekobt.to/torrents/15456688475406) |
-| `[ToonsHub] Yuusanchi from Yuuhachi S01E15-E16 1080p ADN WEB-DL AAC2...` | **53.46 MB** | [🌐 Tosho](https://animetosho.net/view/708848) • [🐱 Nyaa](https://nekobt.to/torrents/15456315776271) |
-| `[Judas] Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu ...` | **200.81 MB** | [🌐 Tosho](https://animetosho.net/view/708847) • [🐱 Nyaa](https://nyaa.si/view/2192244) |
-| `[ToonsHub] BLEACH Thousand-Year Blood War S01E41-E50 1080p CR WEB-D...` | **14684.21 MB** | [🌐 Tosho](https://animetosho.net/view/708846) • [🐱 Nyaa](https://nekobt.to/torrents/15456126094605) |
-| `[ToonsHub] MAGICAL GIRL RAISING PROJECT restart S01E09 1080p OV WEB...` | **311.08 MB** | [🌐 Tosho](https://animetosho.net/view/708845) • [🐱 Nyaa](https://nekobt.to/torrents/15455975175168) |
-| `[Doomdos] - Magical Girl Raising Project Restart - S01E09 [1080p OV...` | **311.59 MB** | [🌐 Tosho](https://animetosho.net/view/708844) • [🐱 Nyaa](https://nyaa.si/view/2192238) |
-| `[DKB] Tensei Goblin dakedo Shitsumon Aru? - S01E09 [1080p][HEVC x26...` | **327.62 MB** | [🌐 Tosho](https://animetosho.net/view/708843) • [🐱 Nyaa](https://nyaa.si/view/2192226) |
-| `[ZoroSenpai] Mumei no Jinsei 2025 [BD 1080p AVC EAC3 5.1]` | **3976.98 MB** | [🌐 Tosho](https://animetosho.net/view/708842) • [🐱 Nyaa](https://nyaa.si/view/2192224) |
-| `[Knight-Subs] Bleach Thousand-Year Blood War - E50 - Death & Strawb...` | **1435.88 MB** | [🌐 Tosho](https://animetosho.net/view/708840) • [🐱 Nyaa](https://nekobt.to/torrents/15454815315724) |
-| `[SonicMaster] Jujutsu Kaisen Season 3 (BD 1080p HEVC) [Multi-Audio]...` | **75510.02 MB** | [🌐 Tosho](https://animetosho.net/view/708839) • [🐱 Nyaa](https://nyaa.si/view/2192222) |
-| `[ToonsHub] Reborn as a Space Mercenary I Woke Up Piloting the Stron...` | **1567.54 MB** | [🌐 Tosho](https://animetosho.net/view/708838) • [🐱 Nyaa](https://nekobt.to/torrents/15454516015876) |
-| `BLEACH.Thousand.Year.Blood.War.S04E10.DEATH.and.STRAWBERRY.1080p.HU...` | **859.72 MB** | [🌐 Tosho](https://animetosho.net/view/708837) • [🐱 Nyaa](https://nyaa.si/view/2192219) |
-| `[ToonsHub] BLEACH Thousand-Year Blood War S01E50 1080p DSNP WEB-DL ...` | **950.81 MB** | [🌐 Tosho](https://animetosho.net/view/708836) • [🐱 Nyaa](https://nekobt.to/torrents/15454271317517) |
 
 ---
 <div align="center">
