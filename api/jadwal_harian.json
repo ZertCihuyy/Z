@@ -1,41 +1,9 @@
 {
-  "last_update": "2/12/2026, 15.12.24",
-  "hari": "Rabu",
+  "last_update": "3/12/2026, 17.20.05",
+  "hari": "Kamis",
   "data": [
     {
-      "airingAt": 1796166000,
-      "media": {
-        "id": 204656,
-        "title": {
-          "romaji": "mofusand"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg"
-        },
-        "genres": [
-          "Slice of Life"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796176800,
-      "media": {
-        "id": 199409,
-        "title": {
-          "romaji": "Yi Nian Yongheng 4"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199409-tZnVTAQ9P6fY.png"
-        },
-        "genres": [
-          "Action",
-          "Comedy",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796176800,
+      "airingAt": 1796263200,
       "media": {
         "id": 214974,
         "title": {
@@ -51,33 +19,62 @@
       }
     },
     {
-      "airingAt": 1796214600,
+      "airingAt": 1796290200,
       "media": {
-        "id": 152677,
+        "id": 217624,
         "title": {
-          "romaji": "Tantei wa Mou, Shindeiru. Season 2"
+          "romaji": "PetitCure: Precure Fairies Season 4"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217624-Cwkze5dZ5txL.jpg"
         },
         "genres": [
-          "Comedy",
-          "Drama",
-          "Mystery",
-          "Romance",
-          "Supernatural"
+          "Fantasy",
+          "Slice of Life"
         ]
       }
     },
     {
-      "airingAt": 1796216040,
+      "airingAt": 1796293140,
       "media": {
-        "id": 217282,
+        "id": 218942,
         "title": {
-          "romaji": "GelPiyo 2"
+          "romaji": "Sylvanian Families: Freya no Colorful Everyday"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217282-fRAAhF2b5eIr.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b218942-P2vuXzw9knaY.png"
+        },
+        "genres": [
+          "Fantasy",
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796301000,
+      "media": {
+        "id": 206401,
+        "title": {
+          "romaji": "FX Senshi Kurumi-chan"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206401-8cAebkI0i8BA.png"
+        },
+        "genres": [
+          "Drama",
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796308200,
+      "media": {
+        "id": 188034,
+        "title": {
+          "romaji": "Girls und Panzer: Motto Love Love Sakusen desu!"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188034-oRwVKBMezOOk.jpg"
         },
         "genres": [
           "Comedy"
@@ -85,116 +82,125 @@
       }
     },
     {
-      "airingAt": 1796216400,
+      "airingAt": 1796309760,
       "media": {
-        "id": 211778,
+        "id": 213805,
         "title": {
-          "romaji": "Sekai Saikyou no Majo, Hajimemashita"
+          "romaji": "Koori no Jouheki 2nd Season"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png"
+        },
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Romance",
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796310000,
+      "media": {
+        "id": 199594,
+        "title": {
+          "romaji": "Tetsuryou! meet with Tetsudou Musume"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199594-moYKzlfIH03U.jpg"
+        },
+        "genres": [
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796310000,
+      "media": {
+        "id": 214593,
+        "title": {
+          "romaji": "Yuusanchi! from Yuuhachi"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png"
+        },
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796310000,
+      "media": {
+        "id": 212144,
+        "title": {
+          "romaji": "Kizu darake Seijo yori Houfuku wo Komete Season2"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b212144-9qJMcEdy4Xbo.jpg"
+        },
+        "genres": [
+          "Fantasy",
+          "Romance"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796310000,
+      "media": {
+        "id": 216617,
+        "title": {
+          "romaji": "Futanari Jinja wa Otome Ochinpo Soudansho"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216617-EfEXreUg9Zn4.png"
+        },
+        "genres": [
+          "Hentai"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796310000,
+      "media": {
+        "id": 216617,
+        "title": {
+          "romaji": "Futanari Jinja wa Otome Ochinpo Soudansho"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216617-EfEXreUg9Zn4.png"
+        },
+        "genres": [
+          "Hentai"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796311560,
+      "media": {
+        "id": 180136,
+        "title": {
+          "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg"
         },
         "genres": [
           "Action",
-          "Comedy",
           "Fantasy"
         ]
       }
     },
     {
-      "airingAt": 1796216400,
+      "airingAt": 1796315280,
       "media": {
-        "id": 176314,
+        "id": 212503,
         "title": {
-          "romaji": "Sasaki to Pii-chan Season 2"
+          "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx176314-lpvca6vjmkeO.jpg"
-        },
-        "genres": [
-          "Comedy",
-          "Fantasy",
-          "Mahou Shoujo"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796222700,
-      "media": {
-        "id": 178868,
-        "title": {
-          "romaji": "Magic Knight Rayearth (2026)"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178868-mfp0HIHNJNAm.jpg"
-        },
-        "genres": [
-          "Adventure",
-          "Fantasy",
-          "Mahou Shoujo",
-          "Mecha"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796223600,
-      "media": {
-        "id": 199068,
-        "title": {
-          "romaji": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199068-2afNaytl50Ko.png"
-        },
-        "genres": [
-          "Action",
-          "Comedy",
-          "Sports"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796225400,
-      "media": {
-        "id": 159042,
-        "title": {
-          "romaji": "Tensei Shitara Ken Deshita 2nd Season"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png"
-        },
-        "genres": [
-          "Action",
-          "Adventure",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796225400,
-      "media": {
-        "id": 213068,
-        "title": {
-          "romaji": "Juuou Mujin Dandivine"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213068-aFSedkY5bQ4m.png"
-        },
-        "genres": [
-          "Action",
-          "Mecha"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796226300,
-      "media": {
-        "id": 172192,
-        "title": {
-          "romaji": "Kikansha no Mahou wa Tokubetsu desu 2nd Season"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg"
         },
         "genres": [
           "Action",
