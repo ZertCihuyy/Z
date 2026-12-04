@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-14.11.50_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-23.02.10_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Anime Land] Detective Conan Movie 29 - Fallen Angel of the Highway...` | **9615.37 MB** | [🌐 Tosho](https://animetosho.net/view/709457) • [🐱 Nyaa](https://nyaa.si/view/2193234) |
-| `Yuusanchi from Yuuhachi S01E09 SUBFRENCH 1080p ADN WEB-DL AAC2.0 x2...` | **57.65 MB** | [🌐 Tosho](https://animetosho.net/view/709455) • [🐱 Nyaa](https://nekobt.to/torrents/15533578338573) |
-| `[Kotobuki] Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Muso...` | **298.09 MB** | [🌐 Tosho](https://animetosho.net/view/709454) • [🐱 Nyaa](https://nyaa.si/view/2193230) |
-| `[ASW] Rilakkuma - 34 [1080p HEVC x265 10Bit][AAC]` | **20.11 MB** | [🌐 Tosho](https://animetosho.net/view/709453) • [🐱 Nyaa](https://nyaa.si/view/2193225) |
-| `[SubsPlease] Rilakkuma - 34 (1080p) [7C063534].mkv` | **93.49 MB** | [🌐 Tosho](https://animetosho.net/view/709450) • [🐱 Nyaa](https://nyaa.si/view/2193224) |
-| `[ToonsHub] The Legend of Luo Xiaohei S03E06 1080p BSITE WEB-DL AAC2...` | **144.63 MB** | [🌐 Tosho](https://animetosho.net/view/709448) • [🐱 Nyaa](https://nekobt.to/torrents/15531415011332) |
-| `[URD] Shinjiteita Nakamatachi ni Dungeon Okuchi de Korosarekaketa g...` | **3272.99 MB** | [🌐 Tosho](https://animetosho.net/view/709447) • [🐱 Nyaa](https://nyaa.si/view/2193205) |
-| `[Doomdos] - Da Zhuzai - S01E102 [1080p IQ WEB-DL] [The Great Ruler]` | **459.74 MB** | [🌐 Tosho](https://animetosho.net/view/709445) • [🐱 Nyaa](https://nyaa.si/view/2193198) |
-| `[ToonsHub] Welsh and Shedar S01E06 1080p AMZN WEB-DL DUAL DDP2.0 H....` | **685.08 MB** | [🌐 Tosho](https://animetosho.net/view/709444) • [🐱 Nyaa](https://nekobt.to/torrents/15528418803971) |
-| `The Iceblade Sorcerer Shall Rule the World S02E06 1080p CR WEB-DL M...` | **1612.12 MB** | [🌐 Tosho](https://animetosho.net/view/709439) • [🐱 Nyaa](https://nyaa.si/view/2193187) |
-| `[Anime Time] Dragon Ball Super Beerus - S01E04 [1080p][HEVC 10bit x...` | **670.34 MB** | [🌐 Tosho](https://animetosho.net/view/709438) • [🐱 Nyaa](https://nyaa.si/view/2193184) |
-| `Dragon Ball Super Beerus S01E04 The God of Saiyans 1080p CR WEB-DL ...` | **1605.82 MB** | [🌐 Tosho](https://animetosho.net/view/709437) • [🐱 Nyaa](https://nyaa.si/view/2193183) |
-| `Welsh and Shedar S01E06 1080p YT WEB-DL DUAL AAC2.0 H.264 (Aoki Den...` | **220.54 MB** | [🌐 Tosho](https://animetosho.net/view/709434) • [🐱 Nyaa](https://nekobt.to/torrents/15523287803150) |
-| `[AnoZu] Dragon Ball Super: Beerus S01E04 1080p CR WEB-DL Dual-Audio...` | **1432.54 MB** | [🌐 Tosho](https://animetosho.net/view/709433) • [🐱 Nyaa](https://nekobt.to/torrents/15523207867661) |
-| `[DKB] Hyouken no Majutsushi ga Sekai wo Suberu - S02E09 [1080p][HEV...` | **272.61 MB** | [🌐 Tosho](https://animetosho.net/view/709429) • [🐱 Nyaa](https://nyaa.si/view/2193163) |
+| `[ToonsHub] Tougen Anki S02E10 1080p NF WEB-DL AAC2.0 H.264 (Multi-S...` | **842.99 MB** | [🌐 Tosho](https://animetosho.net/view/709554) • [🐱 Nyaa](https://nekobt.to/torrents/15541880962826) |
+| `[Erai-raws] Hotaru no Yomeiri - 09 [1080p CR WEB-DL AVC AAC][MultiS...` | **1084.68 MB** | [🌐 Tosho](https://animetosho.net/view/709556) • [🐱 Nyaa](https://nekobt.to/torrents/15541879736840) |
+| `TOUGEN ANKI S02E10 SUBFRENCH 1080p ADN WEB-DL AAC2.0 x264-Tsundere-...` | **740.65 MB** | [🌐 Tosho](https://animetosho.net/view/709557) • [🐱 Nyaa](https://nekobt.to/torrents/15541877380878) |
+| `[Erai-raws] Tougen Anki: Nikko Kegon no Taki-hen - 10 [1080p CR WEB...` | **905.09 MB** | [🌐 Tosho](https://animetosho.net/view/709549) • [🐱 Nyaa](https://nekobt.to/torrents/15541877009933) |
+| `[ToonsHub] TOUGEN ANKI S02E10 1080p BILI WEB-DL AAC2.0 H.265 (Multi...` | **346.66 MB** | [🌐 Tosho](https://animetosho.net/view/709550) • [🐱 Nyaa](https://nekobt.to/torrents/15541874652686) |
+| `[ToonsHub] Firefly Wedding S01E09 1080p BILI WEB-DL AAC2.0 H.265 (M...` | **330.65 MB** | [🌐 Tosho](https://animetosho.net/view/709551) • [🐱 Nyaa](https://nekobt.to/torrents/15541873494541) |
+| `Devils Crest S01E06 MULTi 1080p AMZN WEB-DL DDP2.0 H.265-Tsundere-R...` | **404.19 MB** | [🌐 Tosho](https://animetosho.net/view/709548) • [🐱 Nyaa](https://nekobt.to/torrents/15541853463309) |
+| `Devils Crest S01E06 MULTi 1080p AMZN WEB-DL DDP2.0 H.264-Tsundere-R...` | **951.60 MB** | [🌐 Tosho](https://animetosho.net/view/709547) • [🐱 Nyaa](https://nekobt.to/torrents/15541844196876) |
+| `Devils Crest S01E06 MULTi 1080p AMZN WEB-DL DDP2.0 AV1-Tsundere-Raw...` | **319.54 MB** | [🌐 Tosho](https://animetosho.net/view/709545) • [🐱 Nyaa](https://nekobt.to/torrents/15541835872780) |
+| `[Doomdos] - Ling Wu Dalu - S01E238 [1080p IQ WEB-DL] [Lingwu Contin...` | **187.62 MB** | [🌐 Tosho](https://animetosho.net/view/709543) • [🐱 Nyaa](https://nyaa.si/view/2193368) |
+| `[Doomdos] - Toaru Anbu no Item - S01E09 [1080p BILIBILI INTERNATION...` | **284.21 MB** | [🌐 Tosho](https://animetosho.net/view/709546) • [🐱 Nyaa](https://nyaa.si/view/2193367) |
+| `[Onalrie] Kusuriya no Hitorigoto - S03E10 [1080p WEBRip AV1]` | **229.34 MB** | [🌐 Tosho](https://animetosho.net/view/709540) • [🐱 Nyaa](https://onalrie.app/torrent/07fa53e3-aa37-4fd6-b8e3-16c04344619f) |
+| `[ASW] Kusuriya no Hitorigoto - 58 [1080p HEVC x265 10Bit][AAC]` | **240.01 MB** | [🌐 Tosho](https://animetosho.net/view/709541) • [🐱 Nyaa](https://nyaa.si/view/2193363) |
+| `[AnoZu] A Certain Dark Item S01E09 1080p CR WEB-DL AAC 2.0 H.264 (A...` | **833.77 MB** | [🌐 Tosho](https://animetosho.net/view/709538) • [🐱 Nyaa](https://nekobt.to/torrents/15541441059073) |
+| `A Certain Dark Item S01E09 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264-T...` | **830.46 MB** | [🌐 Tosho](https://animetosho.net/view/709539) • [🐱 Nyaa](https://nekobt.to/torrents/15541439790345) |
 
 ---
 <div align="center">
