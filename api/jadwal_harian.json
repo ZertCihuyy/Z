@@ -1,80 +1,68 @@
 {
-  "last_update": "3/12/2026, 17.20.05",
-  "hari": "Kamis",
+  "last_update": "4/12/2026, 14.11.50",
+  "hari": "Jumat",
   "data": [
     {
-      "airingAt": 1796263200,
+      "airingAt": 1796345400,
       "media": {
-        "id": 214974,
+        "id": 217577,
         "title": {
-          "romaji": "Da Xia Shou Mu Ren"
+          "romaji": "Mazenchu"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217577-bYfoFScj9Pwi.jpg"
+        },
+        "genres": [
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796356800,
+      "media": {
+        "id": 206244,
+        "title": {
+          "romaji": "Luo Xiaohei Zhan Ji: Xue Qian Pian"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206244-ke6bcfsL40qY.jpg"
         },
         "genres": [
           "Action",
-          "Fantasy"
+          "Adventure",
+          "Comedy",
+          "Supernatural"
         ]
       }
     },
     {
-      "airingAt": 1796290200,
+      "airingAt": 1796371200,
       "media": {
-        "id": 217624,
+        "id": 210482,
         "title": {
-          "romaji": "PetitCure: Precure Fairies Season 4"
+          "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217624-Cwkze5dZ5txL.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210482-P1VNKbqdJ6Zj.jpg"
         },
         "genres": [
-          "Fantasy",
-          "Slice of Life"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796293140,
-      "media": {
-        "id": 218942,
-        "title": {
-          "romaji": "Sylvanian Families: Freya no Colorful Everyday"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b218942-P2vuXzw9knaY.png"
-        },
-        "genres": [
-          "Fantasy",
-          "Slice of Life"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796301000,
-      "media": {
-        "id": 206401,
-        "title": {
-          "romaji": "FX Senshi Kurumi-chan"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206401-8cAebkI0i8BA.png"
-        },
-        "genres": [
+          "Action",
+          "Adventure",
           "Drama",
-          "Slice of Life"
+          "Mystery",
+          "Supernatural"
         ]
       }
     },
     {
-      "airingAt": 1796308200,
+      "airingAt": 1796377200,
       "media": {
-        "id": 188034,
+        "id": 194207,
         "title": {
-          "romaji": "Girls und Panzer: Motto Love Love Sakusen desu!"
+          "romaji": "Pan Dorobou"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188034-oRwVKBMezOOk.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194207-7n4M6jOwLdcF.jpg"
         },
         "genres": [
           "Comedy"
@@ -82,130 +70,185 @@
       }
     },
     {
-      "airingAt": 1796309760,
+      "airingAt": 1796378100,
       "media": {
-        "id": 213805,
+        "id": 158871,
         "title": {
-          "romaji": "Koori no Jouheki 2nd Season"
+          "romaji": "Pocket Monsters (2023)"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx158871-GBM9AMDfDRSu.jpg"
+        },
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796378400,
+      "media": {
+        "id": 146004,
+        "title": {
+          "romaji": "Girigiri Warukunai Watame"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx146004-hH08KAB1yHlN.png"
         },
         "genres": [
           "Comedy",
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796378400,
+      "media": {
+        "id": 165159,
+        "title": {
+          "romaji": "BEYBLADE X"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx165159-aCFC9Sng7t4M.png"
+        },
+        "genres": [
+          "Action",
+          "Adventure",
+          "Sports"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796385600,
+      "media": {
+        "id": 203275,
+        "title": {
+          "romaji": "Demons' Crest"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
+        },
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796387100,
+      "media": {
+        "id": 216895,
+        "title": {
+          "romaji": "Aoki Denshou: Welsh & Shedar"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216895-Ofx4FSKFa4CQ.jpg"
+        },
+        "genres": [
+          "Adventure",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796391000,
+      "media": {
+        "id": 186742,
+        "title": {
+          "romaji": "Toaru Anbu no ITEM"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186742-v7yfbefc8fuO.png"
+        },
+        "genres": [
+          "Action",
+          "Sci-Fi"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796392800,
+      "media": {
+        "id": 195516,
+        "title": {
+          "romaji": "Kusuriya no Hitorigoto 3rd Season"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg"
+        },
+        "genres": [
           "Drama",
+          "Mystery"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796394600,
+      "media": {
+        "id": 205909,
+        "title": {
+          "romaji": "Hotaru no Yomeiri"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg"
+        },
+        "genres": [
+          "Drama",
+          "Romance"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796394600,
+      "media": {
+        "id": 204650,
+        "title": {
+          "romaji": "Tougen Anki: Nikko・Kegon no Taki-hen"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204650-cAQOzQ84Lwk8.png"
+        },
+        "genres": [
+          "Action",
+          "Mystery",
+          "Supernatural"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796396400,
+      "media": {
+        "id": 203490,
+        "title": {
+          "romaji": "Uchi no Otouto-domo ga Sumimasen"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203490-YQXiymUiDQNA.jpg"
+        },
+        "genres": [
+          "Comedy",
           "Romance",
           "Slice of Life"
         ]
       }
     },
     {
-      "airingAt": 1796310000,
+      "airingAt": 1796401380,
       "media": {
-        "id": 199594,
+        "id": 178083,
         "title": {
-          "romaji": "Tetsuryou! meet with Tetsudou Musume"
+          "romaji": "Tokyo Revengers: Santen Sensou-hen"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199594-moYKzlfIH03U.jpg"
-        },
-        "genres": [
-          "Slice of Life"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796310000,
-      "media": {
-        "id": 214593,
-        "title": {
-          "romaji": "Yuusanchi! from Yuuhachi"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png"
-        },
-        "genres": [
-          "Comedy",
-          "Slice of Life"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796310000,
-      "media": {
-        "id": 212144,
-        "title": {
-          "romaji": "Kizu darake Seijo yori Houfuku wo Komete Season2"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b212144-9qJMcEdy4Xbo.jpg"
-        },
-        "genres": [
-          "Fantasy",
-          "Romance"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796310000,
-      "media": {
-        "id": 216617,
-        "title": {
-          "romaji": "Futanari Jinja wa Otome Ochinpo Soudansho"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216617-EfEXreUg9Zn4.png"
-        },
-        "genres": [
-          "Hentai"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796310000,
-      "media": {
-        "id": 216617,
-        "title": {
-          "romaji": "Futanari Jinja wa Otome Ochinpo Soudansho"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216617-EfEXreUg9Zn4.png"
-        },
-        "genres": [
-          "Hentai"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796311560,
-      "media": {
-        "id": 180136,
-        "title": {
-          "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg"
         },
         "genres": [
           "Action",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796315280,
-      "media": {
-        "id": 212503,
-        "title": {
-          "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg"
-        },
-        "genres": [
-          "Action",
-          "Adventure",
-          "Fantasy"
+          "Drama",
+          "Romance",
+          "Supernatural"
         ]
       }
     }
