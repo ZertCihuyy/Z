@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-06.10.35_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-11.26.23_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Anime Chap] JoJo's Bizarre Adventure Part 7: Steel Ball Run S06E12...` | **898.86 MB** | [🌐 Tosho](https://animetosho.net/view/709667) • [🐱 Nyaa](https://nyaa.si/view/2193541) |
-| `Tokyo Revengers S04E10 Blood-Chilling 1080p DSNP WEB-DL AAC2.0 H 26...` | **918.43 MB** | [🌐 Tosho](https://animetosho.net/view/709666) • [🐱 Nyaa](https://nyaa.si/view/2193540) |
-| `[FrixySubs] Kusuriya no Hitorigoto - S03E08 [1080p CR WEB-DL H.264 ...` | **886.76 MB** | [🌐 Tosho](https://animetosho.net/view/709664) • [🐱 Nyaa](https://nekobt.to/torrents/15547396377091) |
-| `[Erai-raws] Tougen Anki: Nikko Kegon no Taki-hen - 10 [1080p CR WEB...` | **356.40 MB** | [🌐 Tosho](https://animetosho.net/view/709663) • [🐱 Nyaa](https://nekobt.to/torrents/15547195496192) |
-| `[Anime Time] The Apothecary Diaries - S03E07 [1080p][HEVC 10bit x26...` | **662.88 MB** | [🌐 Tosho](https://animetosho.net/view/709661) • [🐱 Nyaa](https://nyaa.si/view/2193534) |
-| `[Tenma] Major Henshū - Seasons 5 - 1080p.AV1[Multiple Subtitle] [EN...` | **3499.29 MB** | [🌐 Tosho](https://animetosho.net/view/709660) • [🐱 Nyaa](https://nyaa.si/view/2193533) |
-| `[Cytox] The Apothecary Diaries S03E07 1080p CR WEBRip Dual-Audio DD...` | **2354.22 MB** | [🌐 Tosho](https://animetosho.net/view/709658) • [🐱 Nyaa](https://nekobt.to/torrents/15546322939916) |
-| `[Erai-raws] Uchi no Otouto-domo ga Sumimasen - 22 [1080p CR WEBRip ...` | **388.67 MB** | [🌐 Tosho](https://animetosho.net/view/709657) • [🐱 Nyaa](https://nekobt.to/torrents/15546303080461) |
-| `The Apothecary Diaries S03E07 The Bet 1080p CR WEB-DL MULTi AAC2.0 ...` | **1671.94 MB** | [🌐 Tosho](https://animetosho.net/view/709656) • [🐱 Nyaa](https://nyaa.si/view/2193528) |
-| `[SubsNoJutsu] A Certain Dark Item - S01E09 (1080p WEB x265 AAC) [78...` | **281.43 MB** | [🌐 Tosho](https://animetosho.net/view/709655) • [🐱 Nyaa](https://nekobt.to/torrents/15546030023180) |
-| `[DKB] Tokyo Revengers: Santen Sensou-hen - S04E10 [1080p][HEVC x265...` | **574.31 MB** | [🌐 Tosho](https://animetosho.net/view/709654) • [🐱 Nyaa](https://nyaa.si/view/2193525) |
-| `[Erai-raws] Tokyo Revengers S04E10 (Santen Sensou Hen) [1080p DSNP ...` | **612.63 MB** | [🌐 Tosho](https://animetosho.net/view/709653) • [🐱 Nyaa](https://nekobt.to/torrents/15545084179457) |
-| `[Judas] Hotaru no Yomeiri (Firefly Wedding) - S01E09 [1080p][HEVC x...` | **376.16 MB** | [🌐 Tosho](https://animetosho.net/view/709652) • [🐱 Nyaa](https://nyaa.si/view/2193507) |
-| `[Erai-raws] Toaru Anbu no Item - 09 [1080p CR WEBRip HEVC AAC][Mult...` | **576.74 MB** | [🌐 Tosho](https://animetosho.net/view/709651) • [🐱 Nyaa](https://nekobt.to/torrents/15544666993925) |
-| `[DKB] Hotaru no Yomeiri - S01E09 [1080p][HEVC x265 10bit][Multi-Sub...` | **483.58 MB** | [🌐 Tosho](https://animetosho.net/view/709650) • [🐱 Nyaa](https://nyaa.si/view/2193504) |
+| `[Gecko] Please Excuse My Younger Brothers - S01E22 (うちの弟どもがすみません; U...` | **711.27 MB** | [🌐 Tosho](https://animetosho.net/view/709712) • [🐱 Nyaa](https://nekobt.to/torrents/15553105134343) |
+| `[Bird] Ghost Meets Gal! - 11 (1080p) [E0520D20]` | **13.50 MB** | [🌐 Tosho](https://animetosho.net/view/709711) • [🐱 Nyaa](https://nyaa.si/view/2193641) |
+| `[URD] Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae ...` | **3593.46 MB** | [🌐 Tosho](https://animetosho.net/view/709710) • [🐱 Nyaa](https://nyaa.si/view/2193640) |
+| `[Some-Stuffs] Pocket Monsters (2023) 160 (1080p HEVC 10-bit) [088F3...` | **1364.97 MB** | [🌐 Tosho](https://animetosho.net/view/709708) • [🐱 Nyaa](https://nyaa.si/view/2193634) |
+| `[Some-Stuffs] Pocket Monsters (2023) 160 (1080p) [0A2E1CF8]` | **605.99 MB** | [🌐 Tosho](https://animetosho.net/view/709709) • [🐱 Nyaa](https://nyaa.si/view/2193633) |
+| `Ninjala S01E244 (WEBDL 1080p x264 AAC) [S1PH3R]` | **698.90 MB** | [🌐 Tosho](https://animetosho.net/view/709707) • [🐱 Nyaa](https://nyaa.si/view/2193625) |
+| `[ASW] Rilakkuma - 35 [1080p HEVC x265 10Bit][AAC]` | **22.09 MB** | [🌐 Tosho](https://animetosho.net/view/709705) • [🐱 Nyaa](https://nyaa.si/view/2193623) |
+| `RILAKKUMA S01E35 SUBFRENCH 1080p CR WEB-DL AAC2.0 x264-Tsundere-Raw...` | **87.87 MB** | [🌐 Tosho](https://animetosho.net/view/709701) • [🐱 Nyaa](https://nekobt.to/torrents/15551124461326) |
+| `[AnoZu] RILAKKUMA S01E35 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264` | **92.70 MB** | [🌐 Tosho](https://animetosho.net/view/709700) • [🐱 Nyaa](https://nekobt.to/torrents/15551119336203) |
+| `[Gecko] Spare Me, Great Lord! - S03E12 (大王饶命; Da Wang Rao Ming 3; M...` | **127.18 MB** | [🌐 Tosho](https://animetosho.net/view/709697) • [🐱 Nyaa](https://nekobt.to/torrents/15551110295044) |
+| `[ToonsHub] Hands off Sawaranaide Kotesashi-kun S01E02 1080p UNCENSO...` | **716.77 MB** | [🌐 Tosho](https://animetosho.net/view/709698) • [🐱 Nyaa](https://nekobt.to/torrents/15551106486019) |
+| `[ToonsHub] Spare Me Great Lord S03E12 1080p IVI WEB-DL AAC2.0 H.264...` | **411.21 MB** | [🌐 Tosho](https://animetosho.net/view/709696) • [🐱 Nyaa](https://nekobt.to/torrents/15551100005635) |
+| `[ToonsHub] RILAKKUMA S01E35 1080p CR WEB-DL DUAL AAC2.0 H.264 (Dual...` | **92.11 MB** | [🌐 Tosho](https://animetosho.net/view/709690) • [🐱 Nyaa](https://nekobt.to/torrents/15551090352651) |
+| `RILAKKUMA S01E35 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (Dual-Audi...` | **95.82 MB** | [🌐 Tosho](https://animetosho.net/view/709692) • [🐱 Nyaa](https://nyaa.si/view/2193609) |
+| `[Erai-raws] Rilakkuma - 35 [1080p CR WEB-DL AVC AAC][MultiSub][55D1...` | **89.51 MB** | [🌐 Tosho](https://animetosho.net/view/709688) • [🐱 Nyaa](https://nekobt.to/torrents/15551086028813) |
 
 ---
 <div align="center">
