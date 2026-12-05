@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-11.26.23_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-20.38.00_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Gecko] Please Excuse My Younger Brothers - S01E22 (うちの弟どもがすみません; U...` | **711.27 MB** | [🌐 Tosho](https://animetosho.net/view/709712) • [🐱 Nyaa](https://nekobt.to/torrents/15553105134343) |
-| `[Bird] Ghost Meets Gal! - 11 (1080p) [E0520D20]` | **13.50 MB** | [🌐 Tosho](https://animetosho.net/view/709711) • [🐱 Nyaa](https://nyaa.si/view/2193641) |
-| `[URD] Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae ...` | **3593.46 MB** | [🌐 Tosho](https://animetosho.net/view/709710) • [🐱 Nyaa](https://nyaa.si/view/2193640) |
-| `[Some-Stuffs] Pocket Monsters (2023) 160 (1080p HEVC 10-bit) [088F3...` | **1364.97 MB** | [🌐 Tosho](https://animetosho.net/view/709708) • [🐱 Nyaa](https://nyaa.si/view/2193634) |
-| `[Some-Stuffs] Pocket Monsters (2023) 160 (1080p) [0A2E1CF8]` | **605.99 MB** | [🌐 Tosho](https://animetosho.net/view/709709) • [🐱 Nyaa](https://nyaa.si/view/2193633) |
-| `Ninjala S01E244 (WEBDL 1080p x264 AAC) [S1PH3R]` | **698.90 MB** | [🌐 Tosho](https://animetosho.net/view/709707) • [🐱 Nyaa](https://nyaa.si/view/2193625) |
-| `[ASW] Rilakkuma - 35 [1080p HEVC x265 10Bit][AAC]` | **22.09 MB** | [🌐 Tosho](https://animetosho.net/view/709705) • [🐱 Nyaa](https://nyaa.si/view/2193623) |
-| `RILAKKUMA S01E35 SUBFRENCH 1080p CR WEB-DL AAC2.0 x264-Tsundere-Raw...` | **87.87 MB** | [🌐 Tosho](https://animetosho.net/view/709701) • [🐱 Nyaa](https://nekobt.to/torrents/15551124461326) |
-| `[AnoZu] RILAKKUMA S01E35 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264` | **92.70 MB** | [🌐 Tosho](https://animetosho.net/view/709700) • [🐱 Nyaa](https://nekobt.to/torrents/15551119336203) |
-| `[Gecko] Spare Me, Great Lord! - S03E12 (大王饶命; Da Wang Rao Ming 3; M...` | **127.18 MB** | [🌐 Tosho](https://animetosho.net/view/709697) • [🐱 Nyaa](https://nekobt.to/torrents/15551110295044) |
-| `[ToonsHub] Hands off Sawaranaide Kotesashi-kun S01E02 1080p UNCENSO...` | **716.77 MB** | [🌐 Tosho](https://animetosho.net/view/709698) • [🐱 Nyaa](https://nekobt.to/torrents/15551106486019) |
-| `[ToonsHub] Spare Me Great Lord S03E12 1080p IVI WEB-DL AAC2.0 H.264...` | **411.21 MB** | [🌐 Tosho](https://animetosho.net/view/709696) • [🐱 Nyaa](https://nekobt.to/torrents/15551100005635) |
-| `[ToonsHub] RILAKKUMA S01E35 1080p CR WEB-DL DUAL AAC2.0 H.264 (Dual...` | **92.11 MB** | [🌐 Tosho](https://animetosho.net/view/709690) • [🐱 Nyaa](https://nekobt.to/torrents/15551090352651) |
-| `RILAKKUMA S01E35 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (Dual-Audi...` | **95.82 MB** | [🌐 Tosho](https://animetosho.net/view/709692) • [🐱 Nyaa](https://nyaa.si/view/2193609) |
-| `[Erai-raws] Rilakkuma - 35 [1080p CR WEB-DL AVC AAC][MultiSub][55D1...` | **89.51 MB** | [🌐 Tosho](https://animetosho.net/view/709688) • [🐱 Nyaa](https://nekobt.to/torrents/15551086028813) |
+| `A Wild Last Boss Appeared S02E11 SUBFRENCH 1080p CR WEB-DL AAC2.0 H...` | **975.45 MB** | [🌐 Tosho](https://animetosho.net/view/709797) • [🐱 Nyaa](https://nekobt.to/torrents/15561727266055) |
+| `[AnoZu] A Wild Last Boss Appeared! S02E11 1080p CR WEB-DL AAC 2.0 H...` | **997.81 MB** | [🌐 Tosho](https://animetosho.net/view/709796) • [🐱 Nyaa](https://nekobt.to/torrents/15561719816452) |
+| `[SubsPlease] Yasei no Last Boss ga Arawareta! - 23 (1080p) [4BBD9BA...` | **980.61 MB** | [🌐 Tosho](https://animetosho.net/view/709795) • [🐱 Nyaa](https://nyaa.si/view/2193792) |
+| `[VARYG] A Wild Last Boss Appeared S02E11 Lufas Maphaahl Appeared 10...` | **1002.22 MB** | [🌐 Tosho](https://animetosho.net/view/709792) • [🐱 Nyaa](https://nyaa.si/view/2193786) |
+| `[Erai-raws] Yasei no Last Boss ga Arawareta 2nd Season - 11 [1080p ...` | **980.73 MB** | [🌐 Tosho](https://animetosho.net/view/709789) • [🐱 Nyaa](https://nekobt.to/torrents/15561692051206) |
+| `[ToonsHub] A Wild Last Boss Appeared S02E11 1080p CR WEB-DL AAC2.0 ...` | **998.86 MB** | [🌐 Tosho](https://animetosho.net/view/709790) • [🐱 Nyaa](https://nekobt.to/torrents/15561690336003) |
+| `[ToonsHub] Detective Conan EP1222 1080p NF WEB-DL AAC2.0 H.264 (Mul...` | **801.28 MB** | [🌐 Tosho](https://animetosho.net/view/709787) • [🐱 Nyaa](https://nekobt.to/torrents/15561449255939) |
+| `[AnoZu] Romelia War Chronicle S01E10 1080p CR WEB-DL AAC 2.0 H.264` | **911.15 MB** | [🌐 Tosho](https://animetosho.net/view/709785) • [🐱 Nyaa](https://nekobt.to/torrents/15561313820418) |
+| `[AnoZu] A Tale of the Secret Saint S01E11 1080p CR WEB-DL AAC 2.0 H...` | **1435.45 MB** | [🌐 Tosho](https://animetosho.net/view/709786) • [🐱 Nyaa](https://nekobt.to/torrents/15561310205441) |
+| `Romelia War Chronicle S01E10 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264...` | **892.26 MB** | [🌐 Tosho](https://animetosho.net/view/709784) • [🐱 Nyaa](https://nekobt.to/torrents/15561299899904) |
+| `[AnoZu] The Drops of God S01 REPACK 1080p CR WEB-DL Dual-Audio DDP ...` | **34926.73 MB** | [🌐 Tosho](https://animetosho.net/view/709782) • [🐱 Nyaa](https://nekobt.to/torrents/15561273847050) |
+| `[SubsPlease] Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakak...` | **1421.08 MB** | [🌐 Tosho](https://animetosho.net/view/709780) • [🐱 Nyaa](https://nyaa.si/view/2193776) |
+| `[ASW] Detective Conan - 1222 [1080p HEVC x265 10Bit][AAC]` | **170.86 MB** | [🌐 Tosho](https://animetosho.net/view/709781) • [🐱 Nyaa](https://nyaa.si/view/2193775) |
+| `A Tale of the Secret Saint S01E11 SUBFRENCH 1080p CR WEB-DL AAC2.0 ...` | **1415.39 MB** | [🌐 Tosho](https://animetosho.net/view/709778) • [🐱 Nyaa](https://nekobt.to/torrents/15561250348809) |
+| `[SubsPlease] Romelia Senki - 10 (1080p) [DA5B067F].mkv` | **898.21 MB** | [🌐 Tosho](https://animetosho.net/view/709771) • [🐱 Nyaa](https://nyaa.si/view/2193772) |
 
 ---
 <div align="center">
