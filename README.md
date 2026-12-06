@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-04.29.56_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-09.40.28_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[ASW] Meitantei Precure! - 44 [1080p HEVC x265 10Bit][AAC]` | **580.78 MB** | [🌐 Tosho](https://animetosho.net/view/710011) • [🐱 Nyaa](https://nyaa.si/view/2194077) |
+| `[AnoZu] Star Detective Precure! S01E44 1080p CR WEB-DL AAC 2.0 H.26...` | **1206.40 MB** | [🌐 Tosho](https://animetosho.net/view/710007) • [🐱 Nyaa](https://nyaa.si/view/2194069) |
+| `[SubsPlease] Meitantei Precure! - 44 (1080p) [B91F528F].mkv` | **1212.12 MB** | [🌐 Tosho](https://animetosho.net/view/710008) • [🐱 Nyaa](https://nyaa.si/view/2194068) |
+| `[Erai-raws] Meitantei Precure - 44 [1080p CR WEB-DL AVC AAC][4449705E]` | **1206.89 MB** | [🌐 Tosho](https://animetosho.net/view/710002) • [🐱 Nyaa](https://nekobt.to/torrents/15572745141004) |
+| `[Erai-raws] Vertex Force - 10 [1080p CR WEBRip HEVC AAC][MultiSub][...` | **511.74 MB** | [🌐 Tosho](https://animetosho.net/view/710001) • [🐱 Nyaa](https://nekobt.to/torrents/15572404999424) |
+| `[Erai-raws] The Seven Knights of the Marronnier Kingdom - 10 [1080p...` | **455.77 MB** | [🌐 Tosho](https://animetosho.net/view/710000) • [🐱 Nyaa](https://nekobt.to/torrents/15572151148035) |
+| `[Seigyoku] Punirunes Puni4 - 09 (WEB 1080p) [63A14C57]` | **439.72 MB** | [🌐 Tosho](https://animetosho.net/view/709999) • [🐱 Nyaa](https://nyaa.si/view/2194043) |
+| `[Erai-raws] Black Clover 2nd Season - 10 [1080p CR WEBRip HEVC AAC]...` | **730.97 MB** | [🌐 Tosho](https://animetosho.net/view/709998) • [🐱 Nyaa](https://nyaa.si/view/2194042) |
+| `[Erai-raws] Ranma 1/2 (2024) 3rd Season - 10 [1080p NF WEBRip HEVC ...` | **474.73 MB** | [🌐 Tosho](https://animetosho.net/view/709997) • [🐱 Nyaa](https://nyaa.si/view/2194034) |
+| `[DKB] Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu - S01E10 ...` | **338.23 MB** | [🌐 Tosho](https://animetosho.net/view/709996) • [🐱 Nyaa](https://nyaa.si/view/2194033) |
+| `[Anime Time] Magical Explorer - S01E11 [1080p][HEVC 10bit x265][AAC...` | **663.32 MB** | [🌐 Tosho](https://animetosho.net/view/709995) • [🐱 Nyaa](https://nyaa.si/view/2194030) |
+| `[Anime Time] Black Clover - S02E08 [1080p][HEVC 10bit x265][AAC][Du...` | **673.88 MB** | [🌐 Tosho](https://animetosho.net/view/709994) • [🐱 Nyaa](https://nyaa.si/view/2194029) |
 | `[Erai-raws] Magical Explorer - 11 [1080p CR WEBRip HEVC AAC][MultiS...` | **536.89 MB** | [🌐 Tosho](https://animetosho.net/view/709993) • [🐱 Nyaa](https://nekobt.to/torrents/15568578188559) |
 | `[FrixySubs] Kikansha no Mahou wa Tokubetsu desu - S02E09 [1080p CR ...` | **1386.18 MB** | [🌐 Tosho](https://animetosho.net/view/709992) • [🐱 Nyaa](https://nekobt.to/torrents/15567961722888) |
 | `[ToonsHub] CLOVER (1999) 1080p AMZN WEB-DL DDP2.0 H.264 (English-Sub)` | **428.06 MB** | [🌐 Tosho](https://animetosho.net/view/709991) • [🐱 Nyaa](https://nekobt.to/torrents/15567818167815) |
-| `[FrixySubs] Kikansha no Mahou wa Tokubetsu desu - S02E08 [1080p CR ...` | **851.27 MB** | [🌐 Tosho](https://animetosho.net/view/709990) • [🐱 Nyaa](https://nekobt.to/torrents/15567776526349) |
-| `[DKB] Ranma ½ (2024) - S03E10 [1080p][HEVC x265 10bit][Dual-Audio][...` | **430.44 MB** | [🌐 Tosho](https://animetosho.net/view/709989) • [🐱 Nyaa](https://nyaa.si/view/2194023) |
-| `[Erai-raws] Kashita Maryoku wa ~Revo Barai~ de Kyousei Choushuu - 1...` | **601.56 MB** | [🌐 Tosho](https://animetosho.net/view/709987) • [🐱 Nyaa](https://nekobt.to/torrents/15567662699264) |
-| `[FrixySubs] Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo d...` | **894.49 MB** | [🌐 Tosho](https://animetosho.net/view/709986) • [🐱 Nyaa](https://nekobt.to/torrents/15567310076942) |
-| `[Judas] Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu (Magic ...` | **267.06 MB** | [🌐 Tosho](https://animetosho.net/view/709985) • [🐱 Nyaa](https://nyaa.si/view/2194020) |
-| `[Gremlin] Toaru Anbu no ITEM - 09 [1080p]` | **323.34 MB** | [🌐 Tosho](https://animetosho.net/view/709984) • [🐱 Nyaa](https://nyaa.si/view/2194019) |
-| `[Judas] Ranma 1_2 (2024) - S03E10 [1080p][HEVC x265 10bit][Dual-Aud...` | **394.32 MB** | [🌐 Tosho](https://animetosho.net/view/709983) • [🐱 Nyaa](https://nyaa.si/view/2194017) |
-| `[Onalrie] Kashita Maryoku wa ~Revo Barai~ de Kyousei Choushuu - S01...` | **229.99 MB** | [🌐 Tosho](https://animetosho.net/view/709982) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2159973) |
-| `[Erai-raws] Kyoufu Collector - 09 [1080p CR WEBRip HEVC AAC][MultiS...` | **427.95 MB** | [🌐 Tosho](https://animetosho.net/view/709979) • [🐱 Nyaa](https://nyaa.si/view/2194016) |
-| `[Erai-raws] Zombie Sagashitemasu - 09 [1080p CR WEBRip HEVC AAC][Mu...` | **590.33 MB** | [🌐 Tosho](https://animetosho.net/view/709980) • [🐱 Nyaa](https://nyaa.si/view/2194015) |
-| `[ASW] Kashita Maryoku wa Revo Barai de Kyousei Choushuu - 10 [1080p...` | **281.70 MB** | [🌐 Tosho](https://animetosho.net/view/709981) • [🐱 Nyaa](https://nyaa.si/view/2194014) |
-| `[ASW] Kyoufu Collector - 09 [1080p HEVC x265 10Bit][AAC]` | **263.47 MB** | [🌐 Tosho](https://animetosho.net/view/709978) • [🐱 Nyaa](https://nyaa.si/view/2194013) |
 
 ---
 <div align="center">
