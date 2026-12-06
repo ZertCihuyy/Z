@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-09.40.28_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-17.56.46_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[ASW] Meitantei Precure! - 44 [1080p HEVC x265 10Bit][AAC]` | **580.78 MB** | [🌐 Tosho](https://animetosho.net/view/710011) • [🐱 Nyaa](https://nyaa.si/view/2194077) |
-| `[AnoZu] Star Detective Precure! S01E44 1080p CR WEB-DL AAC 2.0 H.26...` | **1206.40 MB** | [🌐 Tosho](https://animetosho.net/view/710007) • [🐱 Nyaa](https://nyaa.si/view/2194069) |
-| `[SubsPlease] Meitantei Precure! - 44 (1080p) [B91F528F].mkv` | **1212.12 MB** | [🌐 Tosho](https://animetosho.net/view/710008) • [🐱 Nyaa](https://nyaa.si/view/2194068) |
-| `[Erai-raws] Meitantei Precure - 44 [1080p CR WEB-DL AVC AAC][4449705E]` | **1206.89 MB** | [🌐 Tosho](https://animetosho.net/view/710002) • [🐱 Nyaa](https://nekobt.to/torrents/15572745141004) |
-| `[Erai-raws] Vertex Force - 10 [1080p CR WEBRip HEVC AAC][MultiSub][...` | **511.74 MB** | [🌐 Tosho](https://animetosho.net/view/710001) • [🐱 Nyaa](https://nekobt.to/torrents/15572404999424) |
-| `[Erai-raws] The Seven Knights of the Marronnier Kingdom - 10 [1080p...` | **455.77 MB** | [🌐 Tosho](https://animetosho.net/view/710000) • [🐱 Nyaa](https://nekobt.to/torrents/15572151148035) |
-| `[Seigyoku] Punirunes Puni4 - 09 (WEB 1080p) [63A14C57]` | **439.72 MB** | [🌐 Tosho](https://animetosho.net/view/709999) • [🐱 Nyaa](https://nyaa.si/view/2194043) |
-| `[Erai-raws] Black Clover 2nd Season - 10 [1080p CR WEBRip HEVC AAC]...` | **730.97 MB** | [🌐 Tosho](https://animetosho.net/view/709998) • [🐱 Nyaa](https://nyaa.si/view/2194042) |
-| `[Erai-raws] Ranma 1/2 (2024) 3rd Season - 10 [1080p NF WEBRip HEVC ...` | **474.73 MB** | [🌐 Tosho](https://animetosho.net/view/709997) • [🐱 Nyaa](https://nyaa.si/view/2194034) |
-| `[DKB] Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu - S01E10 ...` | **338.23 MB** | [🌐 Tosho](https://animetosho.net/view/709996) • [🐱 Nyaa](https://nyaa.si/view/2194033) |
-| `[Anime Time] Magical Explorer - S01E11 [1080p][HEVC 10bit x265][AAC...` | **663.32 MB** | [🌐 Tosho](https://animetosho.net/view/709995) • [🐱 Nyaa](https://nyaa.si/view/2194030) |
-| `[Anime Time] Black Clover - S02E08 [1080p][HEVC 10bit x265][AAC][Du...` | **673.88 MB** | [🌐 Tosho](https://animetosho.net/view/709994) • [🐱 Nyaa](https://nyaa.si/view/2194029) |
-| `[Erai-raws] Magical Explorer - 11 [1080p CR WEBRip HEVC AAC][MultiS...` | **536.89 MB** | [🌐 Tosho](https://animetosho.net/view/709993) • [🐱 Nyaa](https://nekobt.to/torrents/15568578188559) |
-| `[FrixySubs] Kikansha no Mahou wa Tokubetsu desu - S02E09 [1080p CR ...` | **1386.18 MB** | [🌐 Tosho](https://animetosho.net/view/709992) • [🐱 Nyaa](https://nekobt.to/torrents/15567961722888) |
-| `[ToonsHub] CLOVER (1999) 1080p AMZN WEB-DL DDP2.0 H.264 (English-Sub)` | **428.06 MB** | [🌐 Tosho](https://animetosho.net/view/709991) • [🐱 Nyaa](https://nekobt.to/torrents/15567818167815) |
+| `Hoshi no Kirby: Taose!! Koukaku Majuu Ebizou | Kirby of the Stars S...` | **529.14 MB** | [🌐 Tosho](https://animetosho.net/view/710096) • [🐱 Nyaa](https://nyaa.si/view/2194211) |
+| `[FrixySubs] Kusuriya no Hitorigoto - S03E09 [1080p CR WEB-DL H.264 ...` | **890.62 MB** | [🌐 Tosho](https://animetosho.net/view/710094) • [🐱 Nyaa](https://nekobt.to/torrents/15580603436297) |
+| `Aoashi S02E07 Notebook 1080p CR WEB-DL MULTi AAC2.0 H.264-VARYG (Ao...` | **1633.31 MB** | [🌐 Tosho](https://animetosho.net/view/710093) • [🐱 Nyaa](https://nyaa.si/view/2194190) |
+| `[ASW] Ao Ashi S2 - 10 [1080p HEVC x265 10Bit][AAC]` | **284.02 MB** | [🌐 Tosho](https://animetosho.net/view/710092) • [🐱 Nyaa](https://nyaa.si/view/2194189) |
+| `[Onalrie] Ao Ashi - S02E10 [1080p WEBRip AV1]` | **244.59 MB** | [🌐 Tosho](https://animetosho.net/view/710083) • [🐱 Nyaa](https://onalrie.app/torrent/9ed0376a-79a7-4dcd-9f26-fc29da74d5c6) |
+| `[ASW] Ace of Diamond Act II S2 - 22 [1080p HEVC x265 10Bit][AAC]` | **307.67 MB** | [🌐 Tosho](https://animetosho.net/view/710084) • [🐱 Nyaa](https://nyaa.si/view/2194188) |
+| `[Judas] Ao no Hako (Blue Box) - S02E09 [1080p][HEVC x265 10bit][Dua...` | **479.61 MB** | [🌐 Tosho](https://animetosho.net/view/710079) • [🐱 Nyaa](https://nyaa.si/view/2194187) |
+| `[Onalrie] Diamond no Ace Act II S02 Part 2 - E09 [1080p WEBRip AV1]...` | **243.48 MB** | [🌐 Tosho](https://animetosho.net/view/710075) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2160526) |
+| `[Doomdos] - Ao Ashi - S02E10 [1080p IQ WEB-DL] [Aoashi]` | **281.08 MB** | [🌐 Tosho](https://animetosho.net/view/710076) • [🐱 Nyaa](https://nyaa.si/view/2194185) |
+| `[ToonsHub] My Girlfriends Friend S01E09 REPACK 1080p UNCENSORED ADN...` | **487.03 MB** | [🌐 Tosho](https://animetosho.net/view/710074) • [🐱 Nyaa](https://nyaa.si/view/2194184) |
+| `[Shridhuu][1080p] Dao of the Bizarre Immortal / 火旺 / Huo Wang / 道诡异...` | **1085.61 MB** | [🌐 Tosho](https://animetosho.net/view/710071) • [🐱 Nyaa](https://nyaa.si/view/2194183) |
+| `[AnoZu] Aoashi S02E08 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264 | Ao...` | **1507.54 MB** | [🌐 Tosho](https://animetosho.net/view/710069) • [🐱 Nyaa](https://nyaa.si/view/2194176) |
+| `[Yameii] Aoashi - S02E08 [English Dub] [CR WEB-DL 1080p H264 AAC] [...` | **1434.47 MB** | [🌐 Tosho](https://animetosho.net/view/710066) • [🐱 Nyaa](https://nyaa.si/view/2194175) |
+| `[Yameii] Aoashi - S02E07 [English Dub] [CR WEB-DL 1080p H264 AAC] [...` | **1435.14 MB** | [🌐 Tosho](https://animetosho.net/view/710067) • [🐱 Nyaa](https://nyaa.si/view/2194174) |
+| `[AnoZu] Aoashi S02E07 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264 | Ao...` | **1507.99 MB** | [🌐 Tosho](https://animetosho.net/view/710068) • [🐱 Nyaa](https://nyaa.si/view/2194173) |
 
 ---
 <div align="center">
