@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-08.08.56_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-16.48.10_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -26,21 +26,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[SubsNoJutsu] Shangri-La Frontier - S02E07 (1080p BD x265 OPUS) [59...` | **658.36 MB** | [🌐 Tosho](https://animetosho.net/view/710395) • [🐱 Nyaa](https://nekobt.to/torrents/15602151435781) |
+| `[Onalrie] Meitantei Precure - S01E44 [1080p WEBRip AV1]` | **493.34 MB** | [🌐 Tosho](https://animetosho.net/view/710394) • [🐱 Nyaa](https://onalrie.app/torrent/ae4d5095-3d22-4e21-82f9-c433f1551c77) |
+| `[Shridhuu][1080p] Beyond Time's Gaze / 光阴之外 / Guangyin Zhi Wai - S0...` | **449.13 MB** | [🌐 Tosho](https://animetosho.net/view/710390) • [🐱 Nyaa](https://nyaa.si/view/2194650) |
+| `[Arid] Sound Euphonium - S00E01-E07 [S01 Specials] (BDRip 1080p HEV...` | **1673.19 MB** | [🌐 Tosho](https://animetosho.net/view/710389) • [🐱 Nyaa](https://nekobt.to/torrents/15599755553030) |
+| `Star Detective Precure S01E44 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.26...` | **1206.15 MB** | [🌐 Tosho](https://animetosho.net/view/710387) • [🐱 Nyaa](https://nekobt.to/torrents/15599423409413) |
+| `[Headpatter] Tonagura! Season 1 (BD 1080p HEVC 10-bit Opus)` | **12905.11 MB** | [🌐 Tosho](https://animetosho.net/view/710385) • [🐱 Nyaa](https://nekobt.to/torrents/15598451111428) |
+| `[Headpatter] Triage X Season 1 (BD 1080p x264 10-bit Opus)` | **14936.10 MB** | [🌐 Tosho](https://animetosho.net/view/710384) • [🐱 Nyaa](https://nekobt.to/torrents/15597375776517) |
+| `[ILikeTrains] TETSURYO! Meet With Tetsudou Musume - S01E08 1080p WE...` | **930.22 MB** | [🌐 Tosho](https://animetosho.net/view/710382) • [🐱 Nyaa](https://nekobt.to/torrents/15596747843332) |
+| `[Headpatter] Mobile Suit Gundam Wing Season 1 (BD 1080p x264 8-bit ...` | **95696.21 MB** | [🌐 Tosho](https://animetosho.net/view/710381) • [🐱 Nyaa](https://nekobt.to/torrents/15596527756550) |
+| `[ToonsHub] Pandorobo S01E10 1080p AMZN WEB-DL DDP2.0 H.264` | **354.36 MB** | [🌐 Tosho](https://animetosho.net/view/710380) • [🐱 Nyaa](https://nekobt.to/torrents/15596266305537) |
+| `[Mr. Yosha] Dragon Ball Super Beerus - S01E09 (CR WEB 1080p DDP 2.0...` | **1986.14 MB** | [🌐 Tosho](https://animetosho.net/view/710379) • [🐱 Nyaa](https://nyaa.si/view/2194625) |
+| `[Erai-raws] Meitantei Precure - 44 [1080p CR WEBRip HEVC AAC][Multi...` | **648.61 MB** | [🌐 Tosho](https://animetosho.net/view/710377) • [🐱 Nyaa](https://nekobt.to/torrents/15594897035778) |
+| `[Erai-raws] Meitantei Precure - 44 [1080p CR WEB-DL AVC AAC][MultiS...` | **1212.27 MB** | [🌐 Tosho](https://animetosho.net/view/710376) • [🐱 Nyaa](https://nekobt.to/torrents/15594883450117) |
+| `[Erai-raws] Kanata kara - 10 [1080p CR WEBRip HEVC AAC][MultiSub][C...` | **494.73 MB** | [🌐 Tosho](https://animetosho.net/view/710374) • [🐱 Nyaa](https://nekobt.to/torrents/15594718498816) |
 | `[Spartanoah] Chitose Is in the Ramune Bottle - S01E01-E13 v2 [1080p...` | **20051.29 MB** | [🌐 Tosho](https://animetosho.net/view/710373) • [🐱 Nyaa](https://nekobt.to/torrents/15594238217473) |
-| `[Erai-raws] HOTEL INHUMANS S02E10 [1080p CR WEBRip HEVC AAC][MultiS...` | **449.22 MB** | [🌐 Tosho](https://animetosho.net/view/710372) • [🐱 Nyaa](https://nekobt.to/torrents/15593982717195) |
-| `Xingchen Bian Season 7 (Stellar Transformation Season 7) 1080p` | **18473.02 MB** | [🌐 Tosho](https://animetosho.net/view/710371) • [🐱 Nyaa](https://nyaa.si/view/2194593) |
-| `[Erai-raws] Even Though I'm a Super Timid Noble Girl, I Accepted th...` | **609.11 MB** | [🌐 Tosho](https://animetosho.net/view/710370) • [🐱 Nyaa](https://nekobt.to/torrents/15593597765131) |
-| `[Erai-raws] Tank Chair - 10 [1080p AMZN WEBRip HEVC EAC3][MultiSub]...` | **599.22 MB** | [🌐 Tosho](https://animetosho.net/view/710368) • [🐱 Nyaa](https://nekobt.to/torrents/15592234451200) |
-| `[SubsNoJutsu] Black Clover - S02E10 (1080p WEB x265 AAC) [975E7ADC]` | **649.18 MB** | [🌐 Tosho](https://animetosho.net/view/710367) • [🐱 Nyaa](https://nekobt.to/torrents/15592020671247) |
-| `[Erai-raws] Dragon Ball Super: Beerus - 09 [1080p CR WEBRip HEVC AA...` | **640.24 MB** | [🌐 Tosho](https://animetosho.net/view/710366) • [🐱 Nyaa](https://nekobt.to/torrents/15591452867844) |
-| `[LuckFansubs] Seitokai ni mo Ana wa Aru S01E09 1080p WEB-DL [PT-BR ...` | **736.01 MB** | [🌐 Tosho](https://animetosho.net/view/710365) • [🐱 Nyaa](https://nekobt.to/torrents/15591161498883) |
-| `[SubsMix] A Tale of the Secret Saint - 11 (S01E11) - (WEB 1080p AVC...` | **1435.37 MB** | [🌐 Tosho](https://animetosho.net/view/710363) • [🐱 Nyaa](https://nyaa.si/view/2194577) |
-| `[Trix] Release That Witch S01 (Batch) [WEBRip 1080p AV1 AAC] (Multi...` | **1988.41 MB** | [🌐 Tosho](https://animetosho.net/view/710362) • [🐱 Nyaa](https://nekobt.to/torrents/15590277554696) |
-| `[Erai-raws] Mission: Yozakura Family S02E21 [1080p DSNP WEBRip HEVC...` | **231.70 MB** | [🌐 Tosho](https://animetosho.net/view/710361) • [🐱 Nyaa](https://nekobt.to/torrents/15590115677703) |
-| `[Judas] Dragon Ball Super - Beerus - S01E09 [1080p][HEVC x265 10bit...` | **596.64 MB** | [🌐 Tosho](https://animetosho.net/view/710360) • [🐱 Nyaa](https://nyaa.si/view/2194572) |
-| `[Anime Time] Overgeared - S01E11 [1080p][HEVC 10bit x265][AAC][Dual...` | **695.62 MB** | [🌐 Tosho](https://animetosho.net/view/710359) • [🐱 Nyaa](https://nyaa.si/view/2194570) |
-| `[Onalrie] Hotel Inhumans - S02E10 [1080p WEBRip AV1]` | **260.39 MB** | [🌐 Tosho](https://animetosho.net/view/710357) • [🐱 Nyaa](https://onalrie.app/torrent/c3da30a4-98d7-40a0-849d-e5e4c95936d2) |
-| `Full Clearing Another World under a Goddess with Zero Believers S01...` | **1445.09 MB** | [🌐 Tosho](https://animetosho.net/view/710356) • [🐱 Nyaa](https://nekobt.to/torrents/15589552311050) |
 
 ---
 <div align="center">
