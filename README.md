@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-06.24.20_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-15.25.56_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -27,21 +27,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[Shridhuu][1080p] A Good Day to Ascend / 择日飞升 / Zeri Feisheng - S01E23` | **520.12 MB** | [🌐 Tosho](https://animetosho.net/view/710507) • [🐱 Nyaa](https://nyaa.si/view/2194911) |
+| `[Headpatter] Armored Trooper VOTOMS: Alone Again (2011) (BD Remux 1...` | **12784.80 MB** | [🌐 Tosho](https://animetosho.net/view/710506) • [🐱 Nyaa](https://nyaa.si/view/2194882) |
+| `[Headpatter] Armored Trooper VOTOMS: Case Irvine (2010) (BD Remux 1...` | **15048.83 MB** | [🌐 Tosho](https://animetosho.net/view/710505) • [🐱 Nyaa](https://nyaa.si/view/2194881) |
+| `[Headpatter] Armored Trooper VOTOMS: Finder (2010) (BD Remux 1080p ...` | **11452.55 MB** | [🌐 Tosho](https://animetosho.net/view/710504) • [🐱 Nyaa](https://nyaa.si/view/2194880) |
+| `[Headpatter] Armored Trooper VOTOMS: Pailsen Files The Movie (2009)...` | **34392.12 MB** | [🌐 Tosho](https://animetosho.net/view/710503) • [🐱 Nyaa](https://nyaa.si/view/2194879) |
+| `[Headpatter] Armored Trooper VOTOMS: Red Shoulder Document - Origin...` | **13061.07 MB** | [🌐 Tosho](https://animetosho.net/view/710502) • [🐱 Nyaa](https://nekobt.to/torrents/15619593753102) |
+| `[Headpatter] Armored Trooper VOTOMS: The Big Battle (1986) (BD Remu...` | **13007.03 MB** | [🌐 Tosho](https://animetosho.net/view/710501) • [🐱 Nyaa](https://nekobt.to/torrents/15618484672262) |
+| `[Headpatter] Armored Trooper VOTOMS: The Last Red Shoulder (1985) (...` | **12427.97 MB** | [🌐 Tosho](https://animetosho.net/view/710500) • [🐱 Nyaa](https://nekobt.to/torrents/15618418425861) |
+| `[Doomdos] - Ling Wu Dalu - S01E239 [1080p IQ WEB-DL] [Lingwu Contin...` | **205.92 MB** | [🌐 Tosho](https://animetosho.net/view/710498) • [🐱 Nyaa](https://nyaa.si/view/2194845) |
+| `[AnoZu] Salaryman's Club S01 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264` | **16830.89 MB** | [🌐 Tosho](https://animetosho.net/view/710497) • [🐱 Nyaa](https://nekobt.to/torrents/15615663678990) |
+| `[ToonsHub] Even the Student Council Has Its Holes S01E07 REPACK 108...` | **632.00 MB** | [🌐 Tosho](https://animetosho.net/view/710496) • [🐱 Nyaa](https://nyaa.si/view/2194836) |
 | `[ASW] PSYREN - 07 [1080p HEVC x265 10Bit][AAC]` | **352.52 MB** | [🌐 Tosho](https://animetosho.net/view/710493) • [🐱 Nyaa](https://nyaa.si/view/2194832) |
 | `PSYREN S01E07 Melzez Door 1080p CR WEB-DL DDP2.0 H.264-Kitsune` | **1006.33 MB** | [🌐 Tosho](https://animetosho.net/view/710492) • [🐱 Nyaa](https://nyaa.si/view/2194830) |
 | `[SegsFansub] Nia Liston - The Merciless Maiden - 09 [1080p AMZN WEB...` | **1205.36 MB** | [🌐 Tosho](https://animetosho.net/view/710491) • [🐱 Nyaa](https://nekobt.to/torrents/15612586598406) |
 | `[ToonsHub] Uncles Obsession with Cute Things S01E10 REPACK 1080p CR...` | **1405.76 MB** | [🌐 Tosho](https://animetosho.net/view/710490) • [🐱 Nyaa](https://nekobt.to/torrents/15612443761155) |
-| `[Kozame] Odekake Kozame (Little Shark's Outings) - 95 [1080p] [24A9...` | **27.35 MB** | [🌐 Tosho](https://animetosho.net/view/710488) • [🐱 Nyaa](https://nyaa.si/view/2194826) |
-| `[Seigyoku] Mahou no Shimai LuluttoLilly - 22 (WEB 1080p H264 E-AC3)...` | **650.37 MB** | [🌐 Tosho](https://animetosho.net/view/710487) • [🐱 Nyaa](https://nekobt.to/torrents/15611567981571) |
-| `[SubsNoJutsu] Aoashi - S02E10 (1080p WEBRip x265 AAC) [E28C62B2]` | **483.62 MB** | [🌐 Tosho](https://animetosho.net/view/710485) • [🐱 Nyaa](https://nekobt.to/torrents/15611113730309) |
-| `[Ommex] Doraemon (2005) Episode 945 [ENG SUB][1080p x265 AAC]` | **508.57 MB** | [🌐 Tosho](https://animetosho.net/view/710481) • [🐱 Nyaa](https://nyaa.si/view/2194820) |
-| `[Doomdos] - Magical Girl Raising Project Restart - S01E10 [1080p OV...` | **351.43 MB** | [🌐 Tosho](https://animetosho.net/view/710477) • [🐱 Nyaa](https://nyaa.si/view/2194801) |
-| `[DKB] Dragon Ball Super: Beerus - S01E09 [1080p][HEVC x265 10bit][M...` | **778.10 MB** | [🌐 Tosho](https://animetosho.net/view/710478) • [🐱 Nyaa](https://nyaa.si/view/2194800) |
-| `[PHTMini] 5 Centimeters per Second (2007) (BD 1080p AV1 Opus 2.0) (...` | **1237.39 MB** | [🌐 Tosho](https://animetosho.net/view/710475) • [🐱 Nyaa](https://nekobt.to/torrents/15610709293569) |
-| `[PHTM] 5 Centimeters per Second (2007) (BD 1080p x264 Opus 2.0) (Mu...` | **3205.26 MB** | [🌐 Tosho](https://animetosho.net/view/710474) • [🐱 Nyaa](https://nekobt.to/torrents/15610587491840) |
-| `[BlackRabbit] Magic Knight Rayearth (1994) - S02 v2 [Bluray-1080p][...` | **13467.30 MB** | [🌐 Tosho](https://animetosho.net/view/710473) • [🐱 Nyaa](https://nekobt.to/torrents/15610435252994) |
-| `[BlackRabbit] Magic Knight Rayearth (1994) - S01 v2 [Bluray-1080p][...` | **10095.74 MB** | [🌐 Tosho](https://animetosho.net/view/710472) • [🐱 Nyaa](https://nekobt.to/torrents/15610386054148) |
-| `[AnoZu] Uncle's Obsession with Cute Things S01E10 REPACK 1080p CR W...` | **1406.13 MB** | [🌐 Tosho](https://animetosho.net/view/710471) • [🐱 Nyaa](https://nekobt.to/torrents/15610371245059) |
 
 ---
 <div align="center">
