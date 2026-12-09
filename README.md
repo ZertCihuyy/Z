@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-03.42.55_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-12.08.36_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -31,21 +31,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[Gecko] Super Psychic Policeman Chojo - S01E10 (超巡！超条先輩; Choujun! C...` | **668.54 MB** | [🌐 Tosho](https://animetosho.net/view/710743) • [🐱 Nyaa](https://nekobt.to/torrents/15640980106759) |
+| `[Gecko] The Guardian of Daxia - S01E23 (大夏守墓人; Daxia Shou Mu Ren) [...` | **121.32 MB** | [🌐 Tosho](https://animetosho.net/view/710742) • [🐱 Nyaa](https://nekobt.to/torrents/15640529405445) |
+| `[Spartanoah] Chitose Is in the Ramune Bottle - S01E22 [1080p CR WEB...` | **917.54 MB** | [🌐 Tosho](https://animetosho.net/view/710740) • [🐱 Nyaa](https://nekobt.to/torrents/15639523138050) |
+| `[Chihiro] Kyouran Reijou Nia Liston Byoujaku Reijou ni Tensei shita...` | **1125.35 MB** | [🌐 Tosho](https://animetosho.net/view/710736) • [🐱 Nyaa](https://nyaa.si/view/2195268) |
+| `Code.Geass.Dakkan.no.Roze.2024.S01.MULTI.audio.sub.1080p.BDRip.CUST...` | **31040.01 MB** | [🌐 Tosho](https://animetosho.net/view/710735) • [🐱 Nyaa](https://nyaa.si/view/2195263) |
+| `[sgt] Botan Kamiina Fully Blossoms When Drunk - S01E12 (WEB 1080p H...` | **1914.62 MB** | [🌐 Tosho](https://animetosho.net/view/710733) • [🐱 Nyaa](https://nekobt.to/torrents/15637481137153) |
+| `Paris ni Saku Etoile - Etoile de Paris sub [MovingLines][1080p] v2` | **4584.25 MB** | [🌐 Tosho](https://animetosho.net/view/710732) • [🐱 Nyaa](https://nyaa.si/view/2195258) |
+| `Ginga.Tetsudou.999.Eien.no.Tabibito.Emeraldas.Special.1980.MUTI.sub...` | **4158.04 MB** | [🌐 Tosho](https://animetosho.net/view/710731) • [🐱 Nyaa](https://nyaa.si/view/2195257) |
+| `Versailles.no.Bara.Movie.2025.MULTI.audio.sub.1080p.BDRip.CUSTOM.x2...` | **18855.64 MB** | [🌐 Tosho](https://animetosho.net/view/710730) • [🐱 Nyaa](https://nyaa.si/view/2195254) |
+| `Lupin.III.vs.Cats.Eye.ONA.2023.MULTI.audio.sub.1080p.BDRip.CUSTOM.x...` | **15222.59 MB** | [🌐 Tosho](https://animetosho.net/view/710729) • [🐱 Nyaa](https://nyaa.si/view/2195253) |
+| `[Trix] The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Li...` | **240.43 MB** | [🌐 Tosho](https://animetosho.net/view/710728) • [🐱 Nyaa](https://nekobt.to/torrents/15635787867654) |
+| `[AnoZu] One Piece S23E08 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264` | **1445.22 MB** | [🌐 Tosho](https://animetosho.net/view/710727) • [🐱 Nyaa](https://nekobt.to/torrents/15635573463040) |
+| `[FSP] Beyond Time's Gaze - 01-26 (1080p NHS) | 光阴之外 (batch)` | **9375.56 MB** | [🌐 Tosho](https://animetosho.net/view/710726) • [🐱 Nyaa](https://nyaa.si/view/2195249) |
+| `[AnoZu] Suikoden: The Anime S01E10 1080p CR WEB-DL AAC 2.0 H.264` | **894.12 MB** | [🌐 Tosho](https://animetosho.net/view/710725) • [🐱 Nyaa](https://nekobt.to/torrents/15634701021957) |
 | `[Erai-raws] Dark Machine the Animation - 09 [1080p CR WEBRip HEVC A...` | **340.11 MB** | [🌐 Tosho](https://animetosho.net/view/710724) • [🐱 Nyaa](https://nekobt.to/torrents/15634480933120) |
-| `[ASW] Ojisan wa Kawaii Mono ga Osuki. - 10v2 [1080p HEVC x265 10Bit...` | **187.82 MB** | [🌐 Tosho](https://animetosho.net/view/710723) • [🐱 Nyaa](https://nyaa.si/view/2195246) |
-| `[ASW] Soukyuu no Fafner Dead Aggressor - Behind the Line [1080p HEV...` | **625.65 MB** | [🌐 Tosho](https://animetosho.net/view/710721) • [🐱 Nyaa](https://nyaa.si/view/2195244) |
-| `[Ironclad] Red River (2026) - S01E23 (WEB 1080p AV1) | Sora wa Akai...` | **280.64 MB** | [🌐 Tosho](https://animetosho.net/view/710718) • [🐱 Nyaa](https://nekobt.to/torrents/15633913685252) |
-| `[ASW] Gensou Suikoden - 10 [1080p HEVC x265 10Bit][AAC]` | **296.01 MB** | [🌐 Tosho](https://animetosho.net/view/710717) • [🐱 Nyaa](https://nyaa.si/view/2195231) |
-| `[SubsPlease] Ojisan wa Kawaii Mono ga Osuki. - 10v2 (1080p) [9FCC55...` | **1380.19 MB** | [🌐 Tosho](https://animetosho.net/view/710716) • [🐱 Nyaa](https://nyaa.si/view/2195230) |
-| `[Delta] MASHLE： MAGIC AND MUSCLES S00E01 Mash Burnedead and the Mys...` | **747.12 MB** | [🌐 Tosho](https://animetosho.net/view/710713) • [🐱 Nyaa](https://nekobt.to/torrents/15633761110794) |
-| `[Erai-raws] Sora wa Akai Kawa no Hotori - 23 [1080p CR WEBRip HEVC ...` | **440.40 MB** | [🌐 Tosho](https://animetosho.net/view/710712) • [🐱 Nyaa](https://nekobt.to/torrents/15633465018889) |
-| `[SubsPlease] Gensou Suikoden - 10 (1080p) [19530393].mkv` | **897.68 MB** | [🌐 Tosho](https://animetosho.net/view/710711) • [🐱 Nyaa](https://nyaa.si/view/2195215) |
-| `[FrixySubs] Yasei no Last Boss ga Arawareta - S02E11 [1080p CR WEB-...` | **979.83 MB** | [🌐 Tosho](https://animetosho.net/view/710708) • [🐱 Nyaa](https://nekobt.to/torrents/15633043593221) |
-| `[ASW] Dark Machine - The Animation - 09 [1080p HEVC x265 10Bit][AAC]` | **238.40 MB** | [🌐 Tosho](https://animetosho.net/view/710707) • [🐱 Nyaa](https://nyaa.si/view/2195200) |
-| `[Onalrie] Dark Machine the Animation - S01E09 [1080p WEBRip AV1]` | **182.17 MB** | [🌐 Tosho](https://animetosho.net/view/710706) • [🐱 Nyaa](https://onalrie.app/torrent/9a2045f2-1e80-49bb-a980-d069009a6762) |
-| `[SubsPlease] Soukyuu no Fafner Dead Aggressor - Behind the Line (10...` | **2712.86 MB** | [🌐 Tosho](https://animetosho.net/view/710705) • [🐱 Nyaa](https://nyaa.si/view/2195198) |
-| `[Onalrie] Sora wa Akai Kawa no Hotori - S01E23 [1080p WEBRip AV1]` | **203.83 MB** | [🌐 Tosho](https://animetosho.net/view/710702) • [🐱 Nyaa](https://onalrie.app/torrent/923c0e74-ee44-48f7-bb0e-0ef57833dd37) |
-| `[SubsPlease] Dark Machine - The Animation - 09 (1080p) [C473AEF0].mkv` | **1332.65 MB** | [🌐 Tosho](https://animetosho.net/view/710700) • [🐱 Nyaa](https://nyaa.si/view/2195193) |
 
 ---
 <div align="center">
