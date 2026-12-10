@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-01.54.20_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-15.02.44_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -32,21 +32,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[ToonsHub] Magical Sisters LuluttoLilly S01E21 REPACK 1080p AMZN WE...` | **570.00 MB** | [🌐 Tosho](https://animetosho.net/view/711009) • [🐱 Nyaa](https://nekobt.to/torrents/15655099094285) |
-| `[SubsPlease] Huo Wang - 01 (1080p) [6BFCDD29].mkv` | **1979.95 MB** | [🌐 Tosho](https://animetosho.net/view/711007) • [🐱 Nyaa](https://nyaa.si/view/2195637) |
-| `[Erai-raws] Paw & Palaces - 13 (JA) [1080p CR WEBRip HEVC AAC][Mult...` | **351.98 MB** | [🌐 Tosho](https://animetosho.net/view/711005) • [🐱 Nyaa](https://nekobt.to/torrents/15654817602818) |
-| `[Prejudice-Studio] 乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录 Kyouran Reijou Nia L...` | **266.42 MB** | [🌐 Tosho](https://animetosho.net/view/711000) • [🐱 Nyaa](https://nyaa.si/view/2195633) |
-| `[Prejudice-Studio] 乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录 Kyouran Reijou Nia L...` | **299.60 MB** | [🌐 Tosho](https://animetosho.net/view/711001) • [🐱 Nyaa](https://nyaa.si/view/2195631) |
-| `[Prejudice-Studio] 乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录 Kyouran Reijou Nia L...` | **289.68 MB** | [🌐 Tosho](https://animetosho.net/view/711003) • [🐱 Nyaa](https://nyaa.si/view/2195629) |
-| `[ASW] Kikansha no Mahou wa Tokubetsu desu - 22 [1080p HEVC x265 10B...` | **270.05 MB** | [🌐 Tosho](https://animetosho.net/view/711002) • [🐱 Nyaa](https://nyaa.si/view/2195630) |
-| `[Prejudice-Studio] 乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录 Kyouran Reijou Nia L...` | **284.43 MB** | [🌐 Tosho](https://animetosho.net/view/710994) • [🐱 Nyaa](https://nyaa.si/view/2195628) |
-| `[Prejudice-Studio] 乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录 Kyouran Reijou Nia L...` | **284.37 MB** | [🌐 Tosho](https://animetosho.net/view/710995) • [🐱 Nyaa](https://nyaa.si/view/2195627) |
-| `[Prejudice-Studio] 乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录 Kyouran Reijou Nia L...` | **295.19 MB** | [🌐 Tosho](https://animetosho.net/view/710996) • [🐱 Nyaa](https://nyaa.si/view/2195626) |
-| `[Prejudice-Studio] 乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录 Kyouran Reijou Nia L...` | **277.14 MB** | [🌐 Tosho](https://animetosho.net/view/710997) • [🐱 Nyaa](https://nyaa.si/view/2195625) |
-| `[Prejudice-Studio] 乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录 Kyouran Reijou Nia L...` | **271.56 MB** | [🌐 Tosho](https://animetosho.net/view/710998) • [🐱 Nyaa](https://nyaa.si/view/2195624) |
-| `[Prejudice-Studio] 乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录 Kyouran Reijou Nia L...` | **271.19 MB** | [🌐 Tosho](https://animetosho.net/view/710999) • [🐱 Nyaa](https://nyaa.si/view/2195623) |
-| `[Prejudice-Studio] 乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录 Kyouran Reijou Nia L...` | **286.55 MB** | [🌐 Tosho](https://animetosho.net/view/710993) • [🐱 Nyaa](https://nyaa.si/view/2195621) |
-| `[NTRX] Reincarnated as a Sword - S02E11 (ADN WEBDL 1080p H.264 AAC ...` | **740.08 MB** | [🌐 Tosho](https://animetosho.net/view/710992) • [🐱 Nyaa](https://nekobt.to/torrents/15654368631561) |
+| `[ibuki] Botan Kamiina Fully Blossoms When Drunk S01 v2 (BD Remux 10...` | **79283.23 MB** | [🌐 Tosho](https://animetosho.net/view/711044) • [🐱 Nyaa](https://nekobt.to/torrents/15666497378830) |
+| `[ibuki] Botan Kamiina Fully Blossoms When Drunk S01 (BD 1080p AV1 F...` | **3841.08 MB** | [🌐 Tosho](https://animetosho.net/view/711043) • [🐱 Nyaa](https://nekobt.to/torrents/15666495824395) |
+| `[Shridhuu][1080p] GuAn / 一斩苍穹 / Yi Zhan Cangqiong - S01E14` | **522.85 MB** | [🌐 Tosho](https://animetosho.net/view/711040) • [🐱 Nyaa](https://nyaa.si/view/2195707) |
+| `Cardfight!! Vanguard 15th Anniversary Remastered S01E26 (WEBDL 1080...` | **775.19 MB** | [🌐 Tosho](https://animetosho.net/view/711038) • [🐱 Nyaa](https://nyaa.si/view/2195703) |
+| `Ghost Meets Gal! S01E10 (WEBDL 1080p x264 AAC) [S1PH3R]` | **60.17 MB** | [🌐 Tosho](https://animetosho.net/view/711039) • [🐱 Nyaa](https://nyaa.si/view/2195702) |
+| `[HuangSubs] Dao of the Bizarre Immortal Season 1 (1080p) | (Huo Wan...` | **1471.03 MB** | [🌐 Tosho](https://animetosho.net/view/711036) • [🐱 Nyaa](https://nyaa.si/view/2195700) |
+| `[ILikeTrains] TETSURYO! Meet With Tetsudou Musume - S01E09 1080p WE...` | **923.15 MB** | [🌐 Tosho](https://animetosho.net/view/711037) • [🐱 Nyaa](https://nekobt.to/torrents/15663771635981) |
+| `[ToonsHub] Ingoku Danchi Deviants Apartment Complex S01E05 1080p UN...` | **90.05 MB** | [🌐 Tosho](https://animetosho.net/view/711035) • [🐱 Nyaa](https://nyaa.si/view/2195692) |
+| `[Isekai] Tensei Shitara Ken Deshita Season 2 - 11 (ADN WEB-DL 1080p...` | **809.38 MB** | [🌐 Tosho](https://animetosho.net/view/711034) • [🐱 Nyaa](https://nyaa.si/view/2195691) |
+| `[Gecko] The Guardian of Daxia - S01E24 (大夏守墓人; Daxia Shou Mu Ren) [...` | **122.68 MB** | [🌐 Tosho](https://animetosho.net/view/711033) • [🐱 Nyaa](https://nyaa.si/view/2195687) |
+| `[Headpatter] Twilight of the Dark Master (1997) (AMZN WEB-DL 1080p ...` | **1486.21 MB** | [🌐 Tosho](https://animetosho.net/view/711032) • [🐱 Nyaa](https://nyaa.si/view/2195685) |
+| `[GapMoe] Lord of Mysteries (2025) S00 (1080p Web AVC AAC 2.0)` | **7966.89 MB** | [🌐 Tosho](https://animetosho.net/view/711031) • [🐱 Nyaa](https://nekobt.to/torrents/15659412374795) |
+| `[GapMoe] Lord of Mysteries (2025) S01 (1080p Web AVC Dual-Audio DD+...` | **23352.71 MB** | [🌐 Tosho](https://animetosho.net/view/711030) • [🐱 Nyaa](https://nekobt.to/torrents/15659411431693) |
+| `[GapMoe] Nia Liston The Merciless Maiden (2026) S01E10 (1080p Web A...` | **948.61 MB** | [🌐 Tosho](https://animetosho.net/view/711029) • [🐱 Nyaa](https://nekobt.to/torrents/15659363614474) |
+| `[GapMoe] Nia Liston The Merciless Maiden (2026) S01E09 (1080p Web A...` | **977.15 MB** | [🌐 Tosho](https://animetosho.net/view/711028) • [🐱 Nyaa](https://nekobt.to/torrents/15658838366217) |
 
 ---
 <div align="center">
