@@ -1,5 +1,5 @@
 {
-  "last_update": "11/12/2026, 08.28.17",
+  "last_update": "11/12/2026, 23.59.46",
   "hari": "Jumat",
   "data": [
     {
@@ -28,7 +28,7 @@
           "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220855-1JzSQMuPBNYp.jpg"
         },
         "genres": [
-          "Slice of Life"
+          "Action"
         ]
       }
     },
@@ -110,6 +110,22 @@
           "Action",
           "Adventure",
           "Sports"
+        ]
+      }
+    },
+    {
+      "airingAt": 1796988600,
+      "media": {
+        "id": 218039,
+        "title": {
+          "romaji": "DemVAMPS"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218039-7bOS2WhKremm.jpg"
+        },
+        "genres": [
+          "Action",
+          "Supernatural"
         ]
       }
     },
