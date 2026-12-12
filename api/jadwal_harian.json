@@ -1,62 +1,32 @@
 {
-  "last_update": "11/12/2026, 23.59.46",
-  "hari": "Jumat",
+  "last_update": "12/12/2026, 15.41.17",
+  "hari": "Sabtu",
   "data": [
     {
-      "airingAt": 1796950200,
+      "airingAt": 1797030000,
       "media": {
-        "id": 217577,
+        "id": 214703,
         "title": {
-          "romaji": "Mazenchu"
+          "romaji": "Ghost Meets Gal!"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217577-bYfoFScj9Pwi.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214703-iXoaVH6UkiZd.png"
         },
         "genres": [
-          "Slice of Life"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796954400,
-      "media": {
-        "id": 220855,
-        "title": {
-          "romaji": "Tirori Mix (2026)"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220855-1JzSQMuPBNYp.jpg"
-        },
-        "genres": [
-          "Action"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796958000,
-      "media": {
-        "id": 202846,
-        "title": {
-          "romaji": "Zhen Hun Jie 5"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png"
-        },
-        "genres": [
-          "Action",
+          "Comedy",
           "Fantasy"
         ]
       }
     },
     {
-      "airingAt": 1796982000,
+      "airingAt": 1797031800,
       "media": {
-        "id": 194207,
+        "id": 212308,
         "title": {
-          "romaji": "Pan Dorobou"
+          "romaji": "Pan no Akachan (TV)"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194207-7n4M6jOwLdcF.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212308-HUdh20Djd7cm.jpg"
         },
         "genres": [
           "Comedy"
@@ -64,80 +34,61 @@
       }
     },
     {
-      "airingAt": 1796982900,
+      "airingAt": 1797035160,
       "media": {
-        "id": 158871,
+        "id": 183231,
         "title": {
-          "romaji": "Pocket Monsters (2023)"
+          "romaji": "Rilakkuma"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx158871-GBM9AMDfDRSu.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png"
         },
         "genres": [
-          "Action",
-          "Adventure",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796983200,
-      "media": {
-        "id": 146004,
-        "title": {
-          "romaji": "Girigiri Warukunai Watame"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx146004-hH08KAB1yHlN.png"
-        },
-        "genres": [
-          "Comedy",
+          "Fantasy",
           "Slice of Life"
         ]
       }
     },
     {
-      "airingAt": 1796983200,
+      "airingAt": 1797035400,
       "media": {
-        "id": 165159,
+        "id": 214968,
         "title": {
-          "romaji": "BEYBLADE X"
+          "romaji": "Nezumi-kun no Chokki (TV) 2nd Season"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx165159-aCFC9Sng7t4M.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214968-rrPSP2nKF40C.jpg"
         },
         "genres": [
-          "Action",
-          "Adventure",
-          "Sports"
+          "Fantasy"
         ]
       }
     },
     {
-      "airingAt": 1796988600,
+      "airingAt": 1797035400,
       "media": {
-        "id": 218039,
+        "id": 216557,
         "title": {
-          "romaji": "DemVAMPS"
+          "romaji": "Keroro Gunsou☆"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218039-7bOS2WhKremm.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216557-b72dAqbVEDO7.jpg"
         },
         "genres": [
-          "Action",
-          "Supernatural"
+          "Comedy",
+          "Sci-Fi"
         ]
       }
     },
     {
-      "airingAt": 1796990400,
+      "airingAt": 1797037200,
       "media": {
-        "id": 203275,
+        "id": 214260,
         "title": {
-          "romaji": "Demons' Crest"
+          "romaji": "Zeri Feisheng"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214260-m2fg5OwduwSt.jpg"
         },
         "genres": [
           "Action",
@@ -147,101 +98,154 @@
       }
     },
     {
-      "airingAt": 1796991900,
+      "airingAt": 1797040800,
       "media": {
-        "id": 216895,
+        "id": 137683,
         "title": {
-          "romaji": "Aoki Denshou: Welsh & Shedar"
+          "romaji": "Douluo Dalu 2: Jueshi Tangmen"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216895-Ofx4FSKFa4CQ.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137683-IMuvIECdZNBh.png"
         },
         "genres": [
+          "Action",
           "Adventure",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796997600,
-      "media": {
-        "id": 195516,
-        "title": {
-          "romaji": "Kusuriya no Hitorigoto 3rd Season"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg"
-        },
-        "genres": [
-          "Drama",
-          "Mystery"
-        ]
-      }
-    },
-    {
-      "airingAt": 1796999400,
-      "media": {
-        "id": 205909,
-        "title": {
-          "romaji": "Hotaru no Yomeiri"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg"
-        },
-        "genres": [
-          "Drama",
+          "Fantasy",
           "Romance"
         ]
       }
     },
     {
-      "airingAt": 1796999400,
+      "airingAt": 1797044400,
       "media": {
-        "id": 204650,
+        "id": 202851,
         "title": {
-          "romaji": "Tougen Anki: Nikko・Kegon no Taki-hen"
+          "romaji": "Fanren Xiu Xian Zhuan Di Wu Ji"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204650-cAQOzQ84Lwk8.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202851-iHwg4I1NdfMx.jpg"
         },
         "genres": [
           "Action",
-          "Mystery",
-          "Supernatural"
+          "Adventure",
+          "Fantasy"
         ]
       }
     },
     {
-      "airingAt": 1797001200,
+      "airingAt": 1797060540,
       "media": {
-        "id": 203490,
+        "id": 209709,
         "title": {
-          "romaji": "Uchi no Otouto-domo ga Sumimasen"
+          "romaji": "Sirotan"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203490-YQXiymUiDQNA.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209709-Wz8BKL1fm5MC.png"
+        },
+        "genres": []
+      }
+    },
+    {
+      "airingAt": 1797060600,
+      "media": {
+        "id": 966,
+        "title": {
+          "romaji": "Crayon Shin-chan"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b966-QUCdKAk4ls9J.jpg"
         },
         "genres": [
           "Comedy",
-          "Romance",
+          "Ecchi",
           "Slice of Life"
         ]
       }
     },
     {
-      "airingAt": 1797006180,
+      "airingAt": 1797062400,
       "media": {
-        "id": 178083,
+        "id": 8687,
         "title": {
-          "romaji": "Tokyo Revengers: Santen Sensou-hen"
+          "romaji": "Doraemon (2005)"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b8687-bBnJMGnih4PT.jpg"
+        },
+        "genres": [
+          "Adventure",
+          "Comedy",
+          "Sci-Fi"
+        ]
+      }
+    },
+    {
+      "airingAt": 1797064200,
+      "media": {
+        "id": 195571,
+        "title": {
+          "romaji": "Shuiro no Kamen"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195571-fvj7u5GI7BRT.jpg"
         },
         "genres": [
           "Action",
           "Drama",
-          "Romance",
+          "Supernatural"
+        ]
+      }
+    },
+    {
+      "airingAt": 1797066000,
+      "media": {
+        "id": 235,
+        "title": {
+          "romaji": "Meitantei Conan"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg"
+        },
+        "genres": [
+          "Adventure",
+          "Comedy",
+          "Mystery",
+          "Psychological"
+        ]
+      }
+    },
+    {
+      "airingAt": 1797067500,
+      "media": {
+        "id": 212799,
+        "title": {
+          "romaji": "Marronnier Oukoku no Shichinin no Kishi"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png"
+        },
+        "genres": [
+          "Drama",
+          "Fantasy",
+          "Romance"
+        ]
+      }
+    },
+    {
+      "airingAt": 1797069600,
+      "media": {
+        "id": 205907,
+        "title": {
+          "romaji": "Huo Wang"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205907-kwoIib8HTf1r.jpg"
+        },
+        "genres": [
+          "Adventure",
+          "Drama",
+          "Horror",
+          "Psychological",
           "Supernatural"
         ]
       }
