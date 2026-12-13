@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-07.37.10_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-20.52.31_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `Ranma 1 2 2024 S03E11 MULTi 1080p NF WEB-DL AAC2.0 x264-Tsundere-Ra...` | **872.20 MB** | [🌐 Tosho](https://animetosho.net/view/711786) • [🐱 Nyaa](https://nekobt.to/torrents/15726550994959) |
-| `Ranma 1 2 2024 S03E11 MULTi 1080p NF WEB-DL AAC2.0 AV1-Tsundere-Raw...` | **279.41 MB** | [🌐 Tosho](https://animetosho.net/view/711785) • [🐱 Nyaa](https://nekobt.to/torrents/15726543529486) |
-| `WELSH and SHEDARS S01E01-E06 1080p NF WEB-DL MULTi DDP2.0 H.264-VAR...` | **5485.80 MB** | [🌐 Tosho](https://animetosho.net/view/711784) • [🐱 Nyaa](https://nyaa.si/view/2196795) |
-| `WELSH and SHEDARS S01E01-E06 1080p NF WEB-DL DUAL DDP2.0 H.264-VARY...` | **5287.37 MB** | [🌐 Tosho](https://animetosho.net/view/711783) • [🐱 Nyaa](https://nyaa.si/view/2196794) |
-| `WELSH and SHEDARS S01E07 Zabelles Meal 1080p NF WEB-DL MULTI DDP2.0...` | **915.46 MB** | [🌐 Tosho](https://animetosho.net/view/711781) • [🐱 Nyaa](https://nyaa.si/view/2196792) |
-| `WELSH and SHEDARS S01E07 Zabelles Meal 1080p NF WEB-DL DUAL DDP2.0 ...` | **881.17 MB** | [🌐 Tosho](https://animetosho.net/view/711782) • [🐱 Nyaa](https://nyaa.si/view/2196791) |
-| `[Feibanyama] Dragon Ball Super Beerus S01E04V2 [CR WebRip 1080p H26...` | **759.01 MB** | [🌐 Tosho](https://animetosho.net/view/711774) • [🐱 Nyaa](https://nyaa.si/view/2196783) |
-| `[Erai-raws] Zombie Sagashitemasu - 10 [1080p CR WEBRip HEVC AAC][Mu...` | **538.51 MB** | [🌐 Tosho](https://animetosho.net/view/711773) • [🐱 Nyaa](https://nyaa.si/view/2196782) |
-| `[Bloat] Ranma ½ (2024) - S03E11 (WEB 1080p HEVC AAC) [Dual-Audio] |...` | **1576.57 MB** | [🌐 Tosho](https://animetosho.net/view/711780) • [🐱 Nyaa](https://nekobt.to/torrents/15725298990336) |
-| `[Erai-raws] Kashita Maryoku wa ~Revo Barai~ de Kyousei Choushuu - 1...` | **621.70 MB** | [🌐 Tosho](https://animetosho.net/view/711770) • [🐱 Nyaa](https://nyaa.si/view/2196779) |
-| `[R-Archive, loroid] Arashi no Yoru ni | あらしのよるに | One Stormy Night ...` | **16198.71 MB** | [🌐 Tosho](https://animetosho.net/view/711767) • [🐱 Nyaa](https://nyaa.si/view/2196778) |
-| `[DKB] Ranma ½ (2024) - S03E11 [1080p][HEVC x265 10bit][Dual-Audio][...` | **516.30 MB** | [🌐 Tosho](https://animetosho.net/view/711763) • [🐱 Nyaa](https://nyaa.si/view/2196773) |
-| `[Anime Time] Magical Explorer - S01E12 [1080p][HEVC 10bit x265][AAC...` | **656.22 MB** | [🌐 Tosho](https://animetosho.net/view/711760) • [🐱 Nyaa](https://nyaa.si/view/2196772) |
-| `[Anime Time] Black Clover - S02E09 [1080p][HEVC 10bit x265][AAC][Du...` | **695.28 MB** | [🌐 Tosho](https://animetosho.net/view/711759) • [🐱 Nyaa](https://nyaa.si/view/2196771) |
-| `[Erai-raws] Magical Explorer - 12 [1080p CR WEBRip HEVC AAC][MultiS...` | **500.07 MB** | [🌐 Tosho](https://animetosho.net/view/711758) • [🐱 Nyaa](https://nyaa.si/view/2196768) |
+| `[ToonsHub] Ace of Diamond S04E22 1080p NF WEB-DL AAC2.0 H.264 (Diam...` | **859.96 MB** | [🌐 Tosho](https://animetosho.net/view/711884) • [🐱 Nyaa](https://nyaa.si/view/2196967) |
+| `[ToonsHub] Ace of Diamond S04E21 1080p NF WEB-DL AAC2.0 H.264 (Mult...` | **860.35 MB** | [🌐 Tosho](https://animetosho.net/view/711883) • [🐱 Nyaa](https://nekobt.to/torrents/15738672018954) |
+| `Mission Yozakura Family S02E22 SUBFRENCH 1080p DSNP WEB-DL AAC2.0 H...` | **830.53 MB** | [🌐 Tosho](https://animetosho.net/view/711881) • [🐱 Nyaa](https://nekobt.to/torrents/15738660939273) |
+| `[Ironclad] KAMUI: He's Behind You - S01 (WEB 1080p AV1) | Ushiro no...` | **2885.09 MB** | [🌐 Tosho](https://animetosho.net/view/711880) • [🐱 Nyaa](https://nekobt.to/torrents/15738223259660) |
+| `[Judas] Dia no Ace (Ace of the Diamond) - S04E23 [1080p][HEVC x265 ...` | **317.24 MB** | [🌐 Tosho](https://animetosho.net/view/711877) • [🐱 Nyaa](https://nyaa.si/view/2196947) |
+| `[Shridhuu][1080p] Dao of the Bizarre Immortal / 火旺 / Huo Wang / 道诡异...` | **816.38 MB** | [🌐 Tosho](https://animetosho.net/view/711874) • [🐱 Nyaa](https://nyaa.si/view/2196945) |
+| `Aoashi S02E08 Aim Higher 1080p CR WEB-DL MULTi AAC2.0 H.264-VARYG (...` | **1633.11 MB** | [🌐 Tosho](https://animetosho.net/view/711870) • [🐱 Nyaa](https://nyaa.si/view/2196943) |
+| `[ASW] Ace of Diamond Act II S2 - 23 [1080p HEVC x265 10Bit][AAC]` | **336.54 MB** | [🌐 Tosho](https://animetosho.net/view/711869) • [🐱 Nyaa](https://nyaa.si/view/2196942) |
+| `[Onalrie] Ao Ashi - S02E11 [1080p WEBRip AV1]` | **205.40 MB** | [🌐 Tosho](https://animetosho.net/view/711868) • [🐱 Nyaa](https://onalrie.app/torrent/a1db41c9-893d-4cfb-ad2a-bd1d144028db) |
+| `[ASW] Ao Ashi S2 - 11 [1080p HEVC x265 10Bit][AAC]` | **230.10 MB** | [🌐 Tosho](https://animetosho.net/view/711867) • [🐱 Nyaa](https://nyaa.si/view/2196941) |
+| `[Trix] Blue Box S02E10 1080p NF WEB-DL Opus2.0 AV1 (Multi-Audio / D...` | **185.57 MB** | [🌐 Tosho](https://animetosho.net/view/711864) • [🐱 Nyaa](https://nyaa.si/view/2196940) |
+| `[Onalrie] Diamond no Ace Act II S02 Part 2 - E10 [1080p WEBRip AV1]...` | **251.34 MB** | [🌐 Tosho](https://animetosho.net/view/711862) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2166292) |
+| `[Judas] Ao no Hako (Blue Box) - S02E10 [1080p][HEVC x265 10bit][Dua...` | **431.44 MB** | [🌐 Tosho](https://animetosho.net/view/711861) • [🐱 Nyaa](https://nyaa.si/view/2196937) |
+| `[Doomdos] - Ao Ashi - S02E11 [1080p IQ WEB-DL] [Aoashi]` | **240.90 MB** | [🌐 Tosho](https://animetosho.net/view/711860) • [🐱 Nyaa](https://nyaa.si/view/2196936) |
+| `Aoashi S02E08 MULTi AD 1080p CR WEB-DL AAC2.0 x264-Tsundere-Raws (V...` | **1500.39 MB** | [🌐 Tosho](https://animetosho.net/view/711876) • [🐱 Nyaa](https://nekobt.to/torrents/15734616260352) |
 
 ---
 <div align="center">
