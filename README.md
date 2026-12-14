@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-20.52.31_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-11.48.45_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -9,45 +9,38 @@
 
 ---
 
-### 📅 Jadwal Rilis Hari Ini: **Minggu**
+### 📅 Jadwal Rilis Hari Ini: **Senin**
 | Poster | Jam (WIB) | Judul Anime | Genre |
 | :---: | :---: | --- | --- |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204269-fTR4iyVjTHiC.png" width="45" style="border-radius: 4px;"> | `05.00` | **[Odekake Kozame Season 2](https://anilist.co/anime/204269)** | *Slice of Life* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213298-ymB1Sw0yDZ0Y.jpg" width="45" style="border-radius: 4px;"> | `05.00` | **[Yuruyuru Zukan](https://anilist.co/anime/213298)** | *-* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218011-dPgr1MlfSuhH.jpg" width="45" style="border-radius: 4px;"> | `05.00` | **[Tanuki to Kitsune (TV)](https://anilist.co/anime/218011)** | *Comedy* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185646-2eGmsnaSHiLC.jpg" width="45" style="border-radius: 4px;"> | `06.00` | **[Koupen-chan](https://anilist.co/anime/185646)** | *Slice of Life* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202957-fxZGgJTvwXzP.jpg" width="45" style="border-radius: 4px;"> | `06.30` | **[Meitantei Precure!](https://anilist.co/anime/202957)** | *Mahou Shoujo, Mystery* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216860-ghfSopHbPVNa.png" width="45" style="border-radius: 4px;"> | `07.16` | **[Punirunes Puni 4](https://anilist.co/anime/216860)** | *Slice of Life* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206523-2IaJCk4R7i63.jpg" width="45" style="border-radius: 4px;"> | `07.30` | **[Onegai AiPri](https://anilist.co/anime/206523)** | *Music* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b217787-NHLlgGiqy59P.jpg" width="45" style="border-radius: 4px;"> | `08.00` | **[Pop Pap Polters](https://anilist.co/anime/217787)** | *Slice of Life* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155723-hM261Imc5yfd.png" width="45" style="border-radius: 4px;"> | `09.00` | **[Wushen Zhuzai: Da Wei Pian](https://anilist.co/anime/155723)** | *Action, Fantasy* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213356-nYFTX2yeMBd5.jpg" width="45" style="border-radius: 4px;"> | `09.00` | **[Guangyin Zhi Wai 2](https://anilist.co/anime/213356)** | *Action, Adventure, Fantasy* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206215-bmriRWFtSSo0.jpg" width="45" style="border-radius: 4px;"> | `09.00` | **[Wu Dong Qiankun 7](https://anilist.co/anime/206215)** | *Action, Adventure, Fantasy* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg" width="45" style="border-radius: 4px;"> | `14.30` | **[Ao no Hako Season 2](https://anilist.co/anime/189123)** | *Romance, Slice of Life, Sports* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg" width="45" style="border-radius: 4px;"> | `15.00` | **[Aoashi 2nd Season](https://anilist.co/anime/191788)** | *Sports* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213657-ORNXVEBCjXaz.jpg" width="45" style="border-radius: 4px;"> | `15.00` | **[Yozakura-san Chi no Daisakusen 2nd Season Part 2](https://anilist.co/anime/213657)** | *Action, Comedy, Romance* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213658-D3BPJaqawLxS.png" width="45" style="border-radius: 4px;"> | `15.30` | **[Diamond no Ace act II: Second Season Part 2](https://anilist.co/anime/213658)** | *Sports* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218217-crIGlnQDg0bJ.png" width="45" style="border-radius: 4px;"> | `01.00` | **[JK Dark Summoner to Deki......Dei Nai!?](https://anilist.co/anime/218217)** | *Comedy, Ecchi, Fantasy, Romance* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137653-1wHbCVvABGOr.png" width="45" style="border-radius: 4px;"> | `09.00` | **[Xian Ni](https://anilist.co/anime/137653)** | *Action, Adventure, Drama, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png" width="45" style="border-radius: 4px;"> | `09.00` | **[Yuusanchi! from Yuuhachi](https://anilist.co/anime/214593)** | *Comedy, Slice of Life* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218532-I1GCprJrJ5sm.png" width="45" style="border-radius: 4px;"> | `10.00` | **[Maomao no Hitorigoto 3rd Season](https://anilist.co/anime/218532)** | *Comedy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218938-i29Q90gbQcZQ.png" width="45" style="border-radius: 4px;"> | `16.00` | **[Hotaru no Yomeiri: Choitashi](https://anilist.co/anime/218938)** | *Comedy, Romance* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg" width="45" style="border-radius: 4px;"> | `19.30` | **[Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.](https://anilist.co/anime/207191)** | *Fantasy, Romance* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg" width="45" style="border-radius: 4px;"> | `20.00` | **[Tensei Goblin Dakedo Shitsumon Aru?](https://anilist.co/anime/209219)** | *Action, Adventure, Comedy, Drama, Fantasy, Romance* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg" width="45" style="border-radius: 4px;"> | `21.00` | **[PSYЯEN](https://anilist.co/anime/204011)** | *Action, Adventure, Sci-Fi* |
 
 ### 📥 Rilisan Terbaru (1080p)
 > *Otomatis dipindai dari database Animetosho XYZ & Nyaa.*
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[ToonsHub] Ace of Diamond S04E22 1080p NF WEB-DL AAC2.0 H.264 (Diam...` | **859.96 MB** | [🌐 Tosho](https://animetosho.net/view/711884) • [🐱 Nyaa](https://nyaa.si/view/2196967) |
-| `[ToonsHub] Ace of Diamond S04E21 1080p NF WEB-DL AAC2.0 H.264 (Mult...` | **860.35 MB** | [🌐 Tosho](https://animetosho.net/view/711883) • [🐱 Nyaa](https://nekobt.to/torrents/15738672018954) |
-| `Mission Yozakura Family S02E22 SUBFRENCH 1080p DSNP WEB-DL AAC2.0 H...` | **830.53 MB** | [🌐 Tosho](https://animetosho.net/view/711881) • [🐱 Nyaa](https://nekobt.to/torrents/15738660939273) |
-| `[Ironclad] KAMUI: He's Behind You - S01 (WEB 1080p AV1) | Ushiro no...` | **2885.09 MB** | [🌐 Tosho](https://animetosho.net/view/711880) • [🐱 Nyaa](https://nekobt.to/torrents/15738223259660) |
-| `[Judas] Dia no Ace (Ace of the Diamond) - S04E23 [1080p][HEVC x265 ...` | **317.24 MB** | [🌐 Tosho](https://animetosho.net/view/711877) • [🐱 Nyaa](https://nyaa.si/view/2196947) |
-| `[Shridhuu][1080p] Dao of the Bizarre Immortal / 火旺 / Huo Wang / 道诡异...` | **816.38 MB** | [🌐 Tosho](https://animetosho.net/view/711874) • [🐱 Nyaa](https://nyaa.si/view/2196945) |
-| `Aoashi S02E08 Aim Higher 1080p CR WEB-DL MULTi AAC2.0 H.264-VARYG (...` | **1633.11 MB** | [🌐 Tosho](https://animetosho.net/view/711870) • [🐱 Nyaa](https://nyaa.si/view/2196943) |
-| `[ASW] Ace of Diamond Act II S2 - 23 [1080p HEVC x265 10Bit][AAC]` | **336.54 MB** | [🌐 Tosho](https://animetosho.net/view/711869) • [🐱 Nyaa](https://nyaa.si/view/2196942) |
-| `[Onalrie] Ao Ashi - S02E11 [1080p WEBRip AV1]` | **205.40 MB** | [🌐 Tosho](https://animetosho.net/view/711868) • [🐱 Nyaa](https://onalrie.app/torrent/a1db41c9-893d-4cfb-ad2a-bd1d144028db) |
-| `[ASW] Ao Ashi S2 - 11 [1080p HEVC x265 10Bit][AAC]` | **230.10 MB** | [🌐 Tosho](https://animetosho.net/view/711867) • [🐱 Nyaa](https://nyaa.si/view/2196941) |
-| `[Trix] Blue Box S02E10 1080p NF WEB-DL Opus2.0 AV1 (Multi-Audio / D...` | **185.57 MB** | [🌐 Tosho](https://animetosho.net/view/711864) • [🐱 Nyaa](https://nyaa.si/view/2196940) |
-| `[Onalrie] Diamond no Ace Act II S02 Part 2 - E10 [1080p WEBRip AV1]...` | **251.34 MB** | [🌐 Tosho](https://animetosho.net/view/711862) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2166292) |
-| `[Judas] Ao no Hako (Blue Box) - S02E10 [1080p][HEVC x265 10bit][Dua...` | **431.44 MB** | [🌐 Tosho](https://animetosho.net/view/711861) • [🐱 Nyaa](https://nyaa.si/view/2196937) |
-| `[Doomdos] - Ao Ashi - S02E11 [1080p IQ WEB-DL] [Aoashi]` | **240.90 MB** | [🌐 Tosho](https://animetosho.net/view/711860) • [🐱 Nyaa](https://nyaa.si/view/2196936) |
-| `Aoashi S02E08 MULTi AD 1080p CR WEB-DL AAC2.0 x264-Tsundere-Raws (V...` | **1500.39 MB** | [🌐 Tosho](https://animetosho.net/view/711876) • [🐱 Nyaa](https://nekobt.to/torrents/15734616260352) |
+| `Ghost Meets Gal! S01E11 (WEBDL 1080p x264 AAC) [S1PH3R]` | **59.71 MB** | [🌐 Tosho](https://animetosho.net/view/712099) • [🐱 Nyaa](https://nyaa.si/view/2197319) |
+| `Cardfight!! Vanguard 15th Anniversary Remastered S01E27 (WEBDL 1080...` | **774.91 MB** | [🌐 Tosho](https://animetosho.net/view/712100) • [🐱 Nyaa](https://nyaa.si/view/2197318) |
+| `[Doomdos] - Fanren Xiu Xian Zhuan - S05E204 [1080p BILIBILI INTERNA...` | **641.06 MB** | [🌐 Tosho](https://animetosho.net/view/712098) • [🐱 Nyaa](https://nyaa.si/view/2197317) |
+| `Dragon.Ball.Super.Beerus.S01E10.CR.1080p.WEBRip.10bits.x265-Rapta` | **374.74 MB** | [🌐 Tosho](https://animetosho.net/view/712097) • [🐱 Nyaa](https://nyaa.si/view/2197307) |
+| `[Doomdos] - Ling Wu Dalu - S01E241 [1080p IQ WEB-DL] [Lingwu Contin...` | **194.67 MB** | [🌐 Tosho](https://animetosho.net/view/712094) • [🐱 Nyaa](https://nyaa.si/view/2197302) |
+| `[BlackRose] Hello, I am a Witch and My Crush Wants Me to Make a Lov...` | **1345.16 MB** | [🌐 Tosho](https://animetosho.net/view/712093) • [🐱 Nyaa](https://nekobt.to/torrents/15749852165900) |
+| `[Yameii] Reborn as a Space Mercenary: I Woke Up Piloting the Strong...` | **1385.37 MB** | [🌐 Tosho](https://animetosho.net/view/712091) • [🐱 Nyaa](https://nyaa.si/view/2197267) |
+| `[INDEX] Ao Ashi S01E01-E24 1080p WEB-DL AAC2.0 x264 (MULTi-SUBS, PT...` | **29799.35 MB** | [🌐 Tosho](https://animetosho.net/view/712087) • [🐱 Nyaa](https://nekobt.to/torrents/15747341869571) |
+| `[Mr. Yosha] Dragon Ball Super Beerus - S01E10 (CR WEB 1080p DDP 2.0...` | **2114.87 MB** | [🌐 Tosho](https://animetosho.net/view/712081) • [🐱 Nyaa](https://nyaa.si/view/2197246) |
+| `[T1GGR] Mobile Suit Gundam Wing - S01 [Bluray-1080p][AV1][Opus-2.0]...` | **13050.18 MB** | [🌐 Tosho](https://animetosho.net/view/712085) • [🐱 Nyaa](https://nekobt.to/torrents/15747143734026) |
+| `[SubsNoJutsu] Black Clover - S02E11 (1080p WEB x265 AAC) [FAE9A7A9]` | **668.65 MB** | [🌐 Tosho](https://animetosho.net/view/712083) • [🐱 Nyaa](https://nekobt.to/torrents/15747074813189) |
+| `[AnoZu] Dragon Ball Super: Beerus S01E10 1080p CR WEB-DL AAC 2.0 H.264` | **1224.33 MB** | [🌐 Tosho](https://animetosho.net/view/712080) • [🐱 Nyaa](https://nyaa.si/view/2197245) |
+| `[AnoZu] Overgeared S01E12 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264 ...` | **1449.83 MB** | [🌐 Tosho](https://animetosho.net/view/712078) • [🐱 Nyaa](https://nyaa.si/view/2197244) |
+| `[AnoZu] As a Reincarnated Aristocrat, I'll Use My Appraisal Skill t...` | **956.92 MB** | [🌐 Tosho](https://animetosho.net/view/712079) • [🐱 Nyaa](https://nyaa.si/view/2197243) |
+| `[AnoZu] Full Clearing Another World under a Goddess with Zero Belie...` | **935.61 MB** | [🌐 Tosho](https://animetosho.net/view/712076) • [🐱 Nyaa](https://nyaa.si/view/2197242) |
 
 ---
 <div align="center">
