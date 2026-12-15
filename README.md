@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-04.44.34_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-22.47.25_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -28,21 +28,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[ToonsHub] Girls Band Cry S01 1080p CR WEB-DL AAC2.0 H.264 (Multi-S...` | **18405.21 MB** | [🌐 Tosho](https://animetosho.net/view/712231) • [🐱 Nyaa](https://nekobt.to/torrents/15768277085957) |
-| `PSYREN.S01E08.Legacy.News.1080p.CR.WEB-DL.DDP2.0.H.264-Kitsune` | **1086.91 MB** | [🌐 Tosho](https://animetosho.net/view/712230) • [🐱 Nyaa](https://nyaa.si/view/2197512) |
-| `[Trix] I Want to End this Love Game S01 (Batch) [BDRip 1080p AV1 Op...` | **1970.45 MB** | [🌐 Tosho](https://animetosho.net/view/712229) • [🐱 Nyaa](https://nyaa.si/view/2197511) |
-| `[Erai-raws] As a Reincarnated Aristocrat, I'll Use My Appraisal Ski...` | **288.79 MB** | [🌐 Tosho](https://animetosho.net/view/712228) • [🐱 Nyaa](https://nekobt.to/torrents/15767651488512) |
-| `[Erai-raws] Tensei Goblin dakedo Shitsumon Aru - 11 [1080p CR WEBRi...` | **683.08 MB** | [🌐 Tosho](https://animetosho.net/view/712227) • [🐱 Nyaa](https://nekobt.to/torrents/15767587274245) |
-| `[SubsNoJutsu] Firefly Wedding - S01E06 (1080p WEB x265 AAC) [52317269]` | **315.43 MB** | [🌐 Tosho](https://animetosho.net/view/712226) • [🐱 Nyaa](https://nekobt.to/torrents/15766978113796) |
-| `[BlackRabbit] Undead Unluck (2023) - S00 v2 [WEBDL-1080p][Opus 2.0]...` | **1117.73 MB** | [🌐 Tosho](https://animetosho.net/view/712224) • [🐱 Nyaa](https://nekobt.to/torrents/15766286882563) |
-| `[Erai-raws] Psyren - 08 [1080p CR WEBRip HEVC AAC][MultiSub][2BE4C995]` | **771.55 MB** | [🌐 Tosho](https://animetosho.net/view/712222) • [🐱 Nyaa](https://nekobt.to/torrents/15766000067074) |
-| `[Onalrie] Dragon Ball Super Beerus - S01E10 [1080p WEBRip AV1].mkv` | **458.07 MB** | [🌐 Tosho](https://animetosho.net/view/712221) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2167462) |
-| `[Erai-raws] Dragon Ball Super: Beerus - 10 [1080p CR WEBRip HEVC AA...` | **619.67 MB** | [🌐 Tosho](https://animetosho.net/view/712220) • [🐱 Nyaa](https://nekobt.to/torrents/15765744628238) |
-| `[Onalrie] Hotel Inhumans - S02E11 [1080p WEBRip AV1]` | **222.67 MB** | [🌐 Tosho](https://animetosho.net/view/712219) • [🐱 Nyaa](https://onalrie.app/torrent/7fca871d-f944-4015-b27f-23d367ffe05e) |
-| `[/a/nonymous] Onimai: I'm Now Your Sister! (2023) S01 (1080p BD AV1...` | **4462.00 MB** | [🌐 Tosho](https://animetosho.net/view/712218) • [🐱 Nyaa](https://nekobt.to/torrents/15765308788736) |
-| `[Onalrie] Meitantei Precure - S01E45 [1080p WEBRip AV1]` | **515.55 MB** | [🌐 Tosho](https://animetosho.net/view/712217) • [🐱 Nyaa](https://onalrie.app/torrent/b06df3b6-60cb-42a7-bb6a-0fe9613efcf6) |
-| `[Kekkan] Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu...` | **569.24 MB** | [🌐 Tosho](https://animetosho.net/view/712216) • [🐱 Nyaa](https://nekobt.to/torrents/15764987831055) |
-| `[Onalrie] Tempal Item no Chikara - S01E12 [1080p WEBRip AV1].mkv` | **295.89 MB** | [🌐 Tosho](https://animetosho.net/view/712215) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2167442) |
+| `[Doomdos] - The Laid-Off Cheat-Granting Mage Enjoys a Second Lease ...` | **244.62 MB** | [🌐 Tosho](https://animetosho.net/view/712344) • [🐱 Nyaa](https://nyaa.si/view/2197691) |
+| `[SubsNoJutsu] Buddy Daddies - S01E05 (1080p BD x265 OPUS) [74056573]` | **211.76 MB** | [🌐 Tosho](https://animetosho.net/view/712343) • [🐱 Nyaa](https://nekobt.to/torrents/15784897350913) |
+| `[ASW] Choujun! Choujou-senpai - 11 [1080p HEVC x265 10Bit][AAC]` | **286.25 MB** | [🌐 Tosho](https://animetosho.net/view/712342) • [🐱 Nyaa](https://nyaa.si/view/2197690) |
+| `[ToonsHub] The Laid-Off Cheat-Granting Mage Enjoys a Second Lease o...` | **342.80 MB** | [🌐 Tosho](https://animetosho.net/view/712340) • [🐱 Nyaa](https://nekobt.to/torrents/15784821054726) |
+| `[ASW] Gensou Suikoden - 11 [1080p HEVC x265 10Bit][AAC]` | **314.59 MB** | [🌐 Tosho](https://animetosho.net/view/712339) • [🐱 Nyaa](https://nyaa.si/view/2197686) |
+| `[Yameii] The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on ...` | **1382.67 MB** | [🌐 Tosho](https://animetosho.net/view/712338) • [🐱 Nyaa](https://nyaa.si/view/2197685) |
+| `[AnoZu] The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on L...` | **1448.89 MB** | [🌐 Tosho](https://animetosho.net/view/712336) • [🐱 Nyaa](https://nekobt.to/torrents/15784769453580) |
+| `The Laid Off Cheat Granting Mage Enjoys a Second Lease on Life S01E...` | **1383.07 MB** | [🌐 Tosho](https://animetosho.net/view/712337) • [🐱 Nyaa](https://nekobt.to/torrents/15784763912456) |
+| `The Laid Off Cheat Granting Mage Enjoys a Second Lease on Life S01E...` | **1440.36 MB** | [🌐 Tosho](https://animetosho.net/view/712334) • [🐱 Nyaa](https://nyaa.si/view/2197681) |
+| `[SubsPlease] Chii Fuyo - 11 (1080p) [6D252E04].mkv` | **1378.36 MB** | [🌐 Tosho](https://animetosho.net/view/712330) • [🐱 Nyaa](https://nyaa.si/view/2197679) |
+| `[ToonsHub] The Laid-Off Cheat-Granting Mage Enjoys a Second Lease o...` | **1437.49 MB** | [🌐 Tosho](https://animetosho.net/view/712329) • [🐱 Nyaa](https://nekobt.to/torrents/15784728845579) |
+| `[Doomdos] - The Laid-Off Cheat-Granting Mage Enjoys a Second Lease ...` | **316.71 MB** | [🌐 Tosho](https://animetosho.net/view/712331) • [🐱 Nyaa](https://nyaa.si/view/2197678) |
+| `[Unfucked] Super Psychic Policeman Chojo - S01E11 (1080p CR WEB-DL ...` | **899.11 MB** | [🌐 Tosho](https://animetosho.net/view/712328) • [🐱 Nyaa](https://nyaa.si/view/2197670) |
+| `[Bird] Gensou Suikoden - 11 (1080p) [D9777445]` | **712.73 MB** | [🌐 Tosho](https://animetosho.net/view/712327) • [🐱 Nyaa](https://nyaa.si/view/2197669) |
+| `[Trix] The Cold Sato-san is Only Sweet to Me S01E11 [WEBRip 1080p A...` | **222.19 MB** | [🌐 Tosho](https://animetosho.net/view/712326) • [🐱 Nyaa](https://nyaa.si/view/2197668) |
 
 ---
 <div align="center">
