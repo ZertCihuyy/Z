@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-20.38.56_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-01.38.45_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -9,43 +9,44 @@
 
 ---
 
-### 📅 Jadwal Rilis Hari Ini: **Kamis**
+### 📅 Jadwal Rilis Hari Ini: **Jumat**
 | Poster | Jam (WIB) | Judul Anime | Genre |
 | :---: | :---: | --- | --- |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg" width="45" style="border-radius: 4px;"> | `09.00` | **[Da Xia Shou Mu Ren](https://anilist.co/anime/214974)** | *Action, Fantasy* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206283-pvaO7h1CYzpr.jpg" width="45" style="border-radius: 4px;"> | `10.00` | **[Diyi Xulie 2](https://anilist.co/anime/206283)** | *Action, Adventure, Fantasy, Sci-Fi* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217624-Cwkze5dZ5txL.jpg" width="45" style="border-radius: 4px;"> | `16.30` | **[PetitCure: Precure Fairies Season 4](https://anilist.co/anime/217624)** | *Fantasy, Slice of Life* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b218942-P2vuXzw9knaY.png" width="45" style="border-radius: 4px;"> | `17.19` | **[Sylvanian Families: Freya no Colorful Everyday](https://anilist.co/anime/218942)** | *Fantasy, Slice of Life* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206401-8cAebkI0i8BA.png" width="45" style="border-radius: 4px;"> | `19.30` | **[FX Senshi Kurumi-chan](https://anilist.co/anime/206401)** | *Drama, Slice of Life* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188034-oRwVKBMezOOk.jpg" width="45" style="border-radius: 4px;"> | `21.30` | **[Girls und Panzer: Motto Love Love Sakusen desu!](https://anilist.co/anime/188034)** | *Comedy* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png" width="45" style="border-radius: 4px;"> | `21.56` | **[Koori no Jouheki 2nd Season](https://anilist.co/anime/213805)** | *Comedy, Drama, Romance, Slice of Life* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199594-moYKzlfIH03U.jpg" width="45" style="border-radius: 4px;"> | `22.00` | **[Tetsuryou! meet with Tetsudou Musume](https://anilist.co/anime/199594)** | *Slice of Life* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png" width="45" style="border-radius: 4px;"> | `22.00` | **[Yuusanchi! from Yuuhachi](https://anilist.co/anime/214593)** | *Comedy, Slice of Life* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217009-jcuGzZxbNDQo.png" width="45" style="border-radius: 4px;"> | `22.00` | **[Gals Fiction THE ANIMATION](https://anilist.co/anime/217009)** | *Hentai* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b212144-9qJMcEdy4Xbo.jpg" width="45" style="border-radius: 4px;"> | `22.00` | **[Kizu darake Seijo yori Houfuku wo Komete Season2](https://anilist.co/anime/212144)** | *Fantasy, Romance* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg" width="45" style="border-radius: 4px;"> | `22.26` | **[Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru](https://anilist.co/anime/180136)** | *Action, Fantasy* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg" width="45" style="border-radius: 4px;"> | `23.28` | **[Hyouken no Majutsushi ga Sekai wo Suberu II](https://anilist.co/anime/212503)** | *Action, Adventure, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217577-bYfoFScj9Pwi.jpg" width="45" style="border-radius: 4px;"> | `07.50` | **[Mazenchu](https://anilist.co/anime/217577)** | *Slice of Life* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx122510-DJKXCRJcpxdF.jpg" width="45" style="border-radius: 4px;"> | `09.00` | **[Xue Zhong Han Dao Xíng](https://anilist.co/anime/122510)** | *Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png" width="45" style="border-radius: 4px;"> | `10.00` | **[Zhen Hun Jie 5](https://anilist.co/anime/202846)** | *Action, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194207-7n4M6jOwLdcF.jpg" width="45" style="border-radius: 4px;"> | `16.40` | **[Pan Dorobou](https://anilist.co/anime/194207)** | *Comedy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx158871-GBM9AMDfDRSu.jpg" width="45" style="border-radius: 4px;"> | `16.55` | **[Pocket Monsters (2023)](https://anilist.co/anime/158871)** | *Action, Adventure, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx165159-aCFC9Sng7t4M.png" width="45" style="border-radius: 4px;"> | `17.00` | **[BEYBLADE X](https://anilist.co/anime/165159)** | *Action, Adventure, Sports* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg" width="45" style="border-radius: 4px;"> | `19.00` | **[Demons' Crest](https://anilist.co/anime/203275)** | *Action, Adventure, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216895-Ofx4FSKFa4CQ.jpg" width="45" style="border-radius: 4px;"> | `19.25` | **[Aoki Denshou: Welsh & Shedar](https://anilist.co/anime/216895)** | *Adventure, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186742-v7yfbefc8fuO.png" width="45" style="border-radius: 4px;"> | `20.30` | **[Toaru Anbu no ITEM](https://anilist.co/anime/186742)** | *Action, Sci-Fi* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg" width="45" style="border-radius: 4px;"> | `21.00` | **[Kusuriya no Hitorigoto 3rd Season](https://anilist.co/anime/195516)** | *Drama, Mystery* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg" width="45" style="border-radius: 4px;"> | `21.30` | **[Hotaru no Yomeiri](https://anilist.co/anime/205909)** | *Drama, Romance* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204650-cAQOzQ84Lwk8.png" width="45" style="border-radius: 4px;"> | `21.30` | **[Tougen Anki: Nikko・Kegon no Taki-hen](https://anilist.co/anime/204650)** | *Action, Mystery, Supernatural* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203490-YQXiymUiDQNA.jpg" width="45" style="border-radius: 4px;"> | `22.00` | **[Uchi no Otouto-domo ga Sumimasen](https://anilist.co/anime/203490)** | *Comedy, Romance, Slice of Life* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg" width="45" style="border-radius: 4px;"> | `23.23` | **[Tokyo Revengers: Santen Sensou-hen](https://anilist.co/anime/178083)** | *Action, Drama, Romance, Supernatural* |
 
 ### 📥 Rilisan Terbaru (1080p)
 > *Otomatis dipindai dari database Animetosho XYZ & Nyaa.*
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[ASW] FX Senshi Kurumi-chan - 12 [1080p HEVC x265 10Bit][AAC]` | **190.83 MB** | [🌐 Tosho](https://animetosho.net/view/712750) • [🐱 Nyaa](https://nyaa.si/view/2198309) |
-| `[Onalrie] FX Senshi Kurumi-chan - S01E12 [1080p WEBRip AV1].mkv` | **173.50 MB** | [🌐 Tosho](https://animetosho.net/view/712749) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2170048) |
-| `[Trix] FX Fighter Kurumi-chan S01E12 [WEBRip 1080p AV1 Opus] (Dual ...` | **191.33 MB** | [🌐 Tosho](https://animetosho.net/view/712748) • [🐱 Nyaa](https://nyaa.si/view/2198306) |
-| `[Yameii] FX Fighter Kurumi-chan - S01E12 [English Dub] [CR WEB-DL 1...` | **1388.08 MB** | [🌐 Tosho](https://animetosho.net/view/712747) • [🐱 Nyaa](https://nyaa.si/view/2198303) |
-| `[AnoZu] FX Fighter Kurumi-chan S01E12 1080p CR WEB-DL Dual-Audio DD...` | **1453.95 MB** | [🌐 Tosho](https://animetosho.net/view/712745) • [🐱 Nyaa](https://nyaa.si/view/2198300) |
-| `[ToonsHub] FX Fighter Kurumi-chan S01E12 1080p CR WEB-DL DUAL AAC2....` | **1442.35 MB** | [🌐 Tosho](https://animetosho.net/view/712744) • [🐱 Nyaa](https://nyaa.si/view/2198299) |
-| `FX Fighter Kurumi chan S01E12 SUBFRENCH 1080p CR WEB-DL AAC2.0 x264...` | **1387.54 MB** | [🌐 Tosho](https://animetosho.net/view/712742) • [🐱 Nyaa](https://nekobt.to/torrents/15826226094601) |
-| `FX Fighter Kurumi chan S01E12 My Position 1080p CR WEB-DL DUAL AAC2...` | **1445.81 MB** | [🌐 Tosho](https://animetosho.net/view/712740) • [🐱 Nyaa](https://nyaa.si/view/2198296) |
-| `[SubsPlease] FX Senshi Kurumi-chan - 12 (1080p) [FEDF3EFE].mkv` | **1386.46 MB** | [🌐 Tosho](https://animetosho.net/view/712741) • [🐱 Nyaa](https://nyaa.si/view/2198295) |
-| `[Erai-raws] FX Senshi Kurumi-chan - 12 [1080p CR WEB-DL AVC AAC][Mu...` | **1393.27 MB** | [🌐 Tosho](https://animetosho.net/view/712739) • [🐱 Nyaa](https://nekobt.to/torrents/15826188478978) |
-| `Gintama S03 REPACK SUBFRENCH 1080p ADN WEB-DL AAC2.0 x264-Tsundere-...` | **45220.87 MB** | [🌐 Tosho](https://animetosho.net/view/712735) • [🐱 Nyaa](https://nekobt.to/torrents/15824401843457) |
-| `[ToonsHub] The Ramparts of Ice S01 1080p DSNP WEB-DL DUAL DDP2.0 H....` | **11241.79 MB** | [🌐 Tosho](https://animetosho.net/view/712734) • [🐱 Nyaa](https://nyaa.si/view/2198279) |
-| `[SubsNoJutsu] Buddy Daddies - S01E07 (1080p BD x265 OPUS) [0295E002]` | **230.76 MB** | [🌐 Tosho](https://animetosho.net/view/712733) • [🐱 Nyaa](https://nekobt.to/torrents/15822914172418) |
-| `[TSPlease] The Ramparts of Ice S02E09 1080p DSNP WEB-DL DUAL DDP2.0...` | **840.50 MB** | [🌐 Tosho](https://animetosho.net/view/712732) • [🐱 Nyaa](https://nekobt.to/torrents/15822533933320) |
-| `[ToonsHub] Ingoku Danchi Deviants Apartment Complex S01E06 1080p UN...` | **89.71 MB** | [🌐 Tosho](https://animetosho.net/view/712730) • [🐱 Nyaa](https://nyaa.si/view/2198270) |
+| `[DKB] Tetsuryou! Meet with Tetsudou Musume - S01E11 [1080p][HEVC x2...` | **276.85 MB** | [🌐 Tosho](https://animetosho.net/view/712850) • [🐱 Nyaa](https://nyaa.si/view/2198446) |
+| `[ToonsHub] FX Fighter Kurumi-chan S01E12 1080p AMZN WEB-DL DDP2.0 H...` | **508.52 MB** | [🌐 Tosho](https://animetosho.net/view/712849) • [🐱 Nyaa](https://nekobt.to/torrents/15831722205700) |
+| `[Erai-raws] Tsuihou sareta Tensei Juukishi wa Game Chishiki de Muso...` | **918.65 MB** | [🌐 Tosho](https://animetosho.net/view/712848) • [🐱 Nyaa](https://nyaa.si/view/2198443) |
+| `[DKB] Koori no Jouheki - S02E12 [1080p][HEVC x265 10bit][Dual-Audio...` | **252.19 MB** | [🌐 Tosho](https://animetosho.net/view/712847) • [🐱 Nyaa](https://nyaa.si/view/2198442) |
+| `[Judas] Kikansha no Mahou wa Tokubetsu desu (A Returner's Magic Sho...` | **342.65 MB** | [🌐 Tosho](https://animetosho.net/view/712846) • [🐱 Nyaa](https://nyaa.si/view/2198441) |
+| `[Trix] The Ramparts of Ice S02E12 1080p NF WEB-DL AAC2.0 AV1 (Dual-...` | **178.01 MB** | [🌐 Tosho](https://animetosho.net/view/712845) • [🐱 Nyaa](https://nekobt.to/torrents/15831207638281) |
+| `[ASW] Hyouken no Majutsushi ga Sekai wo Suberu S2 - 11 [1080p HEVC ...` | **261.92 MB** | [🌐 Tosho](https://animetosho.net/view/712844) • [🐱 Nyaa](https://nyaa.si/view/2198439) |
+| `[ASW] Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru...` | **935.42 MB** | [🌐 Tosho](https://animetosho.net/view/712843) • [🐱 Nyaa](https://nyaa.si/view/2198438) |
+| `The Exiled Heavy Knight Knows How to Game the System S01E13 MULTi A...` | **1448.05 MB** | [🌐 Tosho](https://animetosho.net/view/712842) • [🐱 Nyaa](https://nekobt.to/torrents/15830901699080) |
+| `The Exiled Heavy Knight Knows How to Game the System S01E14 MULTi A...` | **1773.77 MB** | [🌐 Tosho](https://animetosho.net/view/712840) • [🐱 Nyaa](https://nekobt.to/torrents/15830851828739) |
+| `[Judas] Hyouken no Majutsushi ga Sekai wo Suberu (The Iceblade Sorc...` | **231.70 MB** | [🌐 Tosho](https://animetosho.net/view/712838) • [🐱 Nyaa](https://nyaa.si/view/2198433) |
+| `[Onalrie] Hyouken no Majutsushi ga Sekai o Suberu - S02E11 [1080p W...` | **226.98 MB** | [🌐 Tosho](https://animetosho.net/view/712837) • [🐱 Nyaa](https://onalrie.app/torrent/aa799c35-87c4-4e9b-83a8-461f3edf4cb3) |
+| `The Iceblade Sorcerer Shall Rule the World S02E08 1080p CR WEB-DL M...` | **1021.68 MB** | [🌐 Tosho](https://animetosho.net/view/712836) • [🐱 Nyaa](https://nyaa.si/view/2198432) |
+| `The Iceblade Sorcerer Shall Rule the World S02E11 SUBFRENCH 1080p C...` | **920.53 MB** | [🌐 Tosho](https://animetosho.net/view/712835) • [🐱 Nyaa](https://nekobt.to/torrents/15830466834179) |
+| `[Yameii] The Iceblade Sorcerer Shall Rule the World - S02E09 [Engli...` | **897.73 MB** | [🌐 Tosho](https://animetosho.net/view/712833) • [🐱 Nyaa](https://nyaa.si/view/2198429) |
 
 ---
 <div align="center">
