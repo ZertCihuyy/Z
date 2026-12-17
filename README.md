@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-01.38.45_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-05.28.56_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -32,21 +32,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[TSPlease] The Ramparts of Ice S02E10 1080p DSNP WEB-DL DUAL DDP2.0...` | **800.16 MB** | [🌐 Tosho](https://animetosho.net/view/712865) • [🐱 Nyaa](https://nyaa.si/view/2198482) |
+| `[FoundYears] Dragon Ball Super：Beerus - S01E06 (1080p AVC E-AC3) [D...` | **2124.04 MB** | [🌐 Tosho](https://animetosho.net/view/712864) • [🐱 Nyaa](https://nekobt.to/torrents/15834564484366) |
+| `[Spartanoah] ChaoS;Child Season 1 (BD Remux 1080p AVC FLAC2.0) [Dua...` | **95396.58 MB** | [🌐 Tosho](https://animetosho.net/view/712862) • [🐱 Nyaa](https://nekobt.to/torrents/15834352728587) |
+| `[FoundYears] Nia Liston - The Merciless Maiden - S01E05 (1080p HEVC...` | **1201.98 MB** | [🌐 Tosho](https://animetosho.net/view/712860) • [🐱 Nyaa](https://nekobt.to/torrents/15833820179715) |
+| `[FoundYears] Reincarnated as a Sword - S02E09 (ADN WEB-DL 1080p AVC...` | **781.02 MB** | [🌐 Tosho](https://animetosho.net/view/712859) • [🐱 Nyaa](https://nekobt.to/torrents/15833764061189) |
+| `[AnoZu] Dragon Ball Super: Beerus S01E06 1080p CR WEB-DL Dual-Audio...` | **1279.70 MB** | [🌐 Tosho](https://animetosho.net/view/712858) • [🐱 Nyaa](https://nekobt.to/torrents/15833630881026) |
+| `[Anime Time] Dragon Ball Super Beerus - S01E06 [1080p][HEVC 10bit x...` | **652.52 MB** | [🌐 Tosho](https://animetosho.net/view/712857) • [🐱 Nyaa](https://nyaa.si/view/2198477) |
+| `[DKB] Hyouken no Majutsushi ga Sekai wo Suberu - S02E11 [1080p][HEV...` | **296.49 MB** | [🌐 Tosho](https://animetosho.net/view/712855) • [🐱 Nyaa](https://nyaa.si/view/2198472) |
+| `[SubsNoJutsu] Shangri-La Frontier - S02E15 (1080p BD x265 OPUS) [22...` | **644.96 MB** | [🌐 Tosho](https://animetosho.net/view/712854) • [🐱 Nyaa](https://nekobt.to/torrents/15832469283597) |
+| `[Erai-raws] The Iceblade Sorcerer Shall Rule the World S02E11 [1080...` | **491.33 MB** | [🌐 Tosho](https://animetosho.net/view/712853) • [🐱 Nyaa](https://nekobt.to/torrents/15832430117890) |
+| `[HnY] BeyWarriors BeyRaiderz 03 - Reunion (1080p).mkv` | **718.22 MB** | [🌐 Tosho](https://animetosho.net/view/712851) • [🐱 Nyaa](https://nyaa.si/view/2198451) |
+| `[HnY] BeyWarriors BeyRaiderz 02 - Friends (1080p).mkv` | **718.30 MB** | [🌐 Tosho](https://animetosho.net/view/712852) • [🐱 Nyaa](https://nyaa.si/view/2198450) |
 | `[DKB] Tetsuryou! Meet with Tetsudou Musume - S01E11 [1080p][HEVC x2...` | **276.85 MB** | [🌐 Tosho](https://animetosho.net/view/712850) • [🐱 Nyaa](https://nyaa.si/view/2198446) |
 | `[ToonsHub] FX Fighter Kurumi-chan S01E12 1080p AMZN WEB-DL DDP2.0 H...` | **508.52 MB** | [🌐 Tosho](https://animetosho.net/view/712849) • [🐱 Nyaa](https://nekobt.to/torrents/15831722205700) |
 | `[Erai-raws] Tsuihou sareta Tensei Juukishi wa Game Chishiki de Muso...` | **918.65 MB** | [🌐 Tosho](https://animetosho.net/view/712848) • [🐱 Nyaa](https://nyaa.si/view/2198443) |
-| `[DKB] Koori no Jouheki - S02E12 [1080p][HEVC x265 10bit][Dual-Audio...` | **252.19 MB** | [🌐 Tosho](https://animetosho.net/view/712847) • [🐱 Nyaa](https://nyaa.si/view/2198442) |
-| `[Judas] Kikansha no Mahou wa Tokubetsu desu (A Returner's Magic Sho...` | **342.65 MB** | [🌐 Tosho](https://animetosho.net/view/712846) • [🐱 Nyaa](https://nyaa.si/view/2198441) |
-| `[Trix] The Ramparts of Ice S02E12 1080p NF WEB-DL AAC2.0 AV1 (Dual-...` | **178.01 MB** | [🌐 Tosho](https://animetosho.net/view/712845) • [🐱 Nyaa](https://nekobt.to/torrents/15831207638281) |
-| `[ASW] Hyouken no Majutsushi ga Sekai wo Suberu S2 - 11 [1080p HEVC ...` | **261.92 MB** | [🌐 Tosho](https://animetosho.net/view/712844) • [🐱 Nyaa](https://nyaa.si/view/2198439) |
-| `[ASW] Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru...` | **935.42 MB** | [🌐 Tosho](https://animetosho.net/view/712843) • [🐱 Nyaa](https://nyaa.si/view/2198438) |
-| `The Exiled Heavy Knight Knows How to Game the System S01E13 MULTi A...` | **1448.05 MB** | [🌐 Tosho](https://animetosho.net/view/712842) • [🐱 Nyaa](https://nekobt.to/torrents/15830901699080) |
-| `The Exiled Heavy Knight Knows How to Game the System S01E14 MULTi A...` | **1773.77 MB** | [🌐 Tosho](https://animetosho.net/view/712840) • [🐱 Nyaa](https://nekobt.to/torrents/15830851828739) |
-| `[Judas] Hyouken no Majutsushi ga Sekai wo Suberu (The Iceblade Sorc...` | **231.70 MB** | [🌐 Tosho](https://animetosho.net/view/712838) • [🐱 Nyaa](https://nyaa.si/view/2198433) |
-| `[Onalrie] Hyouken no Majutsushi ga Sekai o Suberu - S02E11 [1080p W...` | **226.98 MB** | [🌐 Tosho](https://animetosho.net/view/712837) • [🐱 Nyaa](https://onalrie.app/torrent/aa799c35-87c4-4e9b-83a8-461f3edf4cb3) |
-| `The Iceblade Sorcerer Shall Rule the World S02E08 1080p CR WEB-DL M...` | **1021.68 MB** | [🌐 Tosho](https://animetosho.net/view/712836) • [🐱 Nyaa](https://nyaa.si/view/2198432) |
-| `The Iceblade Sorcerer Shall Rule the World S02E11 SUBFRENCH 1080p C...` | **920.53 MB** | [🌐 Tosho](https://animetosho.net/view/712835) • [🐱 Nyaa](https://nekobt.to/torrents/15830466834179) |
-| `[Yameii] The Iceblade Sorcerer Shall Rule the World - S02E09 [Engli...` | **897.73 MB** | [🌐 Tosho](https://animetosho.net/view/712833) • [🐱 Nyaa](https://nyaa.si/view/2198429) |
 
 ---
 <div align="center">
