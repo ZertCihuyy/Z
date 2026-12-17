@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-07.28.50_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-13.26.50_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -31,6 +31,14 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[Prejudice-Studio] 转生就是剑 第二季 Tensei Shitara Ken Deshita S2 [01-12][...` | **4902.68 MB** | [🌐 Tosho](https://animetosho.net/view/712726) • [🐱 Nyaa](https://nyaa.si/view/2198266) |
+| `Farming Life in Another World S02 MULTi 1080p ADN WEB-DL AAC2.0 x26...` | **8062.24 MB** | [🌐 Tosho](https://animetosho.net/view/712725) • [🐱 Nyaa](https://nekobt.to/torrents/15820349411076) |
+| `KILL BLUE S01 MULTi 1080p ADN WEB-DL AAC2.0 x264-Tsundere-Raws (VF,...` | **9226.79 MB** | [🌐 Tosho](https://animetosho.net/view/712724) • [🐱 Nyaa](https://nekobt.to/torrents/15820048118796) |
+| `[SegsFansub] Nia Liston - The Merciless Maiden - 11 [1080p AMZN WEB...` | **1452.00 MB** | [🌐 Tosho](https://animetosho.net/view/712723) • [🐱 Nyaa](https://nekobt.to/torrents/15819926478855) |
+| `[Subarachii] Onegai AiPri - 37 [WEB AMZN 1080p h264 AC3].mkv` | **956.92 MB** | [🌐 Tosho](https://animetosho.net/view/712721) • [🐱 Nyaa](https://nekobt.to/torrents/15818723553289) |
+| `[Gecko] The Guardian of Daxia - S01E26 (大夏守墓人; Daxia Shou Mu Ren) [...` | **146.13 MB** | [🌐 Tosho](https://animetosho.net/view/712719) • [🐱 Nyaa](https://nekobt.to/torrents/15817442527493) |
+| `[Isekai] Tensei Shitara Ken Deshita Season 2 - 12 (ADN WEB-DL 1080p...` | **767.49 MB** | [🌐 Tosho](https://animetosho.net/view/712718) • [🐱 Nyaa](https://nyaa.si/view/2198236) |
+| `[Doomdos] - Nitian Xie Shen Nian Fan - S02E68 [1080p IQ WEB-DL] [Ag...` | **467.84 MB** | [🌐 Tosho](https://animetosho.net/view/712712) • [🐱 Nyaa](https://nyaa.si/view/2198221) |
 | `[KronnosRzer] Seitokai ni mo Ana wa Aru! - S01E10 [1080p] [WEB-DL] ...` | **739.13 MB** | [🌐 Tosho](https://animetosho.net/view/712709) • [🐱 Nyaa](https://nekobt.to/torrents/15813513725185) |
 | `[ItaRemuxxer] Kyouran Reijou Nia Liston S01E11 [1080p WEB-DL x265] ...` | **330.06 MB** | [🌐 Tosho](https://animetosho.net/view/712708) • [🐱 Nyaa](https://animetosho.net/view/712708) |
 | `[Spartanoah] The Detective is Already Dead - S02E11 [1080p CR WEB-D...` | **878.03 MB** | [🌐 Tosho](https://animetosho.net/view/712707) • [🐱 Nyaa](https://nekobt.to/torrents/15813369359616) |
@@ -38,14 +46,6 @@
 | `The.Asterisk.War.The.Academy.City.on.the.Water.2015.S01.1080p.BluRa...` | **170473.55 MB** | [🌐 Tosho](https://animetosho.net/view/712703) • [🐱 Nyaa](https://nyaa.si/view/2198204) |
 | `Spice.and.Wolf.MERCHANT.MEETS.THE.WISE.WOLF.S01.1080p.BluRay.AV1.Op...` | **11700.08 MB** | [🌐 Tosho](https://animetosho.net/view/712702) • [🐱 Nyaa](https://nyaa.si/view/2198203) |
 | `The.Detective.Is.Already.Dead.S01.1080p.BluRay.AV1.Dual-Audio.Opus....` | **5177.29 MB** | [🌐 Tosho](https://animetosho.net/view/712700) • [🐱 Nyaa](https://nyaa.si/view/2198202) |
-| `SHIBOYUGI.Playing.Death.Games.to.Put.Food.on.the.Table.S01.1080p.Bl...` | **5196.44 MB** | [🌐 Tosho](https://animetosho.net/view/712701) • [🐱 Nyaa](https://nyaa.si/view/2198201) |
-| `Attack.on.Titan.S00-S04.1080p.BluRay.AV1.Dual-Audio.Opus.2.0-Cryon` | **98322.69 MB** | [🌐 Tosho](https://animetosho.net/view/712698) • [🐱 Nyaa](https://nyaa.si/view/2198200) |
-| `86.Eighty.Six.S01.1080p.BluRay.AV1.Dual-Audio.Opus.2.0-Cryon` | **17240.38 MB** | [🌐 Tosho](https://animetosho.net/view/712699) • [🐱 Nyaa](https://nyaa.si/view/2198199) |
-| `Umamusume.Cinderella.Gray.S01.1080p.BluRay.AV1.Opus.5.1-Cryon` | **17488.25 MB** | [🌐 Tosho](https://animetosho.net/view/712697) • [🐱 Nyaa](https://nyaa.si/view/2198198) |
-| `BanG.Dream!.Ave.Mujica.S01.1080p.BluRay.AV1.Opus.2.0-Cryon` | **11321.98 MB** | [🌐 Tosho](https://animetosho.net/view/712696) • [🐱 Nyaa](https://nyaa.si/view/2198197) |
-| `Fate.strange.Fake.S00-S01.1080p.BluRay.AV1.Opus.2.0-Cryon` | **13239.24 MB** | [🌐 Tosho](https://animetosho.net/view/712695) • [🐱 Nyaa](https://nyaa.si/view/2198196) |
-| `Cyberpunk.Edgerunners.S01.1080p.BluRay.AV1.Dual-Audio.Opus.5.1-Cryon` | **11588.85 MB** | [🌐 Tosho](https://animetosho.net/view/712693) • [🐱 Nyaa](https://nyaa.si/view/2198195) |
-| `Arknights.S01-S03.1080p.BluRay.AV1.Opus.5.1-Cryon` | **14057.89 MB** | [🌐 Tosho](https://animetosho.net/view/712694) • [🐱 Nyaa](https://nyaa.si/view/2198194) |
 
 ---
 <div align="center">
