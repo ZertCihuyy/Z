@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-13.26.50_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-20.38.56_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -31,21 +31,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Prejudice-Studio] 转生就是剑 第二季 Tensei Shitara Ken Deshita S2 [01-12][...` | **4902.68 MB** | [🌐 Tosho](https://animetosho.net/view/712726) • [🐱 Nyaa](https://nyaa.si/view/2198266) |
-| `Farming Life in Another World S02 MULTi 1080p ADN WEB-DL AAC2.0 x26...` | **8062.24 MB** | [🌐 Tosho](https://animetosho.net/view/712725) • [🐱 Nyaa](https://nekobt.to/torrents/15820349411076) |
-| `KILL BLUE S01 MULTi 1080p ADN WEB-DL AAC2.0 x264-Tsundere-Raws (VF,...` | **9226.79 MB** | [🌐 Tosho](https://animetosho.net/view/712724) • [🐱 Nyaa](https://nekobt.to/torrents/15820048118796) |
-| `[SegsFansub] Nia Liston - The Merciless Maiden - 11 [1080p AMZN WEB...` | **1452.00 MB** | [🌐 Tosho](https://animetosho.net/view/712723) • [🐱 Nyaa](https://nekobt.to/torrents/15819926478855) |
-| `[Subarachii] Onegai AiPri - 37 [WEB AMZN 1080p h264 AC3].mkv` | **956.92 MB** | [🌐 Tosho](https://animetosho.net/view/712721) • [🐱 Nyaa](https://nekobt.to/torrents/15818723553289) |
-| `[Gecko] The Guardian of Daxia - S01E26 (大夏守墓人; Daxia Shou Mu Ren) [...` | **146.13 MB** | [🌐 Tosho](https://animetosho.net/view/712719) • [🐱 Nyaa](https://nekobt.to/torrents/15817442527493) |
-| `[Isekai] Tensei Shitara Ken Deshita Season 2 - 12 (ADN WEB-DL 1080p...` | **767.49 MB** | [🌐 Tosho](https://animetosho.net/view/712718) • [🐱 Nyaa](https://nyaa.si/view/2198236) |
-| `[Doomdos] - Nitian Xie Shen Nian Fan - S02E68 [1080p IQ WEB-DL] [Ag...` | **467.84 MB** | [🌐 Tosho](https://animetosho.net/view/712712) • [🐱 Nyaa](https://nyaa.si/view/2198221) |
-| `[KronnosRzer] Seitokai ni mo Ana wa Aru! - S01E10 [1080p] [WEB-DL] ...` | **739.13 MB** | [🌐 Tosho](https://animetosho.net/view/712709) • [🐱 Nyaa](https://nekobt.to/torrents/15813513725185) |
-| `[ItaRemuxxer] Kyouran Reijou Nia Liston S01E11 [1080p WEB-DL x265] ...` | **330.06 MB** | [🌐 Tosho](https://animetosho.net/view/712708) • [🐱 Nyaa](https://animetosho.net/view/712708) |
-| `[Spartanoah] The Detective is Already Dead - S02E11 [1080p CR WEB-D...` | **878.03 MB** | [🌐 Tosho](https://animetosho.net/view/712707) • [🐱 Nyaa](https://nekobt.to/torrents/15813369359616) |
-| `[Spartanoah] The Detective is Already Dead - S02E09 [1080p CR WEB-D...` | **924.61 MB** | [🌐 Tosho](https://animetosho.net/view/712705) • [🐱 Nyaa](https://nekobt.to/torrents/15812707427343) |
-| `The.Asterisk.War.The.Academy.City.on.the.Water.2015.S01.1080p.BluRa...` | **170473.55 MB** | [🌐 Tosho](https://animetosho.net/view/712703) • [🐱 Nyaa](https://nyaa.si/view/2198204) |
-| `Spice.and.Wolf.MERCHANT.MEETS.THE.WISE.WOLF.S01.1080p.BluRay.AV1.Op...` | **11700.08 MB** | [🌐 Tosho](https://animetosho.net/view/712702) • [🐱 Nyaa](https://nyaa.si/view/2198203) |
-| `The.Detective.Is.Already.Dead.S01.1080p.BluRay.AV1.Dual-Audio.Opus....` | **5177.29 MB** | [🌐 Tosho](https://animetosho.net/view/712700) • [🐱 Nyaa](https://nyaa.si/view/2198202) |
+| `[ASW] FX Senshi Kurumi-chan - 12 [1080p HEVC x265 10Bit][AAC]` | **190.83 MB** | [🌐 Tosho](https://animetosho.net/view/712750) • [🐱 Nyaa](https://nyaa.si/view/2198309) |
+| `[Onalrie] FX Senshi Kurumi-chan - S01E12 [1080p WEBRip AV1].mkv` | **173.50 MB** | [🌐 Tosho](https://animetosho.net/view/712749) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2170048) |
+| `[Trix] FX Fighter Kurumi-chan S01E12 [WEBRip 1080p AV1 Opus] (Dual ...` | **191.33 MB** | [🌐 Tosho](https://animetosho.net/view/712748) • [🐱 Nyaa](https://nyaa.si/view/2198306) |
+| `[Yameii] FX Fighter Kurumi-chan - S01E12 [English Dub] [CR WEB-DL 1...` | **1388.08 MB** | [🌐 Tosho](https://animetosho.net/view/712747) • [🐱 Nyaa](https://nyaa.si/view/2198303) |
+| `[AnoZu] FX Fighter Kurumi-chan S01E12 1080p CR WEB-DL Dual-Audio DD...` | **1453.95 MB** | [🌐 Tosho](https://animetosho.net/view/712745) • [🐱 Nyaa](https://nyaa.si/view/2198300) |
+| `[ToonsHub] FX Fighter Kurumi-chan S01E12 1080p CR WEB-DL DUAL AAC2....` | **1442.35 MB** | [🌐 Tosho](https://animetosho.net/view/712744) • [🐱 Nyaa](https://nyaa.si/view/2198299) |
+| `FX Fighter Kurumi chan S01E12 SUBFRENCH 1080p CR WEB-DL AAC2.0 x264...` | **1387.54 MB** | [🌐 Tosho](https://animetosho.net/view/712742) • [🐱 Nyaa](https://nekobt.to/torrents/15826226094601) |
+| `FX Fighter Kurumi chan S01E12 My Position 1080p CR WEB-DL DUAL AAC2...` | **1445.81 MB** | [🌐 Tosho](https://animetosho.net/view/712740) • [🐱 Nyaa](https://nyaa.si/view/2198296) |
+| `[SubsPlease] FX Senshi Kurumi-chan - 12 (1080p) [FEDF3EFE].mkv` | **1386.46 MB** | [🌐 Tosho](https://animetosho.net/view/712741) • [🐱 Nyaa](https://nyaa.si/view/2198295) |
+| `[Erai-raws] FX Senshi Kurumi-chan - 12 [1080p CR WEB-DL AVC AAC][Mu...` | **1393.27 MB** | [🌐 Tosho](https://animetosho.net/view/712739) • [🐱 Nyaa](https://nekobt.to/torrents/15826188478978) |
+| `Gintama S03 REPACK SUBFRENCH 1080p ADN WEB-DL AAC2.0 x264-Tsundere-...` | **45220.87 MB** | [🌐 Tosho](https://animetosho.net/view/712735) • [🐱 Nyaa](https://nekobt.to/torrents/15824401843457) |
+| `[ToonsHub] The Ramparts of Ice S01 1080p DSNP WEB-DL DUAL DDP2.0 H....` | **11241.79 MB** | [🌐 Tosho](https://animetosho.net/view/712734) • [🐱 Nyaa](https://nyaa.si/view/2198279) |
+| `[SubsNoJutsu] Buddy Daddies - S01E07 (1080p BD x265 OPUS) [0295E002]` | **230.76 MB** | [🌐 Tosho](https://animetosho.net/view/712733) • [🐱 Nyaa](https://nekobt.to/torrents/15822914172418) |
+| `[TSPlease] The Ramparts of Ice S02E09 1080p DSNP WEB-DL DUAL DDP2.0...` | **840.50 MB** | [🌐 Tosho](https://animetosho.net/view/712732) • [🐱 Nyaa](https://nekobt.to/torrents/15822533933320) |
+| `[ToonsHub] Ingoku Danchi Deviants Apartment Complex S01E06 1080p UN...` | **89.71 MB** | [🌐 Tosho](https://animetosho.net/view/712730) • [🐱 Nyaa](https://nyaa.si/view/2198270) |
 
 ---
 <div align="center">
