@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-01.21.04_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-07.28.50_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -31,21 +31,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[ASW] Kikansha no Mahou wa Tokubetsu desu - 23 [1080p HEVC x265 10B...` | **297.86 MB** | [🌐 Tosho](https://animetosho.net/view/712667) • [🐱 Nyaa](https://nyaa.si/view/2198154) |
-| `[Erai-raws] Shin Tennis no Ouji-sama: U-17 World Cup Kesshou Member...` | **317.00 MB** | [🌐 Tosho](https://animetosho.net/view/712666) • [🐱 Nyaa](https://nyaa.si/view/2198152) |
-| `[ASW] Juuou Mujin Dandivine - 11 [1080p HEVC x265 10Bit][AAC]` | **297.24 MB** | [🌐 Tosho](https://animetosho.net/view/712665) • [🐱 Nyaa](https://nyaa.si/view/2198149) |
-| `[Onalrie] Kikansha no Mahou wa Tokubetsu desu - S02E11 [1080p WEBRi...` | **230.23 MB** | [🌐 Tosho](https://animetosho.net/view/712663) • [🐱 Nyaa](https://onalrie.app/torrent/95417129-545f-419a-9648-de2baf8da384) |
-| `[Yameii] A Returner's Magic Should Be Special - S02E11 [English Dub...` | **1383.25 MB** | [🌐 Tosho](https://animetosho.net/view/712662) • [🐱 Nyaa](https://nekobt.to/torrents/15808578022407) |
-| `[Onalrie] Juuou Mujin Dandivine - S01E11 [1080p WEBRip AV1]` | **259.98 MB** | [🌐 Tosho](https://animetosho.net/view/712660) • [🐱 Nyaa](https://onalrie.app/torrent/72497da9-8f56-4f08-9e64-31209eba88b6) |
-| `A Returners Magic Should Be Special S02E23 Mother Worm 1080p CR WEB...` | **1441.76 MB** | [🌐 Tosho](https://animetosho.net/view/712659) • [🐱 Nyaa](https://nyaa.si/view/2198145) |
-| `[AnoZu] A Returner's Magic Should Be Special S02E11 1080p CR WEB-DL...` | **1448.44 MB** | [🌐 Tosho](https://animetosho.net/view/712657) • [🐱 Nyaa](https://nekobt.to/torrents/15808505670661) |
-| `[ToonsHub] A Returners Magic Should Be Special S02E11 1080p CR WEB-...` | **1436.87 MB** | [🌐 Tosho](https://animetosho.net/view/712658) • [🐱 Nyaa](https://nekobt.to/torrents/15808500884740) |
-| `A Returners Magic Should Be Special S02E11 SUBFRENCH 1080p CR WEB-D...` | **1383.45 MB** | [🌐 Tosho](https://animetosho.net/view/712656) • [🐱 Nyaa](https://nekobt.to/torrents/15808495473926) |
-| `[SubsPlease] Kikansha no Mahou wa Tokubetsu desu - 23 (1080p) [D6D9...` | **1378.74 MB** | [🌐 Tosho](https://animetosho.net/view/712651) • [🐱 Nyaa](https://nyaa.si/view/2198140) |
-| `[ToonsHub] A Returners Magic Should Be Special S02E11 1080p BILI WE...` | **300.56 MB** | [🌐 Tosho](https://animetosho.net/view/712650) • [🐱 Nyaa](https://nekobt.to/torrents/15808468984072) |
-| `[Doomdos] - Kikansha no Mahou wa Tokubetsu desu - S02E11 [1080p BIL...` | **332.66 MB** | [🌐 Tosho](https://animetosho.net/view/712654) • [🐱 Nyaa](https://nyaa.si/view/2198136) |
-| `[Erai-raws] Kikansha no Mahou wa Tokubetsu desu 2nd Season - 11 [10...` | **1387.28 MB** | [🌐 Tosho](https://animetosho.net/view/712646) • [🐱 Nyaa](https://nekobt.to/torrents/15808450658575) |
-| `[ToonsHub] TETSURYO Meet with Tetsudou Musume S01E01 1080p HIDIVE W...` | **942.44 MB** | [🌐 Tosho](https://animetosho.net/view/712647) • [🐱 Nyaa](https://nekobt.to/torrents/15808448338703) |
+| `[KronnosRzer] Seitokai ni mo Ana wa Aru! - S01E10 [1080p] [WEB-DL] ...` | **739.13 MB** | [🌐 Tosho](https://animetosho.net/view/712709) • [🐱 Nyaa](https://nekobt.to/torrents/15813513725185) |
+| `[ItaRemuxxer] Kyouran Reijou Nia Liston S01E11 [1080p WEB-DL x265] ...` | **330.06 MB** | [🌐 Tosho](https://animetosho.net/view/712708) • [🐱 Nyaa](https://animetosho.net/view/712708) |
+| `[Spartanoah] The Detective is Already Dead - S02E11 [1080p CR WEB-D...` | **878.03 MB** | [🌐 Tosho](https://animetosho.net/view/712707) • [🐱 Nyaa](https://nekobt.to/torrents/15813369359616) |
+| `[Spartanoah] The Detective is Already Dead - S02E09 [1080p CR WEB-D...` | **924.61 MB** | [🌐 Tosho](https://animetosho.net/view/712705) • [🐱 Nyaa](https://nekobt.to/torrents/15812707427343) |
+| `The.Asterisk.War.The.Academy.City.on.the.Water.2015.S01.1080p.BluRa...` | **170473.55 MB** | [🌐 Tosho](https://animetosho.net/view/712703) • [🐱 Nyaa](https://nyaa.si/view/2198204) |
+| `Spice.and.Wolf.MERCHANT.MEETS.THE.WISE.WOLF.S01.1080p.BluRay.AV1.Op...` | **11700.08 MB** | [🌐 Tosho](https://animetosho.net/view/712702) • [🐱 Nyaa](https://nyaa.si/view/2198203) |
+| `The.Detective.Is.Already.Dead.S01.1080p.BluRay.AV1.Dual-Audio.Opus....` | **5177.29 MB** | [🌐 Tosho](https://animetosho.net/view/712700) • [🐱 Nyaa](https://nyaa.si/view/2198202) |
+| `SHIBOYUGI.Playing.Death.Games.to.Put.Food.on.the.Table.S01.1080p.Bl...` | **5196.44 MB** | [🌐 Tosho](https://animetosho.net/view/712701) • [🐱 Nyaa](https://nyaa.si/view/2198201) |
+| `Attack.on.Titan.S00-S04.1080p.BluRay.AV1.Dual-Audio.Opus.2.0-Cryon` | **98322.69 MB** | [🌐 Tosho](https://animetosho.net/view/712698) • [🐱 Nyaa](https://nyaa.si/view/2198200) |
+| `86.Eighty.Six.S01.1080p.BluRay.AV1.Dual-Audio.Opus.2.0-Cryon` | **17240.38 MB** | [🌐 Tosho](https://animetosho.net/view/712699) • [🐱 Nyaa](https://nyaa.si/view/2198199) |
+| `Umamusume.Cinderella.Gray.S01.1080p.BluRay.AV1.Opus.5.1-Cryon` | **17488.25 MB** | [🌐 Tosho](https://animetosho.net/view/712697) • [🐱 Nyaa](https://nyaa.si/view/2198198) |
+| `BanG.Dream!.Ave.Mujica.S01.1080p.BluRay.AV1.Opus.2.0-Cryon` | **11321.98 MB** | [🌐 Tosho](https://animetosho.net/view/712696) • [🐱 Nyaa](https://nyaa.si/view/2198197) |
+| `Fate.strange.Fake.S00-S01.1080p.BluRay.AV1.Opus.2.0-Cryon` | **13239.24 MB** | [🌐 Tosho](https://animetosho.net/view/712695) • [🐱 Nyaa](https://nyaa.si/view/2198196) |
+| `Cyberpunk.Edgerunners.S01.1080p.BluRay.AV1.Dual-Audio.Opus.5.1-Cryon` | **11588.85 MB** | [🌐 Tosho](https://animetosho.net/view/712693) • [🐱 Nyaa](https://nyaa.si/view/2198195) |
+| `Arknights.S01-S03.1080p.BluRay.AV1.Opus.5.1-Cryon` | **14057.89 MB** | [🌐 Tosho](https://animetosho.net/view/712694) • [🐱 Nyaa](https://nyaa.si/view/2198194) |
 
 ---
 <div align="center">
