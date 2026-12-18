@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-14.18.09_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-21.03.15_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -32,21 +32,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Gecko] Yuusanchi! from Yuuhachi - S01E22 (ゆうさんち！from 遊ハち; YU-SANCH...` | **18.43 MB** | [🌐 Tosho](https://animetosho.net/view/712890) • [🐱 Nyaa](https://nekobt.to/torrents/15843418484234) |
-| `Yuusanchi from Yuuhachi S01E11 SUBFRENCH 1080p ADN WEB-DL AAC2.0 x2...` | **54.88 MB** | [🌐 Tosho](https://animetosho.net/view/712889) • [🐱 Nyaa](https://nekobt.to/torrents/15843241704714) |
-| `[ILikeTrains] TETSURYO! Meet With Tetsudou Musume - S01E10 1080p WE...` | **926.10 MB** | [🌐 Tosho](https://animetosho.net/view/712885) • [🐱 Nyaa](https://nekobt.to/torrents/15841336505351) |
-| `[T1GGR] Mobile Suit Gundam Wing - S00 [Bluray-1080p][AV1][Opus][EN+...` | **5068.05 MB** | [🌐 Tosho](https://animetosho.net/view/712884) • [🐱 Nyaa](https://nekobt.to/torrents/15839398541321) |
-| `[Doomdos] - Da Zhuzai - S01E104 [1080p IQ WEB-DL] [The Great Ruler]` | **534.36 MB** | [🌐 Tosho](https://animetosho.net/view/712882) • [🐱 Nyaa](https://nyaa.si/view/2198511) |
-| `[Feibanyama] Blue Box S02E08 [AMZN WebRip 1080p H265 Veryslow EAC3 ...` | **615.48 MB** | [🌐 Tosho](https://animetosho.net/view/712881) • [🐱 Nyaa](https://nyaa.si/view/2198509) |
-| `[Doomdos] - Ling Wu Dalu - S01E242 [1080p IQ WEB-DL] [Lingwu Contin...` | **191.19 MB** | [🌐 Tosho](https://animetosho.net/view/712879) • [🐱 Nyaa](https://nyaa.si/view/2198508) |
-| `[Doomdos] - Da Zhuzai - S01E104 [1080p IQ WEB-DL] [The Great Ruler]` | **534.39 MB** | [🌐 Tosho](https://animetosho.net/view/712878) • [🐱 Nyaa](https://nyaa.si/view/2198507) |
-| `[MariMax] Kyouran Reijou Nia Liston Mini Anime S01E04-05 [YTB WEB-D...` | **13.22 MB** | [🌐 Tosho](https://animetosho.net/view/712875) • [🐱 Nyaa](https://nekobt.to/torrents/15838549301762) |
-| `[MariMax] Onimomomomo S02E05-06(Tougen Anki mini anime)[YTB WEB-DL ...` | **22.40 MB** | [🌐 Tosho](https://animetosho.net/view/712874) • [🐱 Nyaa](https://nekobt.to/torrents/15838472792321) |
-| `[Doomdos] - Da Zhuzai - S01E104 [1080p IQ WEB-DL] [The Great Ruler]` | **534.39 MB** | [🌐 Tosho](https://animetosho.net/view/712872) • [🐱 Nyaa](https://nyaa.si/view/2198500) |
-| `Saga of Tanya the Evil S02E06-E10 MULTi AD 1080p CR WEB-DL AAC2.0 x...` | **7248.02 MB** | [🌐 Tosho](https://animetosho.net/view/712870) • [🐱 Nyaa](https://nekobt.to/torrents/15837718564617) |
-| `Bleach S17E45-E49 MULTi 1080p DSNP WEB-DL AAC2.0 H.264-Tsundere-Raw...` | **5207.55 MB** | [🌐 Tosho](https://animetosho.net/view/712868) • [🐱 Nyaa](https://nekobt.to/torrents/15836906271233) |
-| `[TSPlease] The Ramparts of Ice S02E11 1080p DSNP WEB-DL DUAL DDP2.0...` | **786.88 MB** | [🌐 Tosho](https://animetosho.net/view/712866) • [🐱 Nyaa](https://nekobt.to/torrents/15835435597070) |
-| `[TSPlease] The Ramparts of Ice S02E10 1080p DSNP WEB-DL DUAL DDP2.0...` | **800.16 MB** | [🌐 Tosho](https://animetosho.net/view/712865) • [🐱 Nyaa](https://nyaa.si/view/2198482) |
+| `[Ironclad] A Wild Last Boss Appeared! - S02 (WEB 1080p AV1) | Yasei...` | **5161.84 MB** | [🌐 Tosho](https://animetosho.net/view/712907) • [🐱 Nyaa](https://nekobt.to/torrents/15849708814347) |
+| `[whomst-mini] Blue Box - S02E10 [WEB 1080p AV1 Opus] [Dual Audio] |...` | **200.38 MB** | [🌐 Tosho](https://animetosho.net/view/712905) • [🐱 Nyaa](https://nyaa.si/view/2198565) |
+| `[whomst] Blue Box - S02E10 [WEB 1080p x264 EAC3] [Dual Audio] | Ao ...` | **1772.33 MB** | [🌐 Tosho](https://animetosho.net/view/712906) • [🐱 Nyaa](https://nyaa.si/view/2198564) |
+| `[1080P][DBD-Raws][金田一少年事件簿/Kindaichi Shounen no Jikenbo][001-148TV全...` | **93777.82 MB** | [🌐 Tosho](https://animetosho.net/view/712904) • [🐱 Nyaa](https://nyaa.si/view/2198563) |
+| `[1080P][DBD-Raws][金田一少年事件簿/Kindaichi Shounen no Jikenbo][001-148TV全...` | **498604.85 MB** | [🌐 Tosho](https://animetosho.net/view/712903) • [🐱 Nyaa](https://nyaa.si/view/2198562) |
+| `Devils Crest S01E08 Return 1080p AMZN WEB-DL MULTi DDP2.0 H.264-VAR...` | **1171.83 MB** | [🌐 Tosho](https://animetosho.net/view/712902) • [🐱 Nyaa](https://nyaa.si/view/2198549) |
+| `Devils Crest S01E08 Return 1080p AMZN WEB-DL DUAL DDP2.0 H.264-VARY...` | **773.15 MB** | [🌐 Tosho](https://animetosho.net/view/712901) • [🐱 Nyaa](https://nyaa.si/view/2198548) |
+| `[ToonsHub] Devils Crest S01E08 1080p AMZN WEB-DL MULTi DDP2.0 H.264...` | **1171.80 MB** | [🌐 Tosho](https://animetosho.net/view/712900) • [🐱 Nyaa](https://nekobt.to/torrents/15847883565579) |
+| `[ToonsHub] Devils Crest S01E08 1080p AMZN WEB-DL DUAL DDP2.0 H.264 ...` | **773.15 MB** | [🌐 Tosho](https://animetosho.net/view/712899) • [🐱 Nyaa](https://nekobt.to/torrents/15847867917067) |
+| `[ToonsHub] Devils Crest S01E08 1080p AMZN WEB-DL DUAL DDP2.0 H.265 ...` | **331.40 MB** | [🌐 Tosho](https://animetosho.net/view/712898) • [🐱 Nyaa](https://nyaa.si/view/2198545) |
+| `[Shridhuu][1080p] Sword Snow Stride - 雪中悍刀行 - Warriors Brisk in Sno...` | **1443.47 MB** | [🌐 Tosho](https://animetosho.net/view/712896) • [🐱 Nyaa](https://nyaa.si/view/2198543) |
+| `[SubsNoJutsu] Shangri-La Frontier - S02E16 (1080p BD x265 OPUS) [2D...` | **659.06 MB** | [🌐 Tosho](https://animetosho.net/view/712895) • [🐱 Nyaa](https://nekobt.to/torrents/15845920876041) |
+| `The.Asterisk.War.The.Academy.City.on.the.Water.S01.1080p.BluRay.AV1...` | **21385.53 MB** | [🌐 Tosho](https://animetosho.net/view/712894) • [🐱 Nyaa](https://nyaa.si/view/2198540) |
+| `[SubsNoJutsu] Buddy Daddies - S01E08 (1080p BD x265 OPUS) [D4F9F887]` | **196.44 MB** | [🌐 Tosho](https://animetosho.net/view/712893) • [🐱 Nyaa](https://nekobt.to/torrents/15845286902536) |
+| `The Ogres Bride S01 MULTi AD 1080p CR WEB-DL AAC2.0 H.264-Tsundere-...` | **21491.14 MB** | [🌐 Tosho](https://animetosho.net/view/712891) • [🐱 Nyaa](https://nekobt.to/torrents/15844292053256) |
 
 ---
 <div align="center">
