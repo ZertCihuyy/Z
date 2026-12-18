@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-08.40.34_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-14.18.09_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -32,21 +32,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[Gecko] Yuusanchi! from Yuuhachi - S01E22 (ゆうさんち！from 遊ハち; YU-SANCH...` | **18.43 MB** | [🌐 Tosho](https://animetosho.net/view/712890) • [🐱 Nyaa](https://nekobt.to/torrents/15843418484234) |
+| `Yuusanchi from Yuuhachi S01E11 SUBFRENCH 1080p ADN WEB-DL AAC2.0 x2...` | **54.88 MB** | [🌐 Tosho](https://animetosho.net/view/712889) • [🐱 Nyaa](https://nekobt.to/torrents/15843241704714) |
+| `[ILikeTrains] TETSURYO! Meet With Tetsudou Musume - S01E10 1080p WE...` | **926.10 MB** | [🌐 Tosho](https://animetosho.net/view/712885) • [🐱 Nyaa](https://nekobt.to/torrents/15841336505351) |
+| `[T1GGR] Mobile Suit Gundam Wing - S00 [Bluray-1080p][AV1][Opus][EN+...` | **5068.05 MB** | [🌐 Tosho](https://animetosho.net/view/712884) • [🐱 Nyaa](https://nekobt.to/torrents/15839398541321) |
+| `[Doomdos] - Da Zhuzai - S01E104 [1080p IQ WEB-DL] [The Great Ruler]` | **534.36 MB** | [🌐 Tosho](https://animetosho.net/view/712882) • [🐱 Nyaa](https://nyaa.si/view/2198511) |
+| `[Feibanyama] Blue Box S02E08 [AMZN WebRip 1080p H265 Veryslow EAC3 ...` | **615.48 MB** | [🌐 Tosho](https://animetosho.net/view/712881) • [🐱 Nyaa](https://nyaa.si/view/2198509) |
+| `[Doomdos] - Ling Wu Dalu - S01E242 [1080p IQ WEB-DL] [Lingwu Contin...` | **191.19 MB** | [🌐 Tosho](https://animetosho.net/view/712879) • [🐱 Nyaa](https://nyaa.si/view/2198508) |
+| `[Doomdos] - Da Zhuzai - S01E104 [1080p IQ WEB-DL] [The Great Ruler]` | **534.39 MB** | [🌐 Tosho](https://animetosho.net/view/712878) • [🐱 Nyaa](https://nyaa.si/view/2198507) |
+| `[MariMax] Kyouran Reijou Nia Liston Mini Anime S01E04-05 [YTB WEB-D...` | **13.22 MB** | [🌐 Tosho](https://animetosho.net/view/712875) • [🐱 Nyaa](https://nekobt.to/torrents/15838549301762) |
+| `[MariMax] Onimomomomo S02E05-06(Tougen Anki mini anime)[YTB WEB-DL ...` | **22.40 MB** | [🌐 Tosho](https://animetosho.net/view/712874) • [🐱 Nyaa](https://nekobt.to/torrents/15838472792321) |
 | `[Doomdos] - Da Zhuzai - S01E104 [1080p IQ WEB-DL] [The Great Ruler]` | **534.39 MB** | [🌐 Tosho](https://animetosho.net/view/712872) • [🐱 Nyaa](https://nyaa.si/view/2198500) |
 | `Saga of Tanya the Evil S02E06-E10 MULTi AD 1080p CR WEB-DL AAC2.0 x...` | **7248.02 MB** | [🌐 Tosho](https://animetosho.net/view/712870) • [🐱 Nyaa](https://nekobt.to/torrents/15837718564617) |
 | `Bleach S17E45-E49 MULTi 1080p DSNP WEB-DL AAC2.0 H.264-Tsundere-Raw...` | **5207.55 MB** | [🌐 Tosho](https://animetosho.net/view/712868) • [🐱 Nyaa](https://nekobt.to/torrents/15836906271233) |
 | `[TSPlease] The Ramparts of Ice S02E11 1080p DSNP WEB-DL DUAL DDP2.0...` | **786.88 MB** | [🌐 Tosho](https://animetosho.net/view/712866) • [🐱 Nyaa](https://nekobt.to/torrents/15835435597070) |
 | `[TSPlease] The Ramparts of Ice S02E10 1080p DSNP WEB-DL DUAL DDP2.0...` | **800.16 MB** | [🌐 Tosho](https://animetosho.net/view/712865) • [🐱 Nyaa](https://nyaa.si/view/2198482) |
-| `[FoundYears] Dragon Ball Super：Beerus - S01E06 (1080p AVC E-AC3) [D...` | **2124.04 MB** | [🌐 Tosho](https://animetosho.net/view/712864) • [🐱 Nyaa](https://nekobt.to/torrents/15834564484366) |
-| `[Spartanoah] ChaoS;Child Season 1 (BD Remux 1080p AVC FLAC2.0) [Dua...` | **95396.58 MB** | [🌐 Tosho](https://animetosho.net/view/712862) • [🐱 Nyaa](https://nekobt.to/torrents/15834352728587) |
-| `[FoundYears] Nia Liston - The Merciless Maiden - S01E05 (1080p HEVC...` | **1201.98 MB** | [🌐 Tosho](https://animetosho.net/view/712860) • [🐱 Nyaa](https://nekobt.to/torrents/15833820179715) |
-| `[FoundYears] Reincarnated as a Sword - S02E09 (ADN WEB-DL 1080p AVC...` | **781.02 MB** | [🌐 Tosho](https://animetosho.net/view/712859) • [🐱 Nyaa](https://nekobt.to/torrents/15833764061189) |
-| `[AnoZu] Dragon Ball Super: Beerus S01E06 1080p CR WEB-DL Dual-Audio...` | **1279.70 MB** | [🌐 Tosho](https://animetosho.net/view/712858) • [🐱 Nyaa](https://nekobt.to/torrents/15833630881026) |
-| `[Anime Time] Dragon Ball Super Beerus - S01E06 [1080p][HEVC 10bit x...` | **652.52 MB** | [🌐 Tosho](https://animetosho.net/view/712857) • [🐱 Nyaa](https://nyaa.si/view/2198477) |
-| `[DKB] Hyouken no Majutsushi ga Sekai wo Suberu - S02E11 [1080p][HEV...` | **296.49 MB** | [🌐 Tosho](https://animetosho.net/view/712855) • [🐱 Nyaa](https://nyaa.si/view/2198472) |
-| `[SubsNoJutsu] Shangri-La Frontier - S02E15 (1080p BD x265 OPUS) [22...` | **644.96 MB** | [🌐 Tosho](https://animetosho.net/view/712854) • [🐱 Nyaa](https://nekobt.to/torrents/15832469283597) |
-| `[Erai-raws] The Iceblade Sorcerer Shall Rule the World S02E11 [1080...` | **491.33 MB** | [🌐 Tosho](https://animetosho.net/view/712853) • [🐱 Nyaa](https://nekobt.to/torrents/15832430117890) |
-| `[HnY] BeyWarriors BeyRaiderz 03 - Reunion (1080p).mkv` | **718.22 MB** | [🌐 Tosho](https://animetosho.net/view/712851) • [🐱 Nyaa](https://nyaa.si/view/2198451) |
 
 ---
 <div align="center">
