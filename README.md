@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-01.49.10_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-05.29.58_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[Anime Time] The Apothecary Diaries - S03E10 [1080p][HEVC 10bit x26...` | **699.11 MB** | [🌐 Tosho](https://animetosho.net/view/713053) • [🐱 Nyaa](https://nyaa.si/view/2198764) |
+| `[Anime Time] The Apothecary Diaries - S03E09 [1080p][HEVC 10bit x26...` | **631.01 MB** | [🌐 Tosho](https://animetosho.net/view/713052) • [🐱 Nyaa](https://nyaa.si/view/2198763) |
+| `[T1GGR] The World Is Dancing - S01 [WEBRip-1080p][AV1][AAC-2.0][EN+...` | **5190.85 MB** | [🌐 Tosho](https://animetosho.net/view/713049) • [🐱 Nyaa](https://nekobt.to/torrents/15856732654347) |
+| `[Cytox] The Apothecary Diaries S03E10 1080p CR WEBRip Dual-Audio DD...` | **1946.46 MB** | [🌐 Tosho](https://animetosho.net/view/713048) • [🐱 Nyaa](https://nekobt.to/torrents/15856365922563) |
+| `[DKB] Tokyo Revengers: Santen Sensou-hen - S04E12 [1080p][HEVC x265...` | **278.11 MB** | [🌐 Tosho](https://animetosho.net/view/713047) • [🐱 Nyaa](https://nyaa.si/view/2198760) |
+| `[Spartanoah] ChaoS;Child Season 1 v2 (BD Remux 1080p AVC FLAC2.0) [...` | **95388.00 MB** | [🌐 Tosho](https://animetosho.net/view/713046) • [🐱 Nyaa](https://nekobt.to/torrents/15855534833160) |
+| `[Erai-raws] Tokyo Revengers S04E12 (Santen Sensou Hen) [1080p DSNP ...` | **277.18 MB** | [🌐 Tosho](https://animetosho.net/view/713045) • [🐱 Nyaa](https://nekobt.to/torrents/15855408166402) |
+| `[DKB] Hotaru no Yomeiri - S01E11 [1080p][HEVC x265 10bit][Multi-Sub...` | **298.40 MB** | [🌐 Tosho](https://animetosho.net/view/713044) • [🐱 Nyaa](https://nyaa.si/view/2198754) |
+| `[Erai-raws] Demons Crest - 08 [1080p AMZN WEBRip HEVC EAC3][MultiSu...` | **403.01 MB** | [🌐 Tosho](https://animetosho.net/view/713043) • [🐱 Nyaa](https://nyaa.si/view/2198740) |
+| `[DKB] Toaru Anbu no Item - S01E10 [1080p][HEVC x265 10bit][Multi-Su...` | **358.70 MB** | [🌐 Tosho](https://animetosho.net/view/713042) • [🐱 Nyaa](https://nyaa.si/view/2198737) |
+| `[Erai-raws] Uchi no Otouto-domo ga Sumimasen - 24 [1080p CR WEBRip ...` | **404.14 MB** | [🌐 Tosho](https://animetosho.net/view/713040) • [🐱 Nyaa](https://nyaa.si/view/2198728) |
+| `[ManmaruSubs] GaruGaku ~Sei Girls Square Gakuin~ [BD 1080p]` | **3464.20 MB** | [🌐 Tosho](https://animetosho.net/view/713041) • [🐱 Nyaa](https://nyaa.si/view/2198727) |
+| `[Judas] Tokyo Revengers - S04E12 [1080p][HEVC x265 10bit][Dual-Audi...` | **222.99 MB** | [🌐 Tosho](https://animetosho.net/view/713039) • [🐱 Nyaa](https://nyaa.si/view/2198726) |
 | `[Onalrie] Tokyo Revengers Santen Sensou Hen - S01E12 [1080p WEBRip ...` | **194.29 MB** | [🌐 Tosho](https://animetosho.net/view/713038) • [🐱 Nyaa](https://onalrie.app/torrent/029113e4-7ef5-4620-b490-830e02a78de8) |
 | `[VoidWalkers] So I'm a Spider, So What Season 1 (2021) [BD][1080p J...` | **8394.20 MB** | [🌐 Tosho](https://animetosho.net/view/713037) • [🐱 Nyaa](https://nekobt.to/torrents/15853674783750) |
-| `[Onalrie] Demons Crest - S01E08 [1080p WEBRip AV1]` | **250.94 MB** | [🌐 Tosho](https://animetosho.net/view/713036) • [🐱 Nyaa](https://onalrie.app/torrent/3a5130a0-75af-4480-8c39-fbdcbed6be5c) |
-| `Tokyo Revengers S04E12 Inherit the Crown 1080p DSNP WEB-DL AAC2.0 H...` | **740.28 MB** | [🌐 Tosho](https://animetosho.net/view/713035) • [🐱 Nyaa](https://nyaa.si/view/2198719) |
-| `[Onalrie] Tougen Anki Nikko Kegon no Taki-hen - S01E12 [1080p WEBRi...` | **256.88 MB** | [🌐 Tosho](https://animetosho.net/view/713032) • [🐱 Nyaa](https://onalrie.app/torrent/2017c874-0bb5-4df6-b8df-3dc88b37c014) |
-| `[Erai-raws] Tokyo Revengers S04E12 (Santen Sensou Hen) [1080p DSNP ...` | **740.71 MB** | [🌐 Tosho](https://animetosho.net/view/713031) • [🐱 Nyaa](https://nekobt.to/torrents/15853263383554) |
-| `[Erai-raws] Hotaru no Yomeiri - 11 [1080p CR WEBRip HEVC AAC][Multi...` | **392.65 MB** | [🌐 Tosho](https://animetosho.net/view/713029) • [🐱 Nyaa](https://nekobt.to/torrents/15853165932803) |
-| `[Onalrie] Toaru Anbu no Item - S01E10 [1080p WEBRip AV1]` | **213.38 MB** | [🌐 Tosho](https://animetosho.net/view/713028) • [🐱 Nyaa](https://onalrie.app/torrent/abe28eff-eee4-4b90-b7ce-4f2882cd192a) |
-| `[ASW] Dark Summoner to Dekiteiru - Omake Shorts - 07 [1080p HEVC x2...` | **265.57 MB** | [🌐 Tosho](https://animetosho.net/view/713027) • [🐱 Nyaa](https://nyaa.si/view/2198712) |
-| `[ASW] Uchi no Otouto-domo ga Sumimasen - 24 [1080p HEVC x265 10Bit]...` | **236.54 MB** | [🌐 Tosho](https://animetosho.net/view/713026) • [🐱 Nyaa](https://nyaa.si/view/2198711) |
-| `Tokyo Revengers S04E12 1080p DSNP WEB-DL MULTi AAC2.0 H.264-VARYG (...` | **891.80 MB** | [🌐 Tosho](https://animetosho.net/view/713025) • [🐱 Nyaa](https://nyaa.si/view/2198710) |
-| `Tokyo Revengers S04E12 1080p DSNP WEB-DL DUAL AAC2.0 H.264-VARYG (D...` | **761.92 MB** | [🌐 Tosho](https://animetosho.net/view/713024) • [🐱 Nyaa](https://nyaa.si/view/2198709) |
-| `[Onalrie] Hotaru no Yomeiri - S01E11 [1080p WEBRip AV1].mkv` | **214.92 MB** | [🌐 Tosho](https://animetosho.net/view/713023) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2171081) |
-| `[Judas] Hotaru no Yomeiri (Firefly Wedding) - S01E11 [1080p][HEVC x...` | **247.18 MB** | [🌐 Tosho](https://animetosho.net/view/713022) • [🐱 Nyaa](https://nyaa.si/view/2198708) |
-| `Tokyo Revengers S04E12 UNCENSORED MULTi 1080p DSNP WEB-DL AAC2.0 H....` | **751.02 MB** | [🌐 Tosho](https://animetosho.net/view/713019) • [🐱 Nyaa](https://nekobt.to/torrents/15852663050764) |
 
 ---
 <div align="center">
