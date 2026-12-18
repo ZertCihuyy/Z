@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-05.28.56_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-08.40.34_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -32,6 +32,10 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[Doomdos] - Da Zhuzai - S01E104 [1080p IQ WEB-DL] [The Great Ruler]` | **534.39 MB** | [🌐 Tosho](https://animetosho.net/view/712872) • [🐱 Nyaa](https://nyaa.si/view/2198500) |
+| `Saga of Tanya the Evil S02E06-E10 MULTi AD 1080p CR WEB-DL AAC2.0 x...` | **7248.02 MB** | [🌐 Tosho](https://animetosho.net/view/712870) • [🐱 Nyaa](https://nekobt.to/torrents/15837718564617) |
+| `Bleach S17E45-E49 MULTi 1080p DSNP WEB-DL AAC2.0 H.264-Tsundere-Raw...` | **5207.55 MB** | [🌐 Tosho](https://animetosho.net/view/712868) • [🐱 Nyaa](https://nekobt.to/torrents/15836906271233) |
+| `[TSPlease] The Ramparts of Ice S02E11 1080p DSNP WEB-DL DUAL DDP2.0...` | **786.88 MB** | [🌐 Tosho](https://animetosho.net/view/712866) • [🐱 Nyaa](https://nekobt.to/torrents/15835435597070) |
 | `[TSPlease] The Ramparts of Ice S02E10 1080p DSNP WEB-DL DUAL DDP2.0...` | **800.16 MB** | [🌐 Tosho](https://animetosho.net/view/712865) • [🐱 Nyaa](https://nyaa.si/view/2198482) |
 | `[FoundYears] Dragon Ball Super：Beerus - S01E06 (1080p AVC E-AC3) [D...` | **2124.04 MB** | [🌐 Tosho](https://animetosho.net/view/712864) • [🐱 Nyaa](https://nekobt.to/torrents/15834564484366) |
 | `[Spartanoah] ChaoS;Child Season 1 (BD Remux 1080p AVC FLAC2.0) [Dua...` | **95396.58 MB** | [🌐 Tosho](https://animetosho.net/view/712862) • [🐱 Nyaa](https://nekobt.to/torrents/15834352728587) |
@@ -43,10 +47,6 @@
 | `[SubsNoJutsu] Shangri-La Frontier - S02E15 (1080p BD x265 OPUS) [22...` | **644.96 MB** | [🌐 Tosho](https://animetosho.net/view/712854) • [🐱 Nyaa](https://nekobt.to/torrents/15832469283597) |
 | `[Erai-raws] The Iceblade Sorcerer Shall Rule the World S02E11 [1080...` | **491.33 MB** | [🌐 Tosho](https://animetosho.net/view/712853) • [🐱 Nyaa](https://nekobt.to/torrents/15832430117890) |
 | `[HnY] BeyWarriors BeyRaiderz 03 - Reunion (1080p).mkv` | **718.22 MB** | [🌐 Tosho](https://animetosho.net/view/712851) • [🐱 Nyaa](https://nyaa.si/view/2198451) |
-| `[HnY] BeyWarriors BeyRaiderz 02 - Friends (1080p).mkv` | **718.30 MB** | [🌐 Tosho](https://animetosho.net/view/712852) • [🐱 Nyaa](https://nyaa.si/view/2198450) |
-| `[DKB] Tetsuryou! Meet with Tetsudou Musume - S01E11 [1080p][HEVC x2...` | **276.85 MB** | [🌐 Tosho](https://animetosho.net/view/712850) • [🐱 Nyaa](https://nyaa.si/view/2198446) |
-| `[ToonsHub] FX Fighter Kurumi-chan S01E12 1080p AMZN WEB-DL DDP2.0 H...` | **508.52 MB** | [🌐 Tosho](https://animetosho.net/view/712849) • [🐱 Nyaa](https://nekobt.to/torrents/15831722205700) |
-| `[Erai-raws] Tsuihou sareta Tensei Juukishi wa Game Chishiki de Muso...` | **918.65 MB** | [🌐 Tosho](https://animetosho.net/view/712848) • [🐱 Nyaa](https://nyaa.si/view/2198443) |
 
 ---
 <div align="center">
