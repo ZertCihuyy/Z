@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-00.27.38_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-03.26.55_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `HORROR COLLECTOR S01E09 The Captured Heart 1080p CR WEB-DL DUAL AAC...` | **1011.38 MB** | [🌐 Tosho](https://animetosho.net/view/713313) • [🐱 Nyaa](https://nyaa.si/view/2199171) |
-| `HORROR COLLECTOR S01E11 A Lonely Journey 1080p CR WEB-DL AAC2.0 H.2...` | **878.59 MB** | [🌐 Tosho](https://animetosho.net/view/713314) • [🐱 Nyaa](https://nyaa.si/view/2199170) |
-| `[WBDP] Life Lessons With Uramichi Onii-san [BD][1080p-FLAC][HEVC]` | **6522.52 MB** | [🌐 Tosho](https://animetosho.net/view/713311) • [🐱 Nyaa](https://nyaa.si/view/2199169) |
-| `[Yameii] HORROR COLLECTOR - S01E09 [English Dub] [CR WEB-DL 1080p H...` | **945.30 MB** | [🌐 Tosho](https://animetosho.net/view/713309) • [🐱 Nyaa](https://nyaa.si/view/2199167) |
-| `[Judas] Tensei Shita Daiseijo wa, Seijo de Aru Koto o Hitakakusu (A...` | **269.77 MB** | [🌐 Tosho](https://animetosho.net/view/713307) • [🐱 Nyaa](https://nyaa.si/view/2199165) |
-| `[DKB] Romelia Senki - S01E12 [1080p][END][HEVC x265 10bit][Multi-Su...` | **372.03 MB** | [🌐 Tosho](https://animetosho.net/view/713304) • [🐱 Nyaa](https://nyaa.si/view/2199164) |
-| `[DKB] Shuiro no Kamen - S01E11 [1080p][HEVC x265 10bit][Multi-Subs]...` | **334.75 MB** | [🌐 Tosho](https://animetosho.net/view/713305) • [🐱 Nyaa](https://nyaa.si/view/2199163) |
-| `[AnoZu] HORROR COLLECTOR S01E09 1080p CR WEB-DL Dual-Audio DDP 2.0 ...` | **1019.20 MB** | [🌐 Tosho](https://animetosho.net/view/713306) • [🐱 Nyaa](https://nyaa.si/view/2199162) |
-| `[Onalrie] Magical Explorer - S01E01 [1080p WEBRip AV1].mkv` | **200.05 MB** | [🌐 Tosho](https://animetosho.net/view/713303) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2172154) |
-| `[AnoZu] HORROR COLLECTOR S01E11 1080p CR WEB-DL AAC 2.0 H.264 | Kyo...` | **874.08 MB** | [🌐 Tosho](https://animetosho.net/view/713301) • [🐱 Nyaa](https://nyaa.si/view/2199159) |
-| `[ToonsHub] HORROR COLLECTOR S01E11 1080p CR WEB-DL AAC2.0 H.264 (Ky...` | **874.89 MB** | [🌐 Tosho](https://animetosho.net/view/713302) • [🐱 Nyaa](https://nyaa.si/view/2199158) |
-| `[SubsPlease] Kyoufu Collector - 11 (1080p) [F5332C27].mkv` | **875.64 MB** | [🌐 Tosho](https://animetosho.net/view/713298) • [🐱 Nyaa](https://nyaa.si/view/2199157) |
-| `[ToonsHub] HORROR COLLECTOR S01E09 1080p CR WEB-DL DUAL AAC2.0 H.26...` | **1002.40 MB** | [🌐 Tosho](https://animetosho.net/view/713299) • [🐱 Nyaa](https://nyaa.si/view/2199156) |
-| `[Erai-raws] Kyoufu Collector - 11 [1080p CR WEB-DL AVC AAC][MultiSu...` | **877.05 MB** | [🌐 Tosho](https://animetosho.net/view/713296) • [🐱 Nyaa](https://nyaa.si/view/2199153) |
-| `[Erai-raws] Zombie Sagashitemasu - 11 [1080p CR WEBRip HEVC AAC][Mu...` | **538.72 MB** | [🌐 Tosho](https://animetosho.net/view/713294) • [🐱 Nyaa](https://nyaa.si/view/2199148) |
+| `[Erai-raws] Kashita Maryoku wa ~Revo Barai~ de Kyousei Choushuu - 1...` | **565.14 MB** | [🌐 Tosho](https://animetosho.net/view/713360) • [🐱 Nyaa](https://nyaa.si/view/2199231) |
+| `[DKB] Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu - S01E12 ...` | **316.85 MB** | [🌐 Tosho](https://animetosho.net/view/713354) • [🐱 Nyaa](https://nyaa.si/view/2199230) |
+| `[Chihiro] Kyouran Reijou Nia Liston Byoujaku Reijou ni Tensei shita...` | **1424.96 MB** | [🌐 Tosho](https://animetosho.net/view/713352) • [🐱 Nyaa](https://nyaa.si/view/2199228) |
+| `[Erai-raws] Kyoufu Collector - 11 [1080p CR WEBRip HEVC AAC][MultiS...` | **407.73 MB** | [🌐 Tosho](https://animetosho.net/view/713351) • [🐱 Nyaa](https://nyaa.si/view/2199217) |
+| `[Judas] Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu (Magic ...` | **241.66 MB** | [🌐 Tosho](https://animetosho.net/view/713348) • [🐱 Nyaa](https://nyaa.si/view/2199215) |
+| `[Erai-raws] Magical Explorer - 13 [1080p CR WEBRip HEVC AAC][MultiS...` | **570.88 MB** | [🌐 Tosho](https://animetosho.net/view/713346) • [🐱 Nyaa](https://nyaa.si/view/2199214) |
+| `[ASW] Kashita Maryoku wa Revo Barai de Kyousei Choushuu - 12 [1080p...` | **257.90 MB** | [🌐 Tosho](https://animetosho.net/view/713347) • [🐱 Nyaa](https://nyaa.si/view/2199213) |
+| `[ASW] Black Clover - 182 [1080p HEVC x265 10Bit][AAC]` | **597.84 MB** | [🌐 Tosho](https://animetosho.net/view/713345) • [🐱 Nyaa](https://nyaa.si/view/2199211) |
+| `[DKB] Ranma ½ (2024) - S03E12 [1080p][END][HEVC x265 10bit][Dual-Au...` | **374.95 MB** | [🌐 Tosho](https://animetosho.net/view/713344) • [🐱 Nyaa](https://nyaa.si/view/2199210) |
+| `[Onalrie] Kashita Maryoku wa ~Revo Barai~ de Kyousei Choushuu - S01...` | **218.63 MB** | [🌐 Tosho](https://animetosho.net/view/713343) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2172221) |
+| `[ToonsHub] Magic Repo Man S01 1080p CR WEB-DL AAC2.0 H.264 (Kashita...` | **15204.08 MB** | [🌐 Tosho](https://animetosho.net/view/713342) • [🐱 Nyaa](https://nyaa.si/view/2199207) |
+| `[Onalrie] Ranma ½ (2024) - S03E12 [1080p WEBRip AV1].mkv` | **294.35 MB** | [🌐 Tosho](https://animetosho.net/view/713341) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2172208) |
+| `[Judas] Ranma 1_2 (2024) - S03E12 [1080p][HEVC x265 10bit][Dual-Aud...` | **341.20 MB** | [🌐 Tosho](https://animetosho.net/view/713340) • [🐱 Nyaa](https://nyaa.si/view/2199206) |
+| `[ASW] Kyoufu Collector - 11 [1080p HEVC x265 10Bit][AAC]` | **246.02 MB** | [🌐 Tosho](https://animetosho.net/view/713339) • [🐱 Nyaa](https://nyaa.si/view/2199205) |
+| `Magic Repo Man S01E12 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264-Tsunde...` | **1079.56 MB** | [🌐 Tosho](https://animetosho.net/view/713364) • [🐱 Nyaa](https://nekobt.to/torrents/15875643565323) |
 
 ---
 <div align="center">
