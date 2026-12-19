@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-03.26.55_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-06.18.11_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[929anime] Fog Hill of Five Elements - 01-03 (1080p) [HEB]` | **9167.63 MB** | [🌐 Tosho](https://animetosho.net/view/713374) • [🐱 Nyaa](https://nekobt.to/torrents/15879868154127) |
+| `[Judas] Seitokai ni mo Ana wa Aru! {Even the Student Council Has It...` | **259.67 MB** | [🌐 Tosho](https://animetosho.net/view/713373) • [🐱 Nyaa](https://nyaa.si/view/2199249) |
+| `[FrixySubs] Black Clover - S02E11 [1080p CR WEB-DL H.264 AAC] [Napi...` | **1723.14 MB** | [🌐 Tosho](https://animetosho.net/view/713372) • [🐱 Nyaa](https://nekobt.to/torrents/15879587190539) |
+| `[SubsNoJutsu] Black Clover - S02E12 (1080p WEB x265 AAC) [3C411FAA]` | **648.54 MB** | [🌐 Tosho](https://animetosho.net/view/713371) • [🐱 Nyaa](https://nekobt.to/torrents/15879510000142) |
+| `[Erai-raws] Ranma 1/2 (2024) 3rd Season - 12 [1080p NF WEBRip HEVC ...` | **408.66 MB** | [🌐 Tosho](https://animetosho.net/view/713367) • [🐱 Nyaa](https://nekobt.to/torrents/15878735500809) |
 | `[Erai-raws] Kashita Maryoku wa ~Revo Barai~ de Kyousei Choushuu - 1...` | **565.14 MB** | [🌐 Tosho](https://animetosho.net/view/713360) • [🐱 Nyaa](https://nyaa.si/view/2199231) |
 | `[DKB] Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu - S01E12 ...` | **316.85 MB** | [🌐 Tosho](https://animetosho.net/view/713354) • [🐱 Nyaa](https://nyaa.si/view/2199230) |
 | `[Chihiro] Kyouran Reijou Nia Liston Byoujaku Reijou ni Tensei shita...` | **1424.96 MB** | [🌐 Tosho](https://animetosho.net/view/713352) • [🐱 Nyaa](https://nyaa.si/view/2199228) |
 | `[Erai-raws] Kyoufu Collector - 11 [1080p CR WEBRip HEVC AAC][MultiS...` | **407.73 MB** | [🌐 Tosho](https://animetosho.net/view/713351) • [🐱 Nyaa](https://nyaa.si/view/2199217) |
+| `[Buzz-Subs] Black Clover (2017) S02E12 (1080p Web-Encode AV1) [Eng-...` | **630.19 MB** | [🌐 Tosho](https://animetosho.net/view/713366) • [🐱 Nyaa](https://nekobt.to/torrents/15876787073291) |
+| `[Buzz-Subs] Black Clover (2017) S02E12 (1080p AMZN WEB-DL AAC H.264...` | **1633.48 MB** | [🌐 Tosho](https://animetosho.net/view/713365) • [🐱 Nyaa](https://nekobt.to/torrents/15876755721226) |
 | `[Judas] Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu (Magic ...` | **241.66 MB** | [🌐 Tosho](https://animetosho.net/view/713348) • [🐱 Nyaa](https://nyaa.si/view/2199215) |
 | `[Erai-raws] Magical Explorer - 13 [1080p CR WEBRip HEVC AAC][MultiS...` | **570.88 MB** | [🌐 Tosho](https://animetosho.net/view/713346) • [🐱 Nyaa](https://nyaa.si/view/2199214) |
 | `[ASW] Kashita Maryoku wa Revo Barai de Kyousei Choushuu - 12 [1080p...` | **257.90 MB** | [🌐 Tosho](https://animetosho.net/view/713347) • [🐱 Nyaa](https://nyaa.si/view/2199213) |
 | `[ASW] Black Clover - 182 [1080p HEVC x265 10Bit][AAC]` | **597.84 MB** | [🌐 Tosho](https://animetosho.net/view/713345) • [🐱 Nyaa](https://nyaa.si/view/2199211) |
-| `[DKB] Ranma ½ (2024) - S03E12 [1080p][END][HEVC x265 10bit][Dual-Au...` | **374.95 MB** | [🌐 Tosho](https://animetosho.net/view/713344) • [🐱 Nyaa](https://nyaa.si/view/2199210) |
-| `[Onalrie] Kashita Maryoku wa ~Revo Barai~ de Kyousei Choushuu - S01...` | **218.63 MB** | [🌐 Tosho](https://animetosho.net/view/713343) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2172221) |
-| `[ToonsHub] Magic Repo Man S01 1080p CR WEB-DL AAC2.0 H.264 (Kashita...` | **15204.08 MB** | [🌐 Tosho](https://animetosho.net/view/713342) • [🐱 Nyaa](https://nyaa.si/view/2199207) |
-| `[Onalrie] Ranma ½ (2024) - S03E12 [1080p WEBRip AV1].mkv` | **294.35 MB** | [🌐 Tosho](https://animetosho.net/view/713341) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2172208) |
-| `[Judas] Ranma 1_2 (2024) - S03E12 [1080p][HEVC x265 10bit][Dual-Aud...` | **341.20 MB** | [🌐 Tosho](https://animetosho.net/view/713340) • [🐱 Nyaa](https://nyaa.si/view/2199206) |
-| `[ASW] Kyoufu Collector - 11 [1080p HEVC x265 10Bit][AAC]` | **246.02 MB** | [🌐 Tosho](https://animetosho.net/view/713339) • [🐱 Nyaa](https://nyaa.si/view/2199205) |
-| `Magic Repo Man S01E12 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264-Tsunde...` | **1079.56 MB** | [🌐 Tosho](https://animetosho.net/view/713364) • [🐱 Nyaa](https://nekobt.to/torrents/15875643565323) |
 
 ---
 <div align="center">
