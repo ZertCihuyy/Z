@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-08.34.54_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-13.55.10_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Doomdos] - Zeri Feisheng - S01E25 [1080p IQ WEB-DL] [A Good Day to...` | **480.00 MB** | [🌐 Tosho](https://animetosho.net/view/713075) • [🐱 Nyaa](https://nyaa.si/view/2198796) |
-| `[Gecko] Rilakkuma - S01E37 (リラックマ) [MW.WEB-DL 1080P AVC, AAC, D-SUB...` | **28.47 MB** | [🌐 Tosho](https://animetosho.net/view/713074) • [🐱 Nyaa](https://nyaa.si/view/2198795) |
-| `[Gecko] KERORO☆ - S01E12 (ケロロ軍曹☆; Keroro Gunsou☆) [IQ.WEB-DL 1080P ...` | **263.41 MB** | [🌐 Tosho](https://animetosho.net/view/713073) • [🐱 Nyaa](https://nekobt.to/torrents/15859881206016) |
-| `KERORO S01E12 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264-Tsundere-Raws ...` | **888.09 MB** | [🌐 Tosho](https://animetosho.net/view/713072) • [🐱 Nyaa](https://nekobt.to/torrents/15859870942479) |
-| `KERORO S01E12 Love What Is Love-Inhabit the Stars 1080p CR WEB-DL A...` | **895.19 MB** | [🌐 Tosho](https://animetosho.net/view/713069) • [🐱 Nyaa](https://nyaa.si/view/2198791) |
-| `[AnoZu] KERORO 2026 S01E12 1080p CR WEB-DL AAC 2.0 H.264` | **895.30 MB** | [🌐 Tosho](https://animetosho.net/view/713070) • [🐱 Nyaa](https://nekobt.to/torrents/15859849257995) |
-| `[SubsPlease] Keroro Gunsou (2026) - 12 (1080p) [B0DCE5E1].mkv` | **893.78 MB** | [🌐 Tosho](https://animetosho.net/view/713066) • [🐱 Nyaa](https://nyaa.si/view/2198789) |
-| `[ToonsHub] Sgt Frog 2026 S01E12 1080p CR WEB-DL AAC2.0 H.264 (Multi...` | **893.06 MB** | [🌐 Tosho](https://animetosho.net/view/713063) • [🐱 Nyaa](https://nekobt.to/torrents/15859829423118) |
-| `[Erai-raws] KERORO (2026) S01E12 [1080p CR WEB-DL AVC AAC][MultiSub...` | **895.13 MB** | [🌐 Tosho](https://animetosho.net/view/713065) • [🐱 Nyaa](https://nekobt.to/torrents/15859823657485) |
-| `RILAKKUMA S01E37 SUBFRENCH 1080p ADN WEB-DL AAC2.0 x264-Tsundere-Ra...` | **38.71 MB** | [🌐 Tosho](https://animetosho.net/view/713062) • [🐱 Nyaa](https://nekobt.to/torrents/15859819176971) |
-| `[Erai-raws] Tougen Anki: Nikko Kegon no Taki-hen - 12 [1080p CR WEB...` | **303.54 MB** | [🌐 Tosho](https://animetosho.net/view/713060) • [🐱 Nyaa](https://nyaa.si/view/2198776) |
-| `[Gecko] Ghost Meets Gal! - S01E01 (ごーすと・みーつ・ぎゃる！) [YTB.WEB-DL 1080P...` | **28.20 MB** | [🌐 Tosho](https://animetosho.net/view/713058) • [🐱 Nyaa](https://nekobt.to/torrents/15858488342786) |
-| `[Chihiro] Kyouran Reijou Nia Liston Byoujaku Reijou ni Tensei shita...` | **1028.88 MB** | [🌐 Tosho](https://animetosho.net/view/713057) • [🐱 Nyaa](https://nyaa.si/view/2198769) |
-| `[T1GGR] My Status as an Assassin Obviously Exceeds the Hero's - S01...` | **5210.72 MB** | [🌐 Tosho](https://animetosho.net/view/713056) • [🐱 Nyaa](https://nekobt.to/torrents/15858172330249) |
-| `[Anime Time] The Apothecary Diaries - S03E10 [1080p][HEVC 10bit x26...` | **699.11 MB** | [🌐 Tosho](https://animetosho.net/view/713053) • [🐱 Nyaa](https://nyaa.si/view/2198764) |
+| `CARDFIGHT!! VANGUARD (15th Anniv. Remastered) - 28 [1080p][YT]` | **357.98 MB** | [🌐 Tosho](https://animetosho.net/view/713112) • [🐱 Nyaa](https://nyaa.si/view/2198896) |
+| `[Some-Stuffs] Pocket Monsters (2023) 162 (1080p HEVC 10-bit) [9F1F2...` | **1122.80 MB** | [🌐 Tosho](https://animetosho.net/view/713110) • [🐱 Nyaa](https://nyaa.si/view/2198891) |
+| `[Gremlin] Toaru Anbu no ITEM - 10 [1080p]` | **315.15 MB** | [🌐 Tosho](https://animetosho.net/view/713109) • [🐱 Nyaa](https://nyaa.si/view/2198890) |
+| `[Doomdos] - Black Clover - S02E12 [1080p AMEDIATEKA WEB-DL]` | **1095.14 MB** | [🌐 Tosho](https://animetosho.net/view/713108) • [🐱 Nyaa](https://nyaa.si/view/2198889) |
+| `[Some-Stuffs] Pocket Monsters (2023) 162 (1080p) [F41F6727]` | **516.73 MB** | [🌐 Tosho](https://animetosho.net/view/713111) • [🐱 Nyaa](https://nyaa.si/view/2198880) |
+| `[Anime Time] One Piece (Elbaph Arc) (1156-1180) [1080p][HEVC 10bit ...` | **13579.97 MB** | [🌐 Tosho](https://animetosho.net/view/713107) • [🐱 Nyaa](https://nyaa.si/view/2198869) |
+| `[Bird] Ghost Meets Gal! - 13 (1080p) [499DC1C8]` | **15.45 MB** | [🌐 Tosho](https://animetosho.net/view/713106) • [🐱 Nyaa](https://nyaa.si/view/2198866) |
+| `[vools] Re:Zero kara Hajimeru Isekai Seikatsu S04 (BD 1080p HEVC 10...` | **28244.03 MB** | [🌐 Tosho](https://animetosho.net/view/713103) • [🐱 Nyaa](https://nekobt.to/torrents/15861804265743) |
+| `[Erai-raws] KERORO (2026) S01E12 [1080p CR WEBRip HEVC AAC][MultiSu...` | **455.24 MB** | [🌐 Tosho](https://animetosho.net/view/713104) • [🐱 Nyaa](https://nekobt.to/torrents/15861793609225) |
+| `[Erai-raws] Rilakkuma - 37 [1080p CR WEBRip HEVC AAC][MultiSub][C6A...` | **19.53 MB** | [🌐 Tosho](https://animetosho.net/view/713102) • [🐱 Nyaa](https://nekobt.to/torrents/15861793191944) |
+| `[ToonsHub] The First Order S02E01 1080p BILI WEB-DL AAC2.0 H.265 (M...` | **735.32 MB** | [🌐 Tosho](https://animetosho.net/view/713101) • [🐱 Nyaa](https://nekobt.to/torrents/15861711468041) |
+| `[Doomdos] - Black Clover - S02E11 [1080p IQ WEB-DL]` | **424.69 MB** | [🌐 Tosho](https://animetosho.net/view/713099) • [🐱 Nyaa](https://nyaa.si/view/2198856) |
+| `[Gecko] Ghost Meets Gal! - S01E13 (ごーすと・みーつ・ぎゃる！) [YTB.WEB-DL 1080P...` | **28.20 MB** | [🌐 Tosho](https://animetosho.net/view/713095) • [🐱 Nyaa](https://nekobt.to/torrents/15861150080257) |
+| `[ASW] Rilakkuma - 37 [1080p HEVC x265 10Bit][AAC]` | **15.78 MB** | [🌐 Tosho](https://animetosho.net/view/713094) • [🐱 Nyaa](https://nyaa.si/view/2198852) |
+| `[AnoZu] RILAKKUMA S01E37 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264` | **93.67 MB** | [🌐 Tosho](https://animetosho.net/view/713093) • [🐱 Nyaa](https://nekobt.to/torrents/15860775544077) |
 
 ---
 <div align="center">
