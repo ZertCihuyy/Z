@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-13.28.24_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-22.59.24_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -26,21 +26,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[ibuki] Botan Kamiina Fully Blossoms When Drunk S01 v3 (BD Remux 10...` | **88311.70 MB** | [🌐 Tosho](https://animetosho.net/view/713683) • [🐱 Nyaa](https://nekobt.to/torrents/15908277020163) |
-| `[Mr. Yosha] Dragon Ball Super Beerus - S01E11 (CR WEB 1080p DDP 2.0...` | **2205.36 MB** | [🌐 Tosho](https://animetosho.net/view/713682) • [🐱 Nyaa](https://nyaa.si/view/2199700) |
-| `[Doomdos] - Fanren Xiu Xian Zhuan - S05E205 [1080p BILIBILI INTERNA...` | **715.51 MB** | [🌐 Tosho](https://animetosho.net/view/713679) • [🐱 Nyaa](https://nyaa.si/view/2199697) |
-| `[Bloat] Ranma ½ (2024) - S03E12 (WEB 1080p HEVC AAC) [Dual-Audio] |...` | **1244.50 MB** | [🌐 Tosho](https://animetosho.net/view/713678) • [🐱 Nyaa](https://nekobt.to/torrents/15905442856198) |
-| `[sgt] This Monster Wants to Eat Me S01 (WEB 1080p HEVC EAC3) | Wata...` | **25673.54 MB** | [🌐 Tosho](https://animetosho.net/view/713677) • [🐱 Nyaa](https://nyaa.si/view/2199694) |
-| `[Feibanyama] Black Clover S02E12 [AMZN WebRip 1080p H265 Veryslow E...` | **1095.10 MB** | [🌐 Tosho](https://animetosho.net/view/713676) • [🐱 Nyaa](https://nyaa.si/view/2199693) |
-| `[Seigyoku] Mahou no Shimai LuluttoLilly - 24 (WEB 1080p H264 E-AC3)...` | **837.43 MB** | [🌐 Tosho](https://animetosho.net/view/713675) • [🐱 Nyaa](https://nekobt.to/torrents/15904610268936) |
-| `SNOWBALL EARTH S01 MULTi AD 1080p CR WEB-DL AAC2.0 H.264-Tsundere-R...` | **18348.07 MB** | [🌐 Tosho](https://animetosho.net/view/713672) • [🐱 Nyaa](https://nekobt.to/torrents/15902413657344) |
-| `[Ironclad] I'm Dating a Dark Summoner - S01E12 (WEB 1080p AV1) | Da...` | **181.41 MB** | [🌐 Tosho](https://animetosho.net/view/713667) • [🐱 Nyaa](https://nekobt.to/torrents/15901462457615) |
-| `[One Pace][1097-1098] Egghead 23 [1080p][A2AF36C9].mkv` | **1095.05 MB** | [🌐 Tosho](https://animetosho.net/view/713665) • [🐱 Nyaa](https://nyaa.si/view/2199677) |
-| `[One Pace][1097-1098] Egghead 23 - Extended Cut [1080p][8CDE785C].mkv` | **1154.33 MB** | [🌐 Tosho](https://animetosho.net/view/713666) • [🐱 Nyaa](https://nyaa.si/view/2199676) |
-| `[AnoZu] TANK CHAIR S01 1080p AMZN WEB-DL Dual-Audio DDP 5.1 H.264` | **14119.92 MB** | [🌐 Tosho](https://animetosho.net/view/713664) • [🐱 Nyaa](https://nekobt.to/torrents/15901136512270) |
-| `[LuckFansubs] Seitokai ni mo Ana wa Aru S01E11 1080p WEB-DL [PT-BR ...` | **684.80 MB** | [🌐 Tosho](https://animetosho.net/view/713662) • [🐱 Nyaa](https://nekobt.to/torrents/15900754825218) |
-| `[Erai-raws] Tank Chair - 12 [1080p AMZN WEBRip HEVC EAC3][MultiSub]...` | **517.46 MB** | [🌐 Tosho](https://animetosho.net/view/713661) • [🐱 Nyaa](https://nekobt.to/torrents/15900618672388) |
-| `[Ironclad] TANK CHAIR - S01E12 (WEB 1080p AV1) (Multi-Audio, Multi-...` | **605.34 MB** | [🌐 Tosho](https://animetosho.net/view/713660) • [🐱 Nyaa](https://nekobt.to/torrents/15900446437901) |
+| `[DKB] Tensei Goblin dakedo Shitsumon Aru? - S01E12 [1080p][END][HEV...` | **294.95 MB** | [🌐 Tosho](https://animetosho.net/view/713755) • [🐱 Nyaa](https://nyaa.si/view/2199815) |
+| `[ASW] PSYREN - 09 [1080p HEVC x265 10Bit][AAC]` | **683.93 MB** | [🌐 Tosho](https://animetosho.net/view/713754) • [🐱 Nyaa](https://nyaa.si/view/2199814) |
+| `[Judas] Tensei Goblin dakedo Shitsumon Aru? (So What's Wrong with G...` | **262.05 MB** | [🌐 Tosho](https://animetosho.net/view/713753) • [🐱 Nyaa](https://nyaa.si/view/2199811) |
+| `[Onalrie] Psyren - S01E09 [1080p WEBRip AV1]` | **473.48 MB** | [🌐 Tosho](https://animetosho.net/view/713752) • [🐱 Nyaa](https://onalrie.app/torrent/8d5b55e0-7b5c-408b-aa4c-3071fb5502ae) |
+| `[Judas] Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu ...` | **207.03 MB** | [🌐 Tosho](https://animetosho.net/view/713751) • [🐱 Nyaa](https://nyaa.si/view/2199810) |
+| `[Shridhuu][1080p] Swallowed Star - 吞噬星空 - Tunshi Xingkong - EP255` | **833.04 MB** | [🌐 Tosho](https://animetosho.net/view/713749) • [🐱 Nyaa](https://nyaa.si/view/2199805) |
+| `[Yameii] PSYREN - S01E07 [English Dub] [CR WEB-DL 1080p H264 AAC] [...` | **940.44 MB** | [🌐 Tosho](https://animetosho.net/view/713748) • [🐱 Nyaa](https://nekobt.to/torrents/15916633910787) |
+| `[SubsNoJutsu] Goodbye, Lara - S01 (1080p BD AV1 Opus) [Batch]` | **9807.38 MB** | [🌐 Tosho](https://animetosho.net/view/713746) • [🐱 Nyaa](https://nekobt.to/torrents/15916619400194) |
+| `[AnoZu] PSYREN S01E07 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264` | **1010.70 MB** | [🌐 Tosho](https://animetosho.net/view/713745) • [🐱 Nyaa](https://nekobt.to/torrents/15916573793547) |
+| `[ASW] Tensei Goblin dakedo Shitsumon Aru - 12 [1080p HEVC x265 10Bi...` | **266.22 MB** | [🌐 Tosho](https://animetosho.net/view/713744) • [🐱 Nyaa](https://nyaa.si/view/2199800) |
+| `[AnoZu] PSYREN S01E09 1080p CR WEB-DL AAC 2.0 H.264` | **1301.47 MB** | [🌐 Tosho](https://animetosho.net/view/713741) • [🐱 Nyaa](https://nekobt.to/torrents/15916546920458) |
+| `[ASW] Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. -...` | **228.76 MB** | [🌐 Tosho](https://animetosho.net/view/713743) • [🐱 Nyaa](https://nyaa.si/view/2199798) |
+| `PSYREN S01E09 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264-Tsundere-Raws ...` | **1274.62 MB** | [🌐 Tosho](https://animetosho.net/view/713742) • [🐱 Nyaa](https://nekobt.to/torrents/15916540684035) |
+| `PSYREN S01E09 Dolkey 1080p CR WEB-DL AAC2.0 H.264-VARYG (PSYЯEN, Mu...` | **1306.39 MB** | [🌐 Tosho](https://animetosho.net/view/713739) • [🐱 Nyaa](https://nyaa.si/view/2199796) |
+| `PSYREN S01E07 Melzez Door 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (...` | **1004.13 MB** | [🌐 Tosho](https://animetosho.net/view/713737) • [🐱 Nyaa](https://nyaa.si/view/2199794) |
 
 ---
 <div align="center">
