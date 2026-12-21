@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-04.45.24_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-07.45.56_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -26,6 +26,11 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `SNOWBALL EARTH S01 MULTi AD 1080p CR WEB-DL AAC2.0 H.264-Tsundere-R...` | **18348.07 MB** | [🌐 Tosho](https://animetosho.net/view/713672) • [🐱 Nyaa](https://nekobt.to/torrents/15902413657344) |
+| `[Ironclad] I'm Dating a Dark Summoner - S01E12 (WEB 1080p AV1) | Da...` | **181.41 MB** | [🌐 Tosho](https://animetosho.net/view/713667) • [🐱 Nyaa](https://nekobt.to/torrents/15901462457615) |
+| `[One Pace][1097-1098] Egghead 23 [1080p][A2AF36C9].mkv` | **1095.05 MB** | [🌐 Tosho](https://animetosho.net/view/713665) • [🐱 Nyaa](https://nyaa.si/view/2199677) |
+| `[One Pace][1097-1098] Egghead 23 - Extended Cut [1080p][8CDE785C].mkv` | **1154.33 MB** | [🌐 Tosho](https://animetosho.net/view/713666) • [🐱 Nyaa](https://nyaa.si/view/2199676) |
+| `[AnoZu] TANK CHAIR S01 1080p AMZN WEB-DL Dual-Audio DDP 5.1 H.264` | **14119.92 MB** | [🌐 Tosho](https://animetosho.net/view/713664) • [🐱 Nyaa](https://nekobt.to/torrents/15901136512270) |
 | `[LuckFansubs] Seitokai ni mo Ana wa Aru S01E11 1080p WEB-DL [PT-BR ...` | **684.80 MB** | [🌐 Tosho](https://animetosho.net/view/713662) • [🐱 Nyaa](https://nekobt.to/torrents/15900754825218) |
 | `[Erai-raws] Tank Chair - 12 [1080p AMZN WEBRip HEVC EAC3][MultiSub]...` | **517.46 MB** | [🌐 Tosho](https://animetosho.net/view/713661) • [🐱 Nyaa](https://nekobt.to/torrents/15900618672388) |
 | `[Ironclad] TANK CHAIR - S01E12 (WEB 1080p AV1) (Multi-Audio, Multi-...` | **605.34 MB** | [🌐 Tosho](https://animetosho.net/view/713660) • [🐱 Nyaa](https://nekobt.to/torrents/15900446437901) |
@@ -36,11 +41,6 @@
 | `[Erai-raws] Hotel Inhumans Season 2 - 12 [1080p CR WEBRip HEVC AAC]...` | **378.17 MB** | [🌐 Tosho](https://animetosho.net/view/713650) • [🐱 Nyaa](https://nyaa.si/view/2199643) |
 | `[DKB] Dark Summoner to Dekiteiru - S01E12 [1080p][END][HEVC x265 10...` | **162.50 MB** | [🌐 Tosho](https://animetosho.net/view/713647) • [🐱 Nyaa](https://nyaa.si/view/2199628) |
 | `[DKB] Hotel Inhumans - S02E12 [1080p][HEVC x265 10bit][Multi-Subs][...` | **385.67 MB** | [🌐 Tosho](https://animetosho.net/view/713646) • [🐱 Nyaa](https://nyaa.si/view/2199627) |
-| `[Kozame] Odekake Kozame (Little Shark's Outings) - 96 [1080p] [A2B4...` | **26.07 MB** | [🌐 Tosho](https://animetosho.net/view/713645) • [🐱 Nyaa](https://nyaa.si/view/2199623) |
-| `[Trix] Blue Box S02E11 1080p NF WEB-DL Opus2.0 AV1 (Multi-Audio / D...` | **185.31 MB** | [🌐 Tosho](https://animetosho.net/view/713644) • [🐱 Nyaa](https://nyaa.si/view/2199622) |
-| `[Erai-raws] Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no K...` | **526.04 MB** | [🌐 Tosho](https://animetosho.net/view/713643) • [🐱 Nyaa](https://nyaa.si/view/2199620) |
-| `[SubsNoJutsu] Firefly Wedding - S01E11 (1080p WEB x265 AAC) [49FD9FEB]` | **308.55 MB** | [🌐 Tosho](https://animetosho.net/view/713642) • [🐱 Nyaa](https://nekobt.to/torrents/15897443651341) |
-| `[Erai-raws] Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku ...` | **395.10 MB** | [🌐 Tosho](https://animetosho.net/view/713641) • [🐱 Nyaa](https://nekobt.to/torrents/15897424429312) |
 
 ---
 <div align="center">
