@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-05.55.25_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-10.40.15_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -28,21 +28,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[Ommex] Doraemon (2005) Episode 947 [ENG SUB][1080p x265 AAC]` | **424.39 MB** | [🌐 Tosho](https://animetosho.net/view/713831) • [🐱 Nyaa](https://nyaa.si/view/2199929) |
+| `[URD] Magical Explorer (Magical★Explorer) (Season 01) (Batch) [1080...` | **4184.49 MB** | [🌐 Tosho](https://animetosho.net/view/713827) • [🐱 Nyaa](https://nyaa.si/view/2199913) |
+| `[GapMoe] Saga of Tanya the Evil (2017) S00E29 (1080p YT WEB-DL AVC ...` | **4.05 MB** | [🌐 Tosho](https://animetosho.net/view/713823) • [🐱 Nyaa](https://nekobt.to/torrents/15924418248974) |
+| `[GapMoe] Saga of Tanya the Evil (2017) S00E28 (1080p YT WEB-DL AVC ...` | **6.43 MB** | [🌐 Tosho](https://animetosho.net/view/713821) • [🐱 Nyaa](https://nekobt.to/torrents/15924415411727) |
+| `[GapMoe] Saga of Tanya the Evil (2017) S00E27 (1080p YT WEB-DL AVC ...` | **8.19 MB** | [🌐 Tosho](https://animetosho.net/view/713822) • [🐱 Nyaa](https://nekobt.to/torrents/15924412507918) |
+| `[GapMoe] Saga of Tanya the Evil (2017) S00E26 (1080p YT WEB-DL AVC ...` | **4.63 MB** | [🌐 Tosho](https://animetosho.net/view/713818) • [🐱 Nyaa](https://nekobt.to/torrents/15924409052930) |
+| `[GapMoe] Saga of Tanya the Evil (2017) S00E25 (1080p YT WEB-DL AVC ...` | **12.43 MB** | [🌐 Tosho](https://animetosho.net/view/713819) • [🐱 Nyaa](https://nekobt.to/torrents/15924405380865) |
+| `[GapMoe] Saga of Tanya the Evil (2017) S00E24 (1080p YT WEB-DL AVC ...` | **13.26 MB** | [🌐 Tosho](https://animetosho.net/view/713820) • [🐱 Nyaa](https://nekobt.to/torrents/15924401625613) |
+| `[GapMoe] Saga of Tanya the Evil (2017) S00E23 (1080p YT WEB-DL AVC ...` | **6.07 MB** | [🌐 Tosho](https://animetosho.net/view/713815) • [🐱 Nyaa](https://nekobt.to/torrents/15924398506503) |
+| `[GapMoe] Saga of Tanya the Evil (2017) S00E22 (1080p YT WEB-DL AVC ...` | **4.60 MB** | [🌐 Tosho](https://animetosho.net/view/713816) • [🐱 Nyaa](https://nekobt.to/torrents/15924395601668) |
+| `[GapMoe] Saga of Tanya the Evil (2017) S00E21 (1080p YT WEB-DL AVC ...` | **4.50 MB** | [🌐 Tosho](https://animetosho.net/view/713817) • [🐱 Nyaa](https://nekobt.to/torrents/15924392385804) |
+| `[GapMoe] Saga of Tanya the Evil (2017) S00E20 (1080p YT WEB-DL AVC ...` | **4.68 MB** | [🌐 Tosho](https://animetosho.net/view/713813) • [🐱 Nyaa](https://nekobt.to/torrents/15924389566726) |
+| `[GapMoe] Saga of Tanya the Evil (2017) S00E19 (1080p YT WEB-DL AVC ...` | **7.20 MB** | [🌐 Tosho](https://animetosho.net/view/713814) • [🐱 Nyaa](https://nekobt.to/torrents/15924386632973) |
+| `[GapMoe] Saga of Tanya the Evil (2017) S00E18 (1080p YT WEB-DL AVC ...` | **7.28 MB** | [🌐 Tosho](https://animetosho.net/view/713812) • [🐱 Nyaa](https://nekobt.to/torrents/15924380072972) |
 | `[SubsPlease] Tempal - Item no Chikara (01-12) (1080p) [Batch]` | **16568.16 MB** | [🌐 Tosho](https://animetosho.net/view/713809) • [🐱 Nyaa](https://nyaa.si/view/2199904) |
-| `[Spartanoah] ChaoS;Child: Silent Sky 2017 (BD Remux 1080p AVC FLAC2...` | **14557.25 MB** | [🌐 Tosho](https://animetosho.net/view/713808) • [🐱 Nyaa](https://nekobt.to/torrents/15924098991885) |
-| `The Elusive Samurai S02 MULTi AD 1080p CR WEB-DL AAC2.0 H.264-Tsund...` | **21283.47 MB** | [🌐 Tosho](https://animetosho.net/view/713806) • [🐱 Nyaa](https://nekobt.to/torrents/15923716507401) |
-| `[FrixySubs] Black Clover - S02E12 [1080p AMZN WEB-DL H.264 AAC] [Na...` | **1601.68 MB** | [🌐 Tosho](https://animetosho.net/view/713805) • [🐱 Nyaa](https://nekobt.to/torrents/15923202888716) |
-| `[jaaj] Made in Abyss S02 (2017) (BD 1080p AV1 OPUS)` | **4284.98 MB** | [🌐 Tosho](https://animetosho.net/view/713804) • [🐱 Nyaa](https://nekobt.to/torrents/15923176883717) |
-| `[SubsPlease] Tensei Kizoku, Kantei Skill de Nariagaru (25-36) (1080...` | **14589.73 MB** | [🌐 Tosho](https://animetosho.net/view/713800) • [🐱 Nyaa](https://nyaa.si/view/2199898) |
-| `[Erai-raws] Psyren - 09 [1080p CR WEBRip HEVC AAC][MultiSub][701CEE4D]` | **710.71 MB** | [🌐 Tosho](https://animetosho.net/view/713799) • [🐱 Nyaa](https://nekobt.to/torrents/15921690765837) |
-| `[FrixySubs] Kikansha no Mahou wa Tokubetsu desu - S02E11 [1080p CR ...` | **1384.55 MB** | [🌐 Tosho](https://animetosho.net/view/713798) • [🐱 Nyaa](https://nekobt.to/torrents/15920547915788) |
-| `Ranma 1 2 (2024) S03E11 MULTi 1080p NF WEB-DL AAC2.0 H.265-Tsundere...` | **312.11 MB** | [🌐 Tosho](https://animetosho.net/view/713796) • [🐱 Nyaa](https://nekobt.to/torrents/15920468424711) |
-| `Ranma 1 2 (2024) S03E03 MULTi 1080p NF WEB-DL AAC2.0 AV1-Tsundere-R...` | **218.53 MB** | [🌐 Tosho](https://animetosho.net/view/713797) • [🐱 Nyaa](https://nekobt.to/torrents/15920465324550) |
-| `[Erai-raws] Tensei Goblin dakedo Shitsumon Aru - 12 [1080p CR WEBRi...` | **402.12 MB** | [🌐 Tosho](https://animetosho.net/view/713794) • [🐱 Nyaa](https://nyaa.si/view/2199876) |
-| `Aoashi S01 MULTi AD 1080p CR WEB-DL AAC2.0 H.264-Tsundere-Raws (VF,...` | **36130.66 MB** | [🌐 Tosho](https://animetosho.net/view/713793) • [🐱 Nyaa](https://nekobt.to/torrents/15920248418304) |
-| `[ToonsHub] Magical Girl Raising Project Restart S01E12 1080p AMZN W...` | **1345.48 MB** | [🌐 Tosho](https://animetosho.net/view/713792) • [🐱 Nyaa](https://nekobt.to/torrents/15919788957449) |
-| `[Spartanoah] Occultic;Nine Season 1 (BD Remux 1080p AVC FLAC2.0) [D...` | **82571.38 MB** | [🌐 Tosho](https://animetosho.net/view/713791) • [🐱 Nyaa](https://nekobt.to/torrents/15919744813313) |
-| `[ASW] Dragon Ball Super - Beerus - 11v2 [1080p HEVC x265 10Bit][AAC]` | **683.54 MB** | [🌐 Tosho](https://animetosho.net/view/713789) • [🐱 Nyaa](https://nyaa.si/view/2199870) |
 
 ---
 <div align="center">
