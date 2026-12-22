@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-00.44.07_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-05.30.47_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -28,21 +28,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[DKB] Chii Fuyo - S01E12 [1080p][END][HEVC x265 10bit][Multi-Subs][...` | **386.94 MB** | [🌐 Tosho](https://animetosho.net/view/713985) • [🐱 Nyaa](https://nyaa.si/view/2200191) |
-| `[DKB] Battle Spirits [Re]: Zekkai no Kuu - S01E11 [1080p][HEVC x265...` | **284.21 MB** | [🌐 Tosho](https://animetosho.net/view/713984) • [🐱 Nyaa](https://nyaa.si/view/2200190) |
-| `[DKB] Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Ka...` | **372.75 MB** | [🌐 Tosho](https://animetosho.net/view/713983) • [🐱 Nyaa](https://nyaa.si/view/2200189) |
-| `[TSPlease] HORROR COLLECTOR S01E11 1080p CR WEB-DL AAC2.0 H.264 (En...` | **874.62 MB** | [🌐 Tosho](https://animetosho.net/view/713982) • [🐱 Nyaa](https://nekobt.to/torrents/15941275146754) |
-| `[ASW] Chitose-kun wa Ramune Bin no Naka - 24 [1080p HEVC x265 10Bit...` | **208.54 MB** | [🌐 Tosho](https://animetosho.net/view/713981) • [🐱 Nyaa](https://nyaa.si/view/2200187) |
-| `[Yameii] ONE PIECE - S23E10 [English Dub] [CR WEB-DL 1080p H264 AAC...` | **1381.01 MB** | [🌐 Tosho](https://animetosho.net/view/713980) • [🐱 Nyaa](https://nekobt.to/torrents/15941063689985) |
-| `[TSPlease] The Vermilion Mask S01E11 1080p CR WEB-DL AAC2.0 H.264 (...` | **931.05 MB** | [🌐 Tosho](https://animetosho.net/view/713979) • [🐱 Nyaa](https://nekobt.to/torrents/15941054963976) |
-| `One Piece S01E1165 A Welcome with Friends Cups and Intruders Seekin...` | **1436.26 MB** | [🌐 Tosho](https://animetosho.net/view/713977) • [🐱 Nyaa](https://nyaa.si/view/2200181) |
-| `[Trix] The Cold Sato-san is Only Sweet to Me S01E12 [WEBRip 1080p A...` | **177.19 MB** | [🌐 Tosho](https://animetosho.net/view/713976) • [🐱 Nyaa](https://nekobt.to/torrents/15941034865422) |
-| `[Onalrie] Chitose-kun wa Ramune Bin no Naka - S02E11 [1080p WEBRip ...` | **183.79 MB** | [🌐 Tosho](https://animetosho.net/view/713974) • [🐱 Nyaa](https://onalrie.app/torrent/95b96c1b-90fa-4f3c-b7a0-d0292a0de172) |
-| `[Judas] Chitose-kun wa Ramune Bin no Naka (Chitose Is in the Ramune...` | **226.24 MB** | [🌐 Tosho](https://animetosho.net/view/713975) • [🐱 Nyaa](https://nyaa.si/view/2200177) |
-| `[Unfucked] Chitose Is in the Ramune Bottle - S01E24 (1080p CR WEB-D...` | **920.52 MB** | [🌐 Tosho](https://animetosho.net/view/713973) • [🐱 Nyaa](https://nyaa.si/view/2200176) |
-| `[AnoZu] The Classroom of a Black Cat and a Witch S01E06 1080p CR WE...` | **1643.73 MB** | [🌐 Tosho](https://animetosho.net/view/713972) • [🐱 Nyaa](https://nekobt.to/torrents/15940572872717) |
-| `Chitose Is in the Ramune Bottle S01E24 1080p CR WEB-DL AAC2.0 H.264...` | **916.95 MB** | [🌐 Tosho](https://animetosho.net/view/713971) • [🐱 Nyaa](https://nyaa.si/view/2200171) |
-| `Chitose Is in the Ramune Bottle S01E24 SUBFRENCH 1080p CR WEB-DL AA...` | **894.25 MB** | [🌐 Tosho](https://animetosho.net/view/713970) • [🐱 Nyaa](https://nekobt.to/torrents/15940519954182) |
+| `[929anime] Fog Hill of Five Elements - 01-03 (1080p) [HEB]` | **9172.66 MB** | [🌐 Tosho](https://animetosho.net/view/714017) • [🐱 Nyaa](https://nekobt.to/torrents/15945392549135) |
+| `[AnoZu] One Piece S23E10 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264` | **1445.66 MB** | [🌐 Tosho](https://animetosho.net/view/714016) • [🐱 Nyaa](https://nyaa.si/view/2200249) |
+| `[Erai-raws] Dark Machine the Animation - 11 [1080p CR WEBRip HEVC A...` | **538.28 MB** | [🌐 Tosho](https://animetosho.net/view/714010) • [🐱 Nyaa](https://nyaa.si/view/2200239) |
+| `[Kozame] Odekake Kozame (Little Shark's Outings) - 97 [1080p] [1DC4...` | **25.99 MB** | [🌐 Tosho](https://animetosho.net/view/714009) • [🐱 Nyaa](https://nyaa.si/view/2200237) |
+| `[TSPlease] The Laid-Off Cheat-Granting Mage Enjoys a Second Lease o...` | **1427.42 MB** | [🌐 Tosho](https://animetosho.net/view/714008) • [🐱 Nyaa](https://nyaa.si/view/2200229) |
+| `[ASW] Dark Machine - The Animation - 11 [1080p HEVC x265 10Bit][AAC]` | **542.72 MB** | [🌐 Tosho](https://animetosho.net/view/714007) • [🐱 Nyaa](https://nyaa.si/view/2200221) |
+| `[Onalrie] Dark Machine the Animation - S01E11 [1080p WEBRip AV1]` | **386.62 MB** | [🌐 Tosho](https://animetosho.net/view/714006) • [🐱 Nyaa](https://onalrie.app/torrent/4465e6f6-8476-4290-b21e-6f06a386cdb4) |
+| `[Erai-raws] Shiotaiou no Satou-san ga Ore ni dake Amai - 12 [1080p ...` | **455.89 MB** | [🌐 Tosho](https://animetosho.net/view/714004) • [🐱 Nyaa](https://nyaa.si/view/2200218) |
+| `[Erai-raws] Choujun Choujou-senpai - 12 [1080p CR WEBRip HEVC AAC][...` | **460.40 MB** | [🌐 Tosho](https://animetosho.net/view/714005) • [🐱 Nyaa](https://nyaa.si/view/2200217) |
+| `[Erai-raws] Chitose-kun wa Ramune Bin no Naka Part 2 - 11 [1080p CR...` | **357.66 MB** | [🌐 Tosho](https://animetosho.net/view/714002) • [🐱 Nyaa](https://nyaa.si/view/2200216) |
+| `[Erai-raws] Chii Fuyo - 12 [1080p CR WEBRip HEVC AAC][MultiSub][0D7...` | **663.83 MB** | [🌐 Tosho](https://animetosho.net/view/714003) • [🐱 Nyaa](https://nyaa.si/view/2200215) |
+| `[Erai-raws] Battle Spirits -Re- Zekkai no Kuu - 11 [1080p CR WEBRip...` | **311.98 MB** | [🌐 Tosho](https://animetosho.net/view/714001) • [🐱 Nyaa](https://nyaa.si/view/2200214) |
+| `[TSPlease] Full Clearing Another World under a Goddess with Zero Be...` | **927.90 MB** | [🌐 Tosho](https://animetosho.net/view/714000) • [🐱 Nyaa](https://nyaa.si/view/2200212) |
+| `[Erai-raws] Dark Machine the Animation - 11 [1080p CR WEB-DL AVC AA...` | **1257.20 MB** | [🌐 Tosho](https://animetosho.net/view/713997) • [🐱 Nyaa](https://nyaa.si/view/2200203) |
+| `[DKB] Chitose-kun wa Ramune Bin no Naka - S01E24 [1080p][END][HEVC ...` | **267.13 MB** | [🌐 Tosho](https://animetosho.net/view/713996) • [🐱 Nyaa](https://nyaa.si/view/2200201) |
 
 ---
 <div align="center">
