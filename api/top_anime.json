@@ -1,5 +1,5 @@
 {
-  "last_update": "22/12/2026, 10.40.15",
+  "last_update": "22/12/2026, 17.48.29",
   "data": [
     {
       "id": 154587,
@@ -65,6 +65,23 @@
       ]
     },
     {
+      "id": 171627,
+      "title": {
+        "romaji": "Chainsaw Man: Reze-hen"
+      },
+      "coverImage": {
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171627-ZN9D7P46yHnw.png"
+      },
+      "averageScore": 90,
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Romance",
+        "Supernatural"
+      ]
+    },
+    {
       "id": 189046,
       "title": {
         "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season"
@@ -81,23 +98,6 @@
         "Psychological",
         "Romance",
         "Thriller"
-      ]
-    },
-    {
-      "id": 171627,
-      "title": {
-        "romaji": "Chainsaw Man: Reze-hen"
-      },
-      "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171627-ZN9D7P46yHnw.png"
-      },
-      "averageScore": 90,
-      "genres": [
-        "Action",
-        "Drama",
-        "Horror",
-        "Romance",
-        "Supernatural"
       ]
     },
     {

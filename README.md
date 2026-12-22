@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-10.40.15_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-17.48.29_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -28,6 +28,9 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[SubsNoJutsu] Buddy Daddies - S01E11 (1080p BD x265 OPUS) [F681112A]` | **200.39 MB** | [🌐 Tosho](https://animetosho.net/view/713838) • [🐱 Nyaa](https://nekobt.to/torrents/15934958171913) |
+| `Grand Blue S02 [2025] COMPLETE 1080p BDRip x265 FLAC 2.0 Kira [SEV]` | **31174.77 MB** | [🌐 Tosho](https://animetosho.net/view/713837) • [🐱 Nyaa](https://nyaa.si/view/2199959) |
+| `[Salieri] Jujutsu Kaisen - S3 - BD  (1080p) (HDR) [Dual Audio]` | **49684.89 MB** | [🌐 Tosho](https://animetosho.net/view/713832) • [🐱 Nyaa](https://nyaa.si/view/2199936) |
 | `[Ommex] Doraemon (2005) Episode 947 [ENG SUB][1080p x265 AAC]` | **424.39 MB** | [🌐 Tosho](https://animetosho.net/view/713831) • [🐱 Nyaa](https://nyaa.si/view/2199929) |
 | `[URD] Magical Explorer (Magical★Explorer) (Season 01) (Batch) [1080...` | **4184.49 MB** | [🌐 Tosho](https://animetosho.net/view/713827) • [🐱 Nyaa](https://nyaa.si/view/2199913) |
 | `[GapMoe] Saga of Tanya the Evil (2017) S00E29 (1080p YT WEB-DL AVC ...` | **4.05 MB** | [🌐 Tosho](https://animetosho.net/view/713823) • [🐱 Nyaa](https://nekobt.to/torrents/15924418248974) |
@@ -40,9 +43,6 @@
 | `[GapMoe] Saga of Tanya the Evil (2017) S00E22 (1080p YT WEB-DL AVC ...` | **4.60 MB** | [🌐 Tosho](https://animetosho.net/view/713816) • [🐱 Nyaa](https://nekobt.to/torrents/15924395601668) |
 | `[GapMoe] Saga of Tanya the Evil (2017) S00E21 (1080p YT WEB-DL AVC ...` | **4.50 MB** | [🌐 Tosho](https://animetosho.net/view/713817) • [🐱 Nyaa](https://nekobt.to/torrents/15924392385804) |
 | `[GapMoe] Saga of Tanya the Evil (2017) S00E20 (1080p YT WEB-DL AVC ...` | **4.68 MB** | [🌐 Tosho](https://animetosho.net/view/713813) • [🐱 Nyaa](https://nekobt.to/torrents/15924389566726) |
-| `[GapMoe] Saga of Tanya the Evil (2017) S00E19 (1080p YT WEB-DL AVC ...` | **7.20 MB** | [🌐 Tosho](https://animetosho.net/view/713814) • [🐱 Nyaa](https://nekobt.to/torrents/15924386632973) |
-| `[GapMoe] Saga of Tanya the Evil (2017) S00E18 (1080p YT WEB-DL AVC ...` | **7.28 MB** | [🌐 Tosho](https://animetosho.net/view/713812) • [🐱 Nyaa](https://nekobt.to/torrents/15924380072972) |
-| `[SubsPlease] Tempal - Item no Chikara (01-12) (1080p) [Batch]` | **16568.16 MB** | [🌐 Tosho](https://animetosho.net/view/713809) • [🐱 Nyaa](https://nyaa.si/view/2199904) |
 
 ---
 <div align="center">
