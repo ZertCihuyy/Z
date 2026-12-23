@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-16.31.48_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-23.51.04_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -28,21 +28,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `Disney Twisted Wonderland The Animation S02E01 A Thrilling Pursuit ...` | **1052.91 MB** | [🌐 Tosho](https://animetosho.net/view/714044) • [🐱 Nyaa](https://nyaa.si/view/2200323) |
-| `Disney Twisted Wonderland The Animation S02E01 1080p DSNP WEB-DL DU...` | **911.71 MB** | [🌐 Tosho](https://animetosho.net/view/714043) • [🐱 Nyaa](https://nyaa.si/view/2200322) |
-| `[ToonsHub] Disney Twisted-Wonderland The Animation S02E01 1080p DSN...` | **911.71 MB** | [🌐 Tosho](https://animetosho.net/view/714042) • [🐱 Nyaa](https://nyaa.si/view/2200321) |
-| `[T9] Tales of Wedding Rings S02 (2025) (Uncensored) 1080p BluRay Re...` | **69976.12 MB** | [🌐 Tosho](https://animetosho.net/view/714040) • [🐱 Nyaa](https://nekobt.to/torrents/15953894786825) |
-| `[AI-Raws] Devilman デビルマン(OVA) BDRip 1080p MKV` | **4388.97 MB** | [🌐 Tosho](https://animetosho.net/view/714035) • [🐱 Nyaa](https://nyaa.si/view/2200311) |
-| `[AI-Raws] Devilman Lady デビルマンレディー BDRip 1080p MKV` | **26470.98 MB** | [🌐 Tosho](https://animetosho.net/view/714036) • [🐱 Nyaa](https://nyaa.si/view/2200310) |
-| `[Spartanoah] Classroom of the Elite Season 4 (BD 1080p HEVC Opus 2....` | **23615.45 MB** | [🌐 Tosho](https://animetosho.net/view/714034) • [🐱 Nyaa](https://nyaa.si/view/2200308) |
-| `[Headpatter] Mobile Suit Gundam Season 1 (BD 1080p x264 10-bit Opus...` | **79831.83 MB** | [🌐 Tosho](https://animetosho.net/view/714032) • [🐱 Nyaa](https://nyaa.si/view/2200303) |
-| `[Gecko] Battle Spirits [Re] ZEKKAI NO KU - S01E11 (Battle Spirits [...` | **705.06 MB** | [🌐 Tosho](https://animetosho.net/view/714031) • [🐱 Nyaa](https://nyaa.si/view/2200301) |
-| `[Gecko] Super Psychic Policeman Chojo - S01E12 (超巡！超条先輩; Choujun! C...` | **678.94 MB** | [🌐 Tosho](https://animetosho.net/view/714030) • [🐱 Nyaa](https://nyaa.si/view/2200300) |
-| `[ZeroReverse] False Memory - S01E07 (WEBRip 1080p x265 10-bit EAC-3)` | **8175.91 MB** | [🌐 Tosho](https://animetosho.net/view/714027) • [🐱 Nyaa](https://nyaa.si/view/2200296) |
-| `[Doomdos] - San Ti Duanpian Ji Pingxing Zhi Jing - S01E02 [1080p BI...` | **777.50 MB** | [🌐 Tosho](https://animetosho.net/view/714028) • [🐱 Nyaa](https://nyaa.si/view/2200295) |
-| `[Gecko] The Guardian of Daxia - S01E27 (大夏守墓人; Daxia Shou Mu Ren) [...` | **112.83 MB** | [🌐 Tosho](https://animetosho.net/view/714026) • [🐱 Nyaa](https://nyaa.si/view/2200292) |
-| `[Chihiro] Slime Taoshite 300-nen Shiranai Uchi ni Level Max ni Natt...` | **1117.74 MB** | [🌐 Tosho](https://animetosho.net/view/714025) • [🐱 Nyaa](https://nyaa.si/view/2200286) |
-| `[Isekai] Tensei Shitara Ken Deshita Season 2 (ADN WEB-DL 1080p AVC ...` | **9961.68 MB** | [🌐 Tosho](https://animetosho.net/view/714024) • [🐱 Nyaa](https://nyaa.si/view/2200285) |
+| `[Shridhuu][1080p] Sword Snow Stride - 雪中悍刀行 - Warriors Brisk in Sno...` | **1188.39 MB** | [🌐 Tosho](https://animetosho.net/view/714130) • [🐱 Nyaa](https://nyaa.si/view/2200468) |
+| `[DKB] Tantei wa Mou, Shindeiru. - S02E12 [1080p][HEVC x265 10bit][M...` | **186.11 MB** | [🌐 Tosho](https://animetosho.net/view/714128) • [🐱 Nyaa](https://nyaa.si/view/2200466) |
+| `[ToonsHub] Urusei Yatsura 2022 S02E01 1080p HIDIVE WEB-DL DUAL AAC2...` | **914.90 MB** | [🌐 Tosho](https://animetosho.net/view/714129) • [🐱 Nyaa](https://nyaa.si/view/2200465) |
+| `[ASW] The Prince of Tennis II - U-17 World Cup Final Member Selecti...` | **231.04 MB** | [🌐 Tosho](https://animetosho.net/view/714126) • [🐱 Nyaa](https://nyaa.si/view/2200463) |
+| `[Onalrie] Shin Tennis no Ouji-sama U-17 World Cup Kesshou Member Ke...` | **181.82 MB** | [🌐 Tosho](https://animetosho.net/view/714125) • [🐱 Nyaa](https://onalrie.app/torrent/17e50327-3093-4c0b-8e9c-48d586f99be4) |
+| `[Doomdos] - Shin Tennis no Oujisama U-17 World Cup - Kesshou Member...` | **315.44 MB** | [🌐 Tosho](https://animetosho.net/view/714122) • [🐱 Nyaa](https://nyaa.si/view/2200461) |
+| `[DKB] Sekai Saikyou no Majo, Hajimemashita - S01E12 [1080p][END][HE...` | **247.15 MB** | [🌐 Tosho](https://animetosho.net/view/714123) • [🐱 Nyaa](https://nyaa.si/view/2200460) |
+| `[DKB] Sasaki to Pii-chan - S02E12 [1080p][END][HEVC x265 10bit][Mul...` | **263.30 MB** | [🌐 Tosho](https://animetosho.net/view/714121) • [🐱 Nyaa](https://nyaa.si/view/2200457) |
+| `[Ironclad] Sasaki and Peeps - S02E12 (WEB 1080p AV1) | Sasaki to Pi...` | **323.42 MB** | [🌐 Tosho](https://animetosho.net/view/714120) • [🐱 Nyaa](https://nekobt.to/torrents/15962378783748) |
+| `[AnoZu] The Prince of Tennis II S05E13 1080p CR WEB-DL AAC 2.0 H.26...` | **1388.40 MB** | [🌐 Tosho](https://animetosho.net/view/714119) • [🐱 Nyaa](https://nyaa.si/view/2200451) |
+| `[ToonsHub] The Prince of Tennis II S05E13 1080p CR WEB-DL AAC2.0 H....` | **1388.10 MB** | [🌐 Tosho](https://animetosho.net/view/714113) • [🐱 Nyaa](https://nyaa.si/view/2200450) |
+| `[SubsPlease] The Prince of Tennis II - U-17 World Cup Final Member ...` | **1380.16 MB** | [🌐 Tosho](https://animetosho.net/view/714114) • [🐱 Nyaa](https://nyaa.si/view/2200449) |
+| `Nia Liston The Merciless Maiden S01E06 The Academy Martial Arts Tou...` | **950.51 MB** | [🌐 Tosho](https://animetosho.net/view/714115) • [🐱 Nyaa](https://nyaa.si/view/2200448) |
+| `The Prince of Tennis II S05E13 The Best Members 1080p CR WEB-DL AAC...` | **1391.09 MB** | [🌐 Tosho](https://animetosho.net/view/714111) • [🐱 Nyaa](https://nyaa.si/view/2200444) |
+| `[Erai-raws] Shin Tennis no Ouji-sama: U-17 World Cup Kesshou Member...` | **1387.67 MB** | [🌐 Tosho](https://animetosho.net/view/714112) • [🐱 Nyaa](https://nyaa.si/view/2200442) |
 
 ---
 <div align="center">
