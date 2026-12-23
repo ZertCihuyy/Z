@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-09.53.25_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-16.31.48_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -28,21 +28,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `Disney Twisted Wonderland The Animation S02E01 A Thrilling Pursuit ...` | **1052.91 MB** | [🌐 Tosho](https://animetosho.net/view/714044) • [🐱 Nyaa](https://nyaa.si/view/2200323) |
+| `Disney Twisted Wonderland The Animation S02E01 1080p DSNP WEB-DL DU...` | **911.71 MB** | [🌐 Tosho](https://animetosho.net/view/714043) • [🐱 Nyaa](https://nyaa.si/view/2200322) |
+| `[ToonsHub] Disney Twisted-Wonderland The Animation S02E01 1080p DSN...` | **911.71 MB** | [🌐 Tosho](https://animetosho.net/view/714042) • [🐱 Nyaa](https://nyaa.si/view/2200321) |
+| `[T9] Tales of Wedding Rings S02 (2025) (Uncensored) 1080p BluRay Re...` | **69976.12 MB** | [🌐 Tosho](https://animetosho.net/view/714040) • [🐱 Nyaa](https://nekobt.to/torrents/15953894786825) |
+| `[AI-Raws] Devilman デビルマン(OVA) BDRip 1080p MKV` | **4388.97 MB** | [🌐 Tosho](https://animetosho.net/view/714035) • [🐱 Nyaa](https://nyaa.si/view/2200311) |
+| `[AI-Raws] Devilman Lady デビルマンレディー BDRip 1080p MKV` | **26470.98 MB** | [🌐 Tosho](https://animetosho.net/view/714036) • [🐱 Nyaa](https://nyaa.si/view/2200310) |
+| `[Spartanoah] Classroom of the Elite Season 4 (BD 1080p HEVC Opus 2....` | **23615.45 MB** | [🌐 Tosho](https://animetosho.net/view/714034) • [🐱 Nyaa](https://nyaa.si/view/2200308) |
+| `[Headpatter] Mobile Suit Gundam Season 1 (BD 1080p x264 10-bit Opus...` | **79831.83 MB** | [🌐 Tosho](https://animetosho.net/view/714032) • [🐱 Nyaa](https://nyaa.si/view/2200303) |
+| `[Gecko] Battle Spirits [Re] ZEKKAI NO KU - S01E11 (Battle Spirits [...` | **705.06 MB** | [🌐 Tosho](https://animetosho.net/view/714031) • [🐱 Nyaa](https://nyaa.si/view/2200301) |
+| `[Gecko] Super Psychic Policeman Chojo - S01E12 (超巡！超条先輩; Choujun! C...` | **678.94 MB** | [🌐 Tosho](https://animetosho.net/view/714030) • [🐱 Nyaa](https://nyaa.si/view/2200300) |
+| `[ZeroReverse] False Memory - S01E07 (WEBRip 1080p x265 10-bit EAC-3)` | **8175.91 MB** | [🌐 Tosho](https://animetosho.net/view/714027) • [🐱 Nyaa](https://nyaa.si/view/2200296) |
+| `[Doomdos] - San Ti Duanpian Ji Pingxing Zhi Jing - S01E02 [1080p BI...` | **777.50 MB** | [🌐 Tosho](https://animetosho.net/view/714028) • [🐱 Nyaa](https://nyaa.si/view/2200295) |
+| `[Gecko] The Guardian of Daxia - S01E27 (大夏守墓人; Daxia Shou Mu Ren) [...` | **112.83 MB** | [🌐 Tosho](https://animetosho.net/view/714026) • [🐱 Nyaa](https://nyaa.si/view/2200292) |
 | `[Chihiro] Slime Taoshite 300-nen Shiranai Uchi ni Level Max ni Natt...` | **1117.74 MB** | [🌐 Tosho](https://animetosho.net/view/714025) • [🐱 Nyaa](https://nyaa.si/view/2200286) |
 | `[Isekai] Tensei Shitara Ken Deshita Season 2 (ADN WEB-DL 1080p AVC ...` | **9961.68 MB** | [🌐 Tosho](https://animetosho.net/view/714024) • [🐱 Nyaa](https://nyaa.si/view/2200285) |
-| `[Spartanoah] Chitose Is in the Ramune Bottle - S01E24 [1080p CR WEB...` | **920.16 MB** | [🌐 Tosho](https://animetosho.net/view/714021) • [🐱 Nyaa](https://nyaa.si/view/2200274) |
-| `[Spartanoah] Classroom of the Elite Season 4 (BD Remux 1080p AVC FL...` | **108622.38 MB** | [🌐 Tosho](https://animetosho.net/view/714020) • [🐱 Nyaa](https://nyaa.si/view/2200272) |
-| `[FrixySubs] Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo d...` | **14196.53 MB** | [🌐 Tosho](https://animetosho.net/view/714019) • [🐱 Nyaa](https://nekobt.to/torrents/15946292156416) |
-| `[AnoZu] The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on L...` | **17373.63 MB** | [🌐 Tosho](https://animetosho.net/view/714018) • [🐱 Nyaa](https://nyaa.si/view/2200269) |
-| `[929anime] Fog Hill of Five Elements - 01-03 (1080p) [HEB]` | **9172.66 MB** | [🌐 Tosho](https://animetosho.net/view/714017) • [🐱 Nyaa](https://nekobt.to/torrents/15945392549135) |
-| `[AnoZu] One Piece S23E10 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264` | **1445.66 MB** | [🌐 Tosho](https://animetosho.net/view/714016) • [🐱 Nyaa](https://nyaa.si/view/2200249) |
-| `[Erai-raws] Dark Machine the Animation - 11 [1080p CR WEBRip HEVC A...` | **538.28 MB** | [🌐 Tosho](https://animetosho.net/view/714010) • [🐱 Nyaa](https://nyaa.si/view/2200239) |
-| `[Kozame] Odekake Kozame (Little Shark's Outings) - 97 [1080p] [1DC4...` | **25.99 MB** | [🌐 Tosho](https://animetosho.net/view/714009) • [🐱 Nyaa](https://nyaa.si/view/2200237) |
-| `[TSPlease] The Laid-Off Cheat-Granting Mage Enjoys a Second Lease o...` | **1427.42 MB** | [🌐 Tosho](https://animetosho.net/view/714008) • [🐱 Nyaa](https://nyaa.si/view/2200229) |
-| `[ASW] Dark Machine - The Animation - 11 [1080p HEVC x265 10Bit][AAC]` | **542.72 MB** | [🌐 Tosho](https://animetosho.net/view/714007) • [🐱 Nyaa](https://nyaa.si/view/2200221) |
-| `[Onalrie] Dark Machine the Animation - S01E11 [1080p WEBRip AV1]` | **386.62 MB** | [🌐 Tosho](https://animetosho.net/view/714006) • [🐱 Nyaa](https://onalrie.app/torrent/4465e6f6-8476-4290-b21e-6f06a386cdb4) |
-| `[Erai-raws] Shiotaiou no Satou-san ga Ore ni dake Amai - 12 [1080p ...` | **455.89 MB** | [🌐 Tosho](https://animetosho.net/view/714004) • [🐱 Nyaa](https://nyaa.si/view/2200218) |
-| `[Erai-raws] Choujun Choujou-senpai - 12 [1080p CR WEBRip HEVC AAC][...` | **460.40 MB** | [🌐 Tosho](https://animetosho.net/view/714005) • [🐱 Nyaa](https://nyaa.si/view/2200217) |
 
 ---
 <div align="center">

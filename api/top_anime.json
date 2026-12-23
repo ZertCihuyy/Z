@@ -1,5 +1,5 @@
 {
-  "last_update": "23/12/2026, 09.53.25",
+  "last_update": "23/12/2026, 16.31.48",
   "data": [
     {
       "id": 154587,
@@ -65,23 +65,6 @@
       ]
     },
     {
-      "id": 171627,
-      "title": {
-        "romaji": "Chainsaw Man: Reze-hen"
-      },
-      "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171627-ZN9D7P46yHnw.png"
-      },
-      "averageScore": 90,
-      "genres": [
-        "Action",
-        "Drama",
-        "Horror",
-        "Romance",
-        "Supernatural"
-      ]
-    },
-    {
       "id": 189046,
       "title": {
         "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season"
@@ -98,6 +81,23 @@
         "Psychological",
         "Romance",
         "Thriller"
+      ]
+    },
+    {
+      "id": 171627,
+      "title": {
+        "romaji": "Chainsaw Man: Reze-hen"
+      },
+      "coverImage": {
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171627-ZN9D7P46yHnw.png"
+      },
+      "averageScore": 90,
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Romance",
+        "Supernatural"
       ]
     },
     {
@@ -150,19 +150,20 @@
       ]
     },
     {
-      "id": 9253,
+      "id": 21745,
       "title": {
-        "romaji": "Steins;Gate"
+        "romaji": "Owarimonogatari (Ge)"
       },
       "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx9253-tIUXF2gfU8Sg.jpg"
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21745-VrhhJjZNdBXV.png"
       },
       "averageScore": 89,
       "genres": [
-        "Drama",
+        "Comedy",
+        "Mystery",
         "Psychological",
-        "Sci-Fi",
-        "Thriller"
+        "Romance",
+        "Supernatural"
       ]
     }
   ]
