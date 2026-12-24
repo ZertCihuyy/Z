@@ -1,32 +1,16 @@
 {
-  "last_update": "24/12/2026, 22.55.51",
-  "hari": "Kamis",
+  "last_update": "25/12/2026, 04.01.26",
+  "hari": "Jumat",
   "data": [
     {
-      "airingAt": 1798077600,
+      "airingAt": 1798133280,
       "media": {
-        "id": 214974,
+        "id": 212503,
         "title": {
-          "romaji": "Da Xia Shou Mu Ren"
+          "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg"
-        },
-        "genres": [
-          "Action",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798077600,
-      "media": {
-        "id": 122510,
-        "title": {
-          "romaji": "Xue Zhong Han Dao Xíng"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx122510-DJKXCRJcpxdF.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg"
         },
         "genres": [
           "Action",
@@ -36,48 +20,30 @@
       }
     },
     {
-      "airingAt": 1798081200,
+      "airingAt": 1798167600,
       "media": {
-        "id": 206283,
+        "id": 202846,
         "title": {
-          "romaji": "Diyi Xulie 2"
+          "romaji": "Zhen Hun Jie 5"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206283-pvaO7h1CYzpr.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png"
         },
         "genres": [
           "Action",
-          "Adventure",
-          "Fantasy",
-          "Sci-Fi"
+          "Fantasy"
         ]
       }
     },
     {
-      "airingAt": 1798104600,
+      "airingAt": 1798191600,
       "media": {
-        "id": 217624,
+        "id": 194207,
         "title": {
-          "romaji": "PetitCure: Precure Fairies Season 4"
+          "romaji": "Pan Dorobou"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217624-Cwkze5dZ5txL.jpg"
-        },
-        "genres": [
-          "Fantasy",
-          "Slice of Life"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798122600,
-      "media": {
-        "id": 188034,
-        "title": {
-          "romaji": "Girls und Panzer: Motto Love Love Sakusen desu!"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188034-oRwVKBMezOOk.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194207-7n4M6jOwLdcF.jpg"
         },
         "genres": [
           "Comedy"
@@ -85,158 +51,86 @@
       }
     },
     {
-      "airingAt": 1798124160,
+      "airingAt": 1798192800,
       "media": {
-        "id": 213805,
+        "id": 165159,
         "title": {
-          "romaji": "Koori no Jouheki 2nd Season"
+          "romaji": "BEYBLADE X"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png"
-        },
-        "genres": [
-          "Comedy",
-          "Drama",
-          "Romance",
-          "Slice of Life"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798124400,
-      "media": {
-        "id": 199594,
-        "title": {
-          "romaji": "Tetsuryou! meet with Tetsudou Musume"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199594-moYKzlfIH03U.jpg"
-        },
-        "genres": [
-          "Slice of Life"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798124400,
-      "media": {
-        "id": 214593,
-        "title": {
-          "romaji": "Yuusanchi! from Yuuhachi"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png"
-        },
-        "genres": [
-          "Comedy",
-          "Slice of Life"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798124400,
-      "media": {
-        "id": 215527,
-        "title": {
-          "romaji": "Kajitsu The Animation"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215527-OggEWJJVg8pI.png"
-        },
-        "genres": [
-          "Hentai"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798124400,
-      "media": {
-        "id": 214443,
-        "title": {
-          "romaji": "Hitori Tsuma"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214443-0xrurj3XnjFD.png"
-        },
-        "genres": [
-          "Hentai"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798124400,
-      "media": {
-        "id": 218931,
-        "title": {
-          "romaji": "Sakura Saku Chiru Hanabira"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218931-m9AdKoWInuM5.png"
-        },
-        "genres": [
-          "Hentai"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798124400,
-      "media": {
-        "id": 218931,
-        "title": {
-          "romaji": "Sakura Saku Chiru Hanabira"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218931-m9AdKoWInuM5.png"
-        },
-        "genres": [
-          "Hentai"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798124400,
-      "media": {
-        "id": 217459,
-        "title": {
-          "romaji": "Anemone"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217459-Ndh8043V6SLZ.png"
-        },
-        "genres": [
-          "Hentai"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798124400,
-      "media": {
-        "id": 217458,
-        "title": {
-          "romaji": "Akuryou Taisan! Onegai! Shikigami-sama"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217458-4UzRLv5prn2x.png"
-        },
-        "genres": [
-          "Fantasy",
-          "Hentai"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798125960,
-      "media": {
-        "id": 180136,
-        "title": {
-          "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx165159-aCFC9Sng7t4M.png"
         },
         "genres": [
           "Action",
+          "Adventure",
+          "Sports"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798200000,
+      "media": {
+        "id": 203275,
+        "title": {
+          "romaji": "Demons' Crest"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
+        },
+        "genres": [
+          "Action",
+          "Adventure",
           "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798205400,
+      "media": {
+        "id": 186742,
+        "title": {
+          "romaji": "Toaru Anbu no ITEM"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186742-v7yfbefc8fuO.png"
+        },
+        "genres": [
+          "Action",
+          "Sci-Fi"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798209000,
+      "media": {
+        "id": 205909,
+        "title": {
+          "romaji": "Hotaru no Yomeiri"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg"
+        },
+        "genres": [
+          "Drama",
+          "Romance"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798215780,
+      "media": {
+        "id": 178083,
+        "title": {
+          "romaji": "Tokyo Revengers: Santen Sensou-hen"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg"
+        },
+        "genres": [
+          "Action",
+          "Drama",
+          "Romance",
+          "Supernatural"
         ]
       }
     }

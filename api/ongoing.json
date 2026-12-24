@@ -1,5 +1,5 @@
 {
-  "last_update": "24/12/2026, 22.55.51",
+  "last_update": "25/12/2026, 04.01.26",
   "data": [
     {
       "id": 21,
@@ -104,23 +104,6 @@
       }
     },
     {
-      "id": 213805,
-      "title": {
-        "romaji": "Koori no Jouheki 2nd Season"
-      },
-      "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png"
-      },
-      "episodes": 13,
-      "studios": {
-        "nodes": [
-          {
-            "name": "Studio KAI"
-          }
-        ]
-      }
-    },
-    {
       "id": 178083,
       "title": {
         "romaji": "Tokyo Revengers: Santen Sensou-hen"
@@ -167,6 +150,23 @@
         "nodes": [
           {
             "name": "studio A-CAT"
+          }
+        ]
+      }
+    },
+    {
+      "id": 206814,
+      "title": {
+        "romaji": "Dragon Ball Super: Beerus"
+      },
+      "coverImage": {
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg"
+      },
+      "episodes": null,
+      "studios": {
+        "nodes": [
+          {
+            "name": "Toei Animation"
           }
         ]
       }
