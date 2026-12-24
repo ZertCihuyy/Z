@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-04.48.55_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-08.59.40_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[Doomdos] - Nitian Xie Shen Nian Fan - S02E69 [1080p IQ WEB-DL] [Ag...` | **378.34 MB** | [🌐 Tosho](https://animetosho.net/view/714201) • [🐱 Nyaa](https://nyaa.si/view/2200581) |
+| `The Worlds Strongest Witch S01E12 SUBFRENCH 1080p CR WEB-DL AAC2.0 ...` | **1385.18 MB** | [🌐 Tosho](https://animetosho.net/view/714208) • [🐱 Nyaa](https://nekobt.to/torrents/15970092302594) |
+| `The Detective Is Already Dead S02E12 SUBFRENCH 1080p CR WEB-DL AAC2...` | **850.72 MB** | [🌐 Tosho](https://animetosho.net/view/714203) • [🐱 Nyaa](https://nekobt.to/torrents/15970057296905) |
+| `Disney Twisted Wonderland The Animation S02E01 MULTi 1080p DSNP WEB...` | **911.18 MB** | [🌐 Tosho](https://animetosho.net/view/714200) • [🐱 Nyaa](https://nekobt.to/torrents/15970050331656) |
+| `Sasaki and Peeps S02E12 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264-Tsun...` | **875.27 MB** | [🌐 Tosho](https://animetosho.net/view/714199) • [🐱 Nyaa](https://nekobt.to/torrents/15970033225483) |
+| `[SubsPlease] Tensei Shitara Ken Deshita S2 (01-12) (1080p) [Batch]` | **11034.16 MB** | [🌐 Tosho](https://animetosho.net/view/714196) • [🐱 Nyaa](https://nyaa.si/view/2200562) |
+| `[CenturyZeta] Kyouran Reijou Nia Liston Short Story Lynokis wa Mita...` | **10.75 MB** | [🌐 Tosho](https://animetosho.net/view/714193) • [🐱 Nyaa](https://nyaa.si/view/2200558) |
+| `[Anime Time] Reincarnated As A Sword - S02E010 [1080p][HEVC 10bit x...` | **631.94 MB** | [🌐 Tosho](https://animetosho.net/view/714192) • [🐱 Nyaa](https://nyaa.si/view/2200557) |
+| `[Yameii] A Returner's Magic Should Be Special - S02E12 [English Dub...` | **1381.75 MB** | [🌐 Tosho](https://animetosho.net/view/714190) • [🐱 Nyaa](https://nyaa.si/view/2200556) |
+| `[FoundYears] Nia Liston - The Merciless Maiden - S01E06 (1080p HEVC...` | **1080.34 MB** | [🌐 Tosho](https://animetosho.net/view/714189) • [🐱 Nyaa](https://nyaa.si/view/2200555) |
+| `[FoundYears] Reincarnated as a Sword - S02E10 (ADN WEB-DL 1080p AVC...` | **782.85 MB** | [🌐 Tosho](https://animetosho.net/view/714188) • [🐱 Nyaa](https://nyaa.si/view/2200554) |
+| `[SubsNoJutsu] Batman Knightfall Part 1 Knightfall (2026) (1080p Blu...` | **1712.45 MB** | [🌐 Tosho](https://animetosho.net/view/714194) • [🐱 Nyaa](https://nekobt.to/torrents/15967643788549) |
+| `[Epsilon] Love, Chunibyo & Other Delusions! Take On Me (2018) (BD 1...` | **1720.08 MB** | [🌐 Tosho](https://animetosho.net/view/714191) • [🐱 Nyaa](https://nekobt.to/torrents/15967277465866) |
 | `[ToonsHub] Red River 2026 S01 1080p CR WEB-DL AAC2.0 H.264 (Sora wa...` | **32139.50 MB** | [🌐 Tosho](https://animetosho.net/view/714186) • [🐱 Nyaa](https://nyaa.si/view/2200550) |
 | `[Erai-raws] Kikansha no Mahou wa Tokubetsu desu 2nd Season - 12 [10...` | **329.66 MB** | [🌐 Tosho](https://animetosho.net/view/714185) • [🐱 Nyaa](https://nyaa.si/view/2200549) |
-| `[SubsPlease] Sora wa Akai Kawa no Hotori (01-24) (1080p) [Batch]` | **31931.47 MB** | [🌐 Tosho](https://animetosho.net/view/714182) • [🐱 Nyaa](https://nyaa.si/view/2200547) |
-| `[AnoZu] A Returner's Magic Should Be Special S02 1080p CR WEB-DL Du...` | **17381.29 MB** | [🌐 Tosho](https://animetosho.net/view/714181) • [🐱 Nyaa](https://nyaa.si/view/2200544) |
-| `[Spartanoah] The Detective is Already Dead - S02E12 [1080p CR WEB-D...` | **877.93 MB** | [🌐 Tosho](https://animetosho.net/view/714179) • [🐱 Nyaa](https://nyaa.si/view/2200536) |
-| `[Ironclad] TANK CHAIR - S01 [WEB.1080p.AV1] | TANK CHAIR (Multi-Aud...` | **7858.75 MB** | [🌐 Tosho](https://animetosho.net/view/714178) • [🐱 Nyaa](https://nyaa.si/view/2200537) |
-| `[Erai-raws] Shikin: On Myao Bou - Shikinjou Neko Keibishitsu - 15 (...` | **300.64 MB** | [🌐 Tosho](https://animetosho.net/view/714175) • [🐱 Nyaa](https://nyaa.si/view/2200519) |
-| `[Erai-raws] Shikin: On Myao Bou - Shikinjou Neko Keibishitsu - 15 (...` | **289.03 MB** | [🌐 Tosho](https://animetosho.net/view/714176) • [🐱 Nyaa](https://nyaa.si/view/2200518) |
-| `[Erai-raws] Tantei wa Mou, Shindeiru Season 2 - 12 [1080p CR WEBRip...` | **220.18 MB** | [🌐 Tosho](https://animetosho.net/view/714173) • [🐱 Nyaa](https://nyaa.si/view/2200517) |
-| `[Erai-raws] Shin Tennis no Ouji-sama: U-17 World Cup Kesshou Member...` | **212.41 MB** | [🌐 Tosho](https://animetosho.net/view/714174) • [🐱 Nyaa](https://nyaa.si/view/2200516) |
-| `[Erai-raws] Sekai Saikyou no Majo, Hajimemashita - 12 [1080p CR WEB...` | **400.89 MB** | [🌐 Tosho](https://animetosho.net/view/714170) • [🐱 Nyaa](https://nyaa.si/view/2200515) |
-| `[Erai-raws] Sasaki to P-chan Season 2 - 12 [1080p CR WEBRip HEVC AA...` | **418.20 MB** | [🌐 Tosho](https://animetosho.net/view/714171) • [🐱 Nyaa](https://nyaa.si/view/2200514) |
-| `[Erai-raws] Juuou Mujin Dandivine - 12 [1080p CR WEBRip HEVC AAC][M...` | **446.44 MB** | [🌐 Tosho](https://animetosho.net/view/714172) • [🐱 Nyaa](https://nyaa.si/view/2200513) |
-| `[SubsNoJutsu] Buddy Daddies - S00E01 - Cherry-Pick (1080p BD x265 O...` | **266.35 MB** | [🌐 Tosho](https://animetosho.net/view/714180) • [🐱 Nyaa](https://nekobt.to/torrents/15964606528778) |
-| `Urusei Yatsura 2021 S02E01 Ten is Here-A Date for Just the Two of U...` | **1658.84 MB** | [🌐 Tosho](https://animetosho.net/view/714169) • [🐱 Nyaa](https://nyaa.si/view/2200512) |
 
 ---
 <div align="center">
