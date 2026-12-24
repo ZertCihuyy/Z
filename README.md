@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-15.39.56_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-22.55.51_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Queen Medusa] Lord Of Mysteries S2 Final Trailer 1080p (English Ha...` | **119.44 MB** | [🌐 Tosho](https://animetosho.net/view/714226) • [🐱 Nyaa](https://nyaa.si/view/2200611) |
-| `[CicakRumah] Koupen-chan - S01E87 (コウペンちゃん) [AMZN.WEB-DL 1080P AVC,...` | **93.66 MB** | [🌐 Tosho](https://animetosho.net/view/714225) • [🐱 Nyaa](https://nyaa.si/view/2200608) |
-| `Pokemon.Heroes.2003.1080p.BDRip.DTS-HD.MA.5.1.H.264-SHIRT (German BD)` | **7683.78 MB** | [🌐 Tosho](https://animetosho.net/view/714222) • [🐱 Nyaa](https://nyaa.si/view/2200598) |
-| `[Gecko] The Guardian of Daxia - S01E28 (大夏守墓人; Daxia Shou Mu Ren) [...` | **139.56 MB** | [🌐 Tosho](https://animetosho.net/view/714218) • [🐱 Nyaa](https://nyaa.si/view/2200594) |
-| `[Emmid] Inazuma Eleven ~ 001 - 127 (1080p AMZN WEB-DL) [Multi-Subs]` | **175256.44 MB** | [🌐 Tosho](https://animetosho.net/view/714215) • [🐱 Nyaa](https://nyaa.si/view/2200590) |
-| `[Doomdos] - Nitian Xie Shen Nian Fan - S02E69 [1080p IQ WEB-DL] [Ag...` | **378.34 MB** | [🌐 Tosho](https://animetosho.net/view/714201) • [🐱 Nyaa](https://nyaa.si/view/2200581) |
-| `Dandivine S01E12 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264-Tsundere-Ra...` | **900.47 MB** | [🌐 Tosho](https://animetosho.net/view/714224) • [🐱 Nyaa](https://nekobt.to/torrents/15970332668939) |
-| `A Returners Magic Should Be Special S02E12 SUBFRENCH 1080p CR WEB-D...` | **1381.95 MB** | [🌐 Tosho](https://animetosho.net/view/714221) • [🐱 Nyaa](https://nekobt.to/torrents/15970302983178) |
-| `The Prince of Tennis II S05E13 SUBFRENCH 1080p CR WEB-DL AAC2.0 x26...` | **1384.08 MB** | [🌐 Tosho](https://animetosho.net/view/714216) • [🐱 Nyaa](https://nekobt.to/torrents/15970264960525) |
-| `Paw & Palaces S01E15 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264-Tsunder...` | **725.31 MB** | [🌐 Tosho](https://animetosho.net/view/714213) • [🐱 Nyaa](https://nekobt.to/torrents/15970184701194) |
-| `Paw & Palaces S01E15 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264-Tsunder...` | **708.50 MB** | [🌐 Tosho](https://animetosho.net/view/714212) • [🐱 Nyaa](https://nekobt.to/torrents/15970164480514) |
-| `The Worlds Strongest Witch S01E12 SUBFRENCH 1080p CR WEB-DL AAC2.0 ...` | **1385.18 MB** | [🌐 Tosho](https://animetosho.net/view/714208) • [🐱 Nyaa](https://nekobt.to/torrents/15970092302594) |
-| `The Detective Is Already Dead S02E12 SUBFRENCH 1080p CR WEB-DL AAC2...` | **850.72 MB** | [🌐 Tosho](https://animetosho.net/view/714203) • [🐱 Nyaa](https://nekobt.to/torrents/15970057296905) |
-| `Disney Twisted Wonderland The Animation S02E01 MULTi 1080p DSNP WEB...` | **911.18 MB** | [🌐 Tosho](https://animetosho.net/view/714200) • [🐱 Nyaa](https://nekobt.to/torrents/15970050331656) |
-| `Sasaki and Peeps S02E12 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264-Tsun...` | **875.27 MB** | [🌐 Tosho](https://animetosho.net/view/714199) • [🐱 Nyaa](https://nekobt.to/torrents/15970033225483) |
+| `[ToonsHub] The Ramparts of Ice S02E12 1080p DSNP WEB-DL DUAL DDP2.0...` | **744.30 MB** | [🌐 Tosho](https://animetosho.net/view/714261) • [🐱 Nyaa](https://nekobt.to/torrents/15983979013386) |
+| `[ToonsHub] The Ramparts of Ice S02E13 1080p NF WEB-DL MULTi AAC2.0 ...` | **1284.70 MB** | [🌐 Tosho](https://animetosho.net/view/714260) • [🐱 Nyaa](https://nyaa.si/view/2200691) |
+| `[Erai-raws] Koori no Jouheki 2nd Season - 13 [1080p NF WEB-DL AVC A...` | **893.66 MB** | [🌐 Tosho](https://animetosho.net/view/714258) • [🐱 Nyaa](https://nyaa.si/view/2200690) |
+| `[ToonsHub] The Ramparts of Ice S02E13 1080p NF WEB-DL DUAL AAC2.0 H...` | **905.54 MB** | [🌐 Tosho](https://animetosho.net/view/714257) • [🐱 Nyaa](https://nyaa.si/view/2200689) |
+| `[ToonsHub] GROTESQQQUE (2026) (All 3 Parts) 1080p NF WEB-DL DUAL DD...` | **4161.60 MB** | [🌐 Tosho](https://animetosho.net/view/714255) • [🐱 Nyaa](https://nyaa.si/view/2200687) |
+| `[Gecko] Chiikawa - S01E01 (ちいかわ) [YTB.WEB-DL 1080P AVC, Opus M-AUD,...` | **15.22 MB** | [🌐 Tosho](https://animetosho.net/view/714254) • [🐱 Nyaa](https://nekobt.to/torrents/15983396380682) |
+| `[whomst-mini] Blue Box - S02E11 [WEB 1080p AV1 Opus] [Dual Audio] [...` | **201.02 MB** | [🌐 Tosho](https://animetosho.net/view/714253) • [🐱 Nyaa](https://nekobt.to/torrents/15983199180547) |
+| `[whomst] Blue Box - S02E11 [WEB 1080p x264 EAC3] [Dual Audio] [2D31...` | **1746.34 MB** | [🌐 Tosho](https://animetosho.net/view/714252) • [🐱 Nyaa](https://nekobt.to/torrents/15983199037953) |
+| `[ToonsHub] GuAn S01E23 1080p VIKI WEB-DL AAC2.0 H.264 (Multi-Subs)` | **565.72 MB** | [🌐 Tosho](https://animetosho.net/view/714251) • [🐱 Nyaa](https://nekobt.to/torrents/15982553632265) |
+| `[ItaRemuxxer] Clannad S01E05 [1080p BluRay x265] [Sub-ITA].mkv` | **992.84 MB** | [🌐 Tosho](https://animetosho.net/view/714250) • [🐱 Nyaa](https://animetosho.net/view/714250) |
+| `[ItaRemuxxer] Clannad S01E04 [1080p BluRay x265] [Sub-ITA].mkv` | **1069.39 MB** | [🌐 Tosho](https://animetosho.net/view/714249) • [🐱 Nyaa](https://animetosho.net/view/714249) |
+| `[ItaRemuxxer] Clannad S01E03 [1080p BluRay x265] [Sub-ITA].mkv` | **803.49 MB** | [🌐 Tosho](https://animetosho.net/view/714248) • [🐱 Nyaa](https://animetosho.net/view/714248) |
+| `[ItaRemuxxer] Clannad S01E02 [1080p BluRay x265] [Sub-ITA].mkv` | **1257.19 MB** | [🌐 Tosho](https://animetosho.net/view/714246) • [🐱 Nyaa](https://animetosho.net/view/714246) |
+| `[Shridhuu][1080p] Golden Curse / 财神窦占龙 / Caishen Dou Zhanlong - Sea...` | **8330.99 MB** | [🌐 Tosho](https://animetosho.net/view/714247) • [🐱 Nyaa](https://nyaa.si/view/2200677) |
+| `[ItaRemuxxer] Clannad S01E01 [1080p BluRay x265] [Sub-ITA].mkv` | **1456.74 MB** | [🌐 Tosho](https://animetosho.net/view/714243) • [🐱 Nyaa](https://animetosho.net/view/714243) |
 
 ---
 <div align="center">
