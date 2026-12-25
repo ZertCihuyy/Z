@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-08.15.17_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-14.43.35_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -26,21 +26,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[KronnosRzer] Seitokai ni mo Ana wa Aru! - S01E11 [1080p] [WEB-DL] ...` | **795.10 MB** | [🌐 Tosho](https://animetosho.net/view/714370) • [🐱 Nyaa](https://nekobt.to/torrents/15991175223821) |
-| `[AnoZu] FX Fighter Kurumi-chan S01 1080p CR WEB-DL Dual-Audio DDP 2...` | **17443.54 MB** | [🌐 Tosho](https://animetosho.net/view/714369) • [🐱 Nyaa](https://nekobt.to/torrents/15991140791563) |
-| `[SubsPlease] Tougen Anki - Nikko Kegon no Taki-hen (01-12) (1080p) ...` | **13732.85 MB** | [🌐 Tosho](https://animetosho.net/view/714368) • [🐱 Nyaa](https://nyaa.si/view/2200848) |
-| `[SubsPlease] Kusuriya no Hitorigoto (49-60) (1080p) [Batch]` | **14263.85 MB** | [🌐 Tosho](https://animetosho.net/view/714363) • [🐱 Nyaa](https://nyaa.si/view/2200844) |
-| `[Anime Time] Dragon Ball Super Beerus - S01E07 [1080p][HEVC 10bit x...` | **628.86 MB** | [🌐 Tosho](https://animetosho.net/view/714359) • [🐱 Nyaa](https://nyaa.si/view/2200841) |
-| `[AnoZu] Dragon Ball Super: Beerus S01E07 1080p CR WEB-DL Dual-Audio...` | **958.50 MB** | [🌐 Tosho](https://animetosho.net/view/714358) • [🐱 Nyaa](https://nyaa.si/view/2200840) |
-| `The Ramparts of Ice S02E13 REPACK MULTi 1080p NF WEB-DL AAC2.0 x264...` | **904.77 MB** | [🌐 Tosho](https://animetosho.net/view/714357) • [🐱 Nyaa](https://nekobt.to/torrents/15988494993154) |
-| `The Ramparts of Ice S02E13 REPACK MULTi 1080p NF WEB-DL AAC2.0 H.26...` | **157.68 MB** | [🌐 Tosho](https://animetosho.net/view/714356) • [🐱 Nyaa](https://nekobt.to/torrents/15988485794309) |
-| `The Ramparts of Ice S02E13 REPACK MULTi 1080p NF WEB-DL AAC2.0 AV1-...` | **160.04 MB** | [🌐 Tosho](https://animetosho.net/view/714355) • [🐱 Nyaa](https://nekobt.to/torrents/15988473368321) |
-| `The Ramparts of Ice S02E12 REPACK MULTi 1080p NF WEB-DL AAC2.0 x264...` | **909.43 MB** | [🌐 Tosho](https://animetosho.net/view/714354) • [🐱 Nyaa](https://nekobt.to/torrents/15988463681549) |
-| `The Ramparts of Ice S02E12 REPACK MULTi 1080p NF WEB-DL AAC2.0 H.26...` | **168.55 MB** | [🌐 Tosho](https://animetosho.net/view/714353) • [🐱 Nyaa](https://nekobt.to/torrents/15988453126403) |
-| `The Ramparts of Ice S02E12 REPACK MULTi 1080p NF WEB-DL AAC2.0 AV1-...` | **177.15 MB** | [🌐 Tosho](https://animetosho.net/view/714352) • [🐱 Nyaa](https://nekobt.to/torrents/15988439577600) |
-| `[DKB] Hyouken no Majutsushi ga Sekai wo Suberu - S02E12 [1080p][END...` | **409.24 MB** | [🌐 Tosho](https://animetosho.net/view/714349) • [🐱 Nyaa](https://nyaa.si/view/2200825) |
-| `[SolZen] Ninku in 5 Minutes - Narrated by Junko Takeuchi - (YouTube...` | **106.41 MB** | [🌐 Tosho](https://animetosho.net/view/714350) • [🐱 Nyaa](https://nyaa.si/view/2200822) |
-| `Welsh and Shedar S01E09 1080p YT WEB-DL DUAL AAC2.0 H.264 (Aoki Den...` | **228.60 MB** | [🌐 Tosho](https://animetosho.net/view/714348) • [🐱 Nyaa](https://nyaa.si/view/2200818) |
+| `YU SANCHi from YU HACHi S01E12 SUBFRENCH 1080p ADN WEB-DL AAC2.0 x2...` | **51.35 MB** | [🌐 Tosho](https://animetosho.net/view/714404) • [🐱 Nyaa](https://nekobt.to/torrents/15998061792521) |
+| `[Shridhuu][1080p] A Good Day to Ascend - 择日飞升 - Zeri Feisheng - S01E25` | **542.45 MB** | [🌐 Tosho](https://animetosho.net/view/714399) • [🐱 Nyaa](https://nyaa.si/view/2200905) |
+| `[Headpatter] Triage X S00E01 (BD 1080p x264 Hi10P Opus) | Triage X:...` | **1484.81 MB** | [🌐 Tosho](https://animetosho.net/view/714385) • [🐱 Nyaa](https://nyaa.si/view/2200893) |
+| `[NOGRP] The Devil Lady Season 1 (BD Remux 1080p x264 8-bit FLAC) [D...` | **79903.10 MB** | [🌐 Tosho](https://animetosho.net/view/714386) • [🐱 Nyaa](https://nyaa.si/view/2200892) |
+| `[NOGRP] Project A-Ko 4: Final (1989) (BD 1080p x264 8-bit FLAC) [Du...` | **6037.85 MB** | [🌐 Tosho](https://animetosho.net/view/714387) • [🐱 Nyaa](https://nyaa.si/view/2200891) |
+| `[NOGRP] Project A-Ko 3: Cinderella Rhapsody (1988) (BD 1080p x264 8...` | **4595.32 MB** | [🌐 Tosho](https://animetosho.net/view/714388) • [🐱 Nyaa](https://nyaa.si/view/2200890) |
+| `[Headpatter] Mobile Suit Gundam Wing S00E09 (BD 1080p x264 8-bit Op...` | **614.03 MB** | [🌐 Tosho](https://animetosho.net/view/714390) • [🐱 Nyaa](https://nyaa.si/view/2200888) |
+| `[Headpatter] Mobile Suit Gundam Wing S00E01-E04 (BD 1080p x264 8-bi...` | **21122.32 MB** | [🌐 Tosho](https://animetosho.net/view/714391) • [🐱 Nyaa](https://nyaa.si/view/2200887) |
+| `[kuchikirukia] Mobile Suit Gundam 00 The Movie: -A Wakening of the ...` | **34729.86 MB** | [🌐 Tosho](https://animetosho.net/view/714392) • [🐱 Nyaa](https://nyaa.si/view/2200886) |
+| `[Headpatter] Minami Kamakura High School Girls Cycling Club S00E01 ...` | **6362.14 MB** | [🌐 Tosho](https://animetosho.net/view/714393) • [🐱 Nyaa](https://nyaa.si/view/2200885) |
+| `[Headpatter] Kill la Kill S00E01 (BD 1080p x264 Hi10P Opus) [Dual A...` | **4741.07 MB** | [🌐 Tosho](https://animetosho.net/view/714394) • [🐱 Nyaa](https://nyaa.si/view/2200884) |
+| `[Moxie] KanColle Season 2 (BD Remux 1080p x264 8-bit FLAC) | KanCol...` | **53641.47 MB** | [🌐 Tosho](https://animetosho.net/view/714395) • [🐱 Nyaa](https://nyaa.si/view/2200883) |
+| `[NOGRP] Joran: The Princess of Snow and Blood Season 1 (BD 1080p HE...` | **26057.34 MB** | [🌐 Tosho](https://animetosho.net/view/714396) • [🐱 Nyaa](https://nyaa.si/view/2200882) |
+| `[Moxie] Dropkick on My Devil! Season 3 (BD Remux 1080p x264 8-bit F...` | **60651.20 MB** | [🌐 Tosho](https://animetosho.net/view/714397) • [🐱 Nyaa](https://nyaa.si/view/2200881) |
+| `[Headpatter] Day Break Illusion S00E01 (BD Remux 1080p x264 8-bit F...` | **6403.15 MB** | [🌐 Tosho](https://animetosho.net/view/714379) • [🐱 Nyaa](https://nyaa.si/view/2200880) |
 
 ---
 <div align="center">
