@@ -1,5 +1,5 @@
 {
-  "last_update": "25/12/2026, 14.43.35",
+  "last_update": "25/12/2026, 22.15.09",
   "data": [
     {
       "id": 21,
@@ -48,23 +48,6 @@
         "nodes": [
           {
             "name": "TMS Entertainment"
-          }
-        ]
-      }
-    },
-    {
-      "id": 205909,
-      "title": {
-        "romaji": "Hotaru no Yomeiri"
-      },
-      "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg"
-      },
-      "episodes": 12,
-      "studios": {
-        "nodes": [
-          {
-            "name": "david production"
           }
         ]
       }
@@ -167,6 +150,23 @@
         "nodes": [
           {
             "name": "Toei Animation"
+          }
+        ]
+      }
+    },
+    {
+      "id": 205896,
+      "title": {
+        "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku"
+      },
+      "coverImage": {
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg"
+      },
+      "episodes": 12,
+      "studios": {
+        "nodes": [
+          {
+            "name": "HORNETS"
           }
         ]
       }

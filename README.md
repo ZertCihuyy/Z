@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-14.43.35_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-22.15.09_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -26,21 +26,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `YU SANCHi from YU HACHi S01E12 SUBFRENCH 1080p ADN WEB-DL AAC2.0 x2...` | **51.35 MB** | [🌐 Tosho](https://animetosho.net/view/714404) • [🐱 Nyaa](https://nekobt.to/torrents/15998061792521) |
-| `[Shridhuu][1080p] A Good Day to Ascend - 择日飞升 - Zeri Feisheng - S01E25` | **542.45 MB** | [🌐 Tosho](https://animetosho.net/view/714399) • [🐱 Nyaa](https://nyaa.si/view/2200905) |
-| `[Headpatter] Triage X S00E01 (BD 1080p x264 Hi10P Opus) | Triage X:...` | **1484.81 MB** | [🌐 Tosho](https://animetosho.net/view/714385) • [🐱 Nyaa](https://nyaa.si/view/2200893) |
-| `[NOGRP] The Devil Lady Season 1 (BD Remux 1080p x264 8-bit FLAC) [D...` | **79903.10 MB** | [🌐 Tosho](https://animetosho.net/view/714386) • [🐱 Nyaa](https://nyaa.si/view/2200892) |
-| `[NOGRP] Project A-Ko 4: Final (1989) (BD 1080p x264 8-bit FLAC) [Du...` | **6037.85 MB** | [🌐 Tosho](https://animetosho.net/view/714387) • [🐱 Nyaa](https://nyaa.si/view/2200891) |
-| `[NOGRP] Project A-Ko 3: Cinderella Rhapsody (1988) (BD 1080p x264 8...` | **4595.32 MB** | [🌐 Tosho](https://animetosho.net/view/714388) • [🐱 Nyaa](https://nyaa.si/view/2200890) |
-| `[Headpatter] Mobile Suit Gundam Wing S00E09 (BD 1080p x264 8-bit Op...` | **614.03 MB** | [🌐 Tosho](https://animetosho.net/view/714390) • [🐱 Nyaa](https://nyaa.si/view/2200888) |
-| `[Headpatter] Mobile Suit Gundam Wing S00E01-E04 (BD 1080p x264 8-bi...` | **21122.32 MB** | [🌐 Tosho](https://animetosho.net/view/714391) • [🐱 Nyaa](https://nyaa.si/view/2200887) |
-| `[kuchikirukia] Mobile Suit Gundam 00 The Movie: -A Wakening of the ...` | **34729.86 MB** | [🌐 Tosho](https://animetosho.net/view/714392) • [🐱 Nyaa](https://nyaa.si/view/2200886) |
-| `[Headpatter] Minami Kamakura High School Girls Cycling Club S00E01 ...` | **6362.14 MB** | [🌐 Tosho](https://animetosho.net/view/714393) • [🐱 Nyaa](https://nyaa.si/view/2200885) |
-| `[Headpatter] Kill la Kill S00E01 (BD 1080p x264 Hi10P Opus) [Dual A...` | **4741.07 MB** | [🌐 Tosho](https://animetosho.net/view/714394) • [🐱 Nyaa](https://nyaa.si/view/2200884) |
-| `[Moxie] KanColle Season 2 (BD Remux 1080p x264 8-bit FLAC) | KanCol...` | **53641.47 MB** | [🌐 Tosho](https://animetosho.net/view/714395) • [🐱 Nyaa](https://nyaa.si/view/2200883) |
-| `[NOGRP] Joran: The Princess of Snow and Blood Season 1 (BD 1080p HE...` | **26057.34 MB** | [🌐 Tosho](https://animetosho.net/view/714396) • [🐱 Nyaa](https://nyaa.si/view/2200882) |
-| `[Moxie] Dropkick on My Devil! Season 3 (BD Remux 1080p x264 8-bit F...` | **60651.20 MB** | [🌐 Tosho](https://animetosho.net/view/714397) • [🐱 Nyaa](https://nyaa.si/view/2200881) |
-| `[Headpatter] Day Break Illusion S00E01 (BD Remux 1080p x264 8-bit F...` | **6403.15 MB** | [🌐 Tosho](https://animetosho.net/view/714379) • [🐱 Nyaa](https://nyaa.si/view/2200880) |
+| `[ToonsHub] The Apothecary Diaries S03E10 1080p CR WEB-DL MULTi AAC2...` | **1317.58 MB** | [🌐 Tosho](https://animetosho.net/view/714433) • [🐱 Nyaa](https://nyaa.si/view/2200985) |
+| `The Apothecary Diaries S03E10 MULTi 1080p CR WEB-DL AAC2.0 H.264-Ts...` | **930.33 MB** | [🌐 Tosho](https://animetosho.net/view/714435) • [🐱 Nyaa](https://nekobt.to/torrents/16005472723969) |
+| `[ToonsHub] Firefly Wedding S01E12 1080p NF WEB-DL AAC2.0 H.264 (Hot...` | **838.35 MB** | [🌐 Tosho](https://animetosho.net/view/714432) • [🐱 Nyaa](https://nyaa.si/view/2200982) |
+| `[ToonsHub] Ace of Diamond S04E24 1080p NF WEB-DL AAC2.0 H.264 (Diam...` | **861.53 MB** | [🌐 Tosho](https://animetosho.net/view/714431) • [🐱 Nyaa](https://nyaa.si/view/2200978) |
+| `[Bakemono] Fool Night S01E05 [1080p WEB-DL DDP 5.1 H.264]` | **1008.76 MB** | [🌐 Tosho](https://animetosho.net/view/714430) • [🐱 Nyaa](https://nyaa.si/view/2200966) |
+| `[Onalrie] Demons Crest - S01E09 [1080p WEBRip AV1].mkv` | **275.88 MB** | [🌐 Tosho](https://animetosho.net/view/714429) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2178378) |
+| `[Diogo4D] [WEB][1080p] Ai no Wakakusa Monogatari - 01 [5568DE8D].mkv` | **816.63 MB** | [🌐 Tosho](https://animetosho.net/view/714428) • [🐱 Nyaa](https://nyaa.si/view/2200950) |
+| `[Erai-raws] Demons Crest - 09 [1080p AMZN WEB-DL AVC EAC3][MultiSub...` | **821.88 MB** | [🌐 Tosho](https://animetosho.net/view/714427) • [🐱 Nyaa](https://nekobt.to/torrents/16003217624845) |
+| `[SubsNoJutsu] MASHLE - MAGIC AND MUSCLES - S02 (1080p BD x265 AAC) ...` | **7546.87 MB** | [🌐 Tosho](https://animetosho.net/view/714425) • [🐱 Nyaa](https://nekobt.to/torrents/16003108583948) |
+| `Devils Crest S01E09 MULTi 1080p AMZN WEB-DL DDP2.0 H.265-Tsundere-R...` | **367.47 MB** | [🌐 Tosho](https://animetosho.net/view/714424) • [🐱 Nyaa](https://nekobt.to/torrents/16002900601867) |
+| `Devils Crest S01E09 MULTi 1080p AMZN WEB-DL DDP2.0 H.264-Tsundere-R...` | **860.69 MB** | [🌐 Tosho](https://animetosho.net/view/714423) • [🐱 Nyaa](https://nekobt.to/torrents/16002891735306) |
+| `Devils Crest S01E09 MULTi 1080p AMZN WEB-DL DDP2.0 AV1-Tsundere-Raw...` | **297.63 MB** | [🌐 Tosho](https://animetosho.net/view/714422) • [🐱 Nyaa](https://nekobt.to/torrents/16002882888204) |
+| `[SubsNoJutsu] MASHLE - MAGIC AND MUSCLES - S01 (1080p BD x265 AAC) ...` | **7524.97 MB** | [🌐 Tosho](https://animetosho.net/view/714421) • [🐱 Nyaa](https://nekobt.to/torrents/16002775911178) |
+| `Devils Crest S01E09 Power 1080p AMZN WEB-DL MULTi DDP2.0 H.264-VARY...` | **1259.68 MB** | [🌐 Tosho](https://animetosho.net/view/714420) • [🐱 Nyaa](https://nyaa.si/view/2200940) |
+| `Devils Crest S01E09 Power 1080p AMZN WEB-DL DUAL DDP2.0 H.264-VARYG...` | **861.01 MB** | [🌐 Tosho](https://animetosho.net/view/714419) • [🐱 Nyaa](https://nyaa.si/view/2200939) |
 
 ---
 <div align="center">
