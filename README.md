@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-04.01.26_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-08.15.17_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -26,6 +26,14 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[KronnosRzer] Seitokai ni mo Ana wa Aru! - S01E11 [1080p] [WEB-DL] ...` | **795.10 MB** | [🌐 Tosho](https://animetosho.net/view/714370) • [🐱 Nyaa](https://nekobt.to/torrents/15991175223821) |
+| `[AnoZu] FX Fighter Kurumi-chan S01 1080p CR WEB-DL Dual-Audio DDP 2...` | **17443.54 MB** | [🌐 Tosho](https://animetosho.net/view/714369) • [🐱 Nyaa](https://nekobt.to/torrents/15991140791563) |
+| `[SubsPlease] Tougen Anki - Nikko Kegon no Taki-hen (01-12) (1080p) ...` | **13732.85 MB** | [🌐 Tosho](https://animetosho.net/view/714368) • [🐱 Nyaa](https://nyaa.si/view/2200848) |
+| `[SubsPlease] Kusuriya no Hitorigoto (49-60) (1080p) [Batch]` | **14263.85 MB** | [🌐 Tosho](https://animetosho.net/view/714363) • [🐱 Nyaa](https://nyaa.si/view/2200844) |
+| `[Anime Time] Dragon Ball Super Beerus - S01E07 [1080p][HEVC 10bit x...` | **628.86 MB** | [🌐 Tosho](https://animetosho.net/view/714359) • [🐱 Nyaa](https://nyaa.si/view/2200841) |
+| `[AnoZu] Dragon Ball Super: Beerus S01E07 1080p CR WEB-DL Dual-Audio...` | **958.50 MB** | [🌐 Tosho](https://animetosho.net/view/714358) • [🐱 Nyaa](https://nyaa.si/view/2200840) |
+| `The Ramparts of Ice S02E13 REPACK MULTi 1080p NF WEB-DL AAC2.0 x264...` | **904.77 MB** | [🌐 Tosho](https://animetosho.net/view/714357) • [🐱 Nyaa](https://nekobt.to/torrents/15988494993154) |
+| `The Ramparts of Ice S02E13 REPACK MULTi 1080p NF WEB-DL AAC2.0 H.26...` | **157.68 MB** | [🌐 Tosho](https://animetosho.net/view/714356) • [🐱 Nyaa](https://nekobt.to/torrents/15988485794309) |
 | `The Ramparts of Ice S02E13 REPACK MULTi 1080p NF WEB-DL AAC2.0 AV1-...` | **160.04 MB** | [🌐 Tosho](https://animetosho.net/view/714355) • [🐱 Nyaa](https://nekobt.to/torrents/15988473368321) |
 | `The Ramparts of Ice S02E12 REPACK MULTi 1080p NF WEB-DL AAC2.0 x264...` | **909.43 MB** | [🌐 Tosho](https://animetosho.net/view/714354) • [🐱 Nyaa](https://nekobt.to/torrents/15988463681549) |
 | `The Ramparts of Ice S02E12 REPACK MULTi 1080p NF WEB-DL AAC2.0 H.26...` | **168.55 MB** | [🌐 Tosho](https://animetosho.net/view/714353) • [🐱 Nyaa](https://nekobt.to/torrents/15988453126403) |
@@ -33,14 +41,6 @@
 | `[DKB] Hyouken no Majutsushi ga Sekai wo Suberu - S02E12 [1080p][END...` | **409.24 MB** | [🌐 Tosho](https://animetosho.net/view/714349) • [🐱 Nyaa](https://nyaa.si/view/2200825) |
 | `[SolZen] Ninku in 5 Minutes - Narrated by Junko Takeuchi - (YouTube...` | **106.41 MB** | [🌐 Tosho](https://animetosho.net/view/714350) • [🐱 Nyaa](https://nyaa.si/view/2200822) |
 | `Welsh and Shedar S01E09 1080p YT WEB-DL DUAL AAC2.0 H.264 (Aoki Den...` | **228.60 MB** | [🌐 Tosho](https://animetosho.net/view/714348) • [🐱 Nyaa](https://nyaa.si/view/2200818) |
-| `[Erai-raws] Hyouken no Majutsushi ga Sekai o Suberu II - 12 [1080p ...` | **693.02 MB** | [🌐 Tosho](https://animetosho.net/view/714347) • [🐱 Nyaa](https://nyaa.si/view/2200817) |
-| `[Judas] Koori no Jouheki (The Ramparts of Ice) - S02E13 [1080p][HEV...` | **215.16 MB** | [🌐 Tosho](https://animetosho.net/view/714346) • [🐱 Nyaa](https://nyaa.si/view/2200816) |
-| `Futsutsuka.na.Akujo.de.wa.Gozaimasu.ga.Suuguu.Chouso.Torikae.Den.20...` | **1865.12 MB** | [🌐 Tosho](https://animetosho.net/view/714345) • [🐱 Nyaa](https://nyaa.si/view/2200814) |
-| `The Iceblade Sorcerer Shall Rule the World S02E12 SUBFRENCH 1080p C...` | **1023.52 MB** | [🌐 Tosho](https://animetosho.net/view/714342) • [🐱 Nyaa](https://nekobt.to/torrents/15986917650699) |
-| `[Judas] Hyouken no Majutsushi ga Sekai wo Suberu (The Iceblade Sorc...` | **332.41 MB** | [🌐 Tosho](https://animetosho.net/view/714341) • [🐱 Nyaa](https://nyaa.si/view/2200811) |
-| `[ASW] Hyouken no Majutsushi ga Sekai wo Suberu S2 - 12 [1080p HEVC ...` | **366.83 MB** | [🌐 Tosho](https://animetosho.net/view/714340) • [🐱 Nyaa](https://nyaa.si/view/2200810) |
-| `[Soldado-Subs] Soar High! Isami (Tobe! Isami) - 11 (S01E11) (AMZN 1...` | **2535.05 MB** | [🌐 Tosho](https://animetosho.net/view/714344) • [🐱 Nyaa](https://nyaa.si/view/2200809) |
-| `[DKB] Tetsuryou! Meet with Tetsudou Musume - S01E12 [1080p][END][HE...` | **250.87 MB** | [🌐 Tosho](https://animetosho.net/view/714339) • [🐱 Nyaa](https://nyaa.si/view/2200808) |
 
 ---
 <div align="center">
