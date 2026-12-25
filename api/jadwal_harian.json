@@ -1,16 +1,48 @@
 {
-  "last_update": "25/12/2026, 22.15.09",
-  "hari": "Jumat",
+  "last_update": "26/12/2026, 03.37.02",
+  "hari": "Sabtu",
   "data": [
     {
-      "airingAt": 1798133280,
+      "airingAt": 1798239600,
       "media": {
-        "id": 212503,
+        "id": 214703,
         "title": {
-          "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II"
+          "romaji": "Ghost Meets Gal!"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214703-iXoaVH6UkiZd.png"
+        },
+        "genres": [
+          "Comedy",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798244760,
+      "media": {
+        "id": 183231,
+        "title": {
+          "romaji": "Rilakkuma"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png"
+        },
+        "genres": [
+          "Fantasy",
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798246800,
+      "media": {
+        "id": 214260,
+        "title": {
+          "romaji": "Zeri Feisheng"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214260-m2fg5OwduwSt.jpg"
         },
         "genres": [
           "Action",
@@ -20,117 +52,211 @@
       }
     },
     {
-      "airingAt": 1798167600,
+      "airingAt": 1798250400,
       "media": {
-        "id": 202846,
+        "id": 137683,
         "title": {
-          "romaji": "Zhen Hun Jie 5"
+          "romaji": "Douluo Dalu 2: Jueshi Tangmen"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png"
-        },
-        "genres": [
-          "Action",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798191600,
-      "media": {
-        "id": 194207,
-        "title": {
-          "romaji": "Pan Dorobou"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194207-7n4M6jOwLdcF.jpg"
-        },
-        "genres": [
-          "Comedy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798192800,
-      "media": {
-        "id": 165159,
-        "title": {
-          "romaji": "BEYBLADE X"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx165159-aCFC9Sng7t4M.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137683-IMuvIECdZNBh.png"
         },
         "genres": [
           "Action",
           "Adventure",
-          "Sports"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798200000,
-      "media": {
-        "id": 203275,
-        "title": {
-          "romaji": "Demons' Crest"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
-        },
-        "genres": [
-          "Action",
-          "Adventure",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798205400,
-      "media": {
-        "id": 186742,
-        "title": {
-          "romaji": "Toaru Anbu no ITEM"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186742-v7yfbefc8fuO.png"
-        },
-        "genres": [
-          "Action",
-          "Sci-Fi"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798209000,
-      "media": {
-        "id": 205909,
-        "title": {
-          "romaji": "Hotaru no Yomeiri"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg"
-        },
-        "genres": [
-          "Drama",
+          "Fantasy",
           "Romance"
         ]
       }
     },
     {
-      "airingAt": 1798215780,
+      "airingAt": 1798254000,
       "media": {
-        "id": 178083,
+        "id": 202851,
         "title": {
-          "romaji": "Tokyo Revengers: Santen Sensou-hen"
+          "romaji": "Fanren Xiu Xian Zhuan Di Wu Ji"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202851-iHwg4I1NdfMx.jpg"
+        },
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798270200,
+      "media": {
+        "id": 966,
+        "title": {
+          "romaji": "Crayon Shin-chan"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b966-QUCdKAk4ls9J.jpg"
+        },
+        "genres": [
+          "Comedy",
+          "Ecchi",
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798272000,
+      "media": {
+        "id": 8687,
+        "title": {
+          "romaji": "Doraemon (2005)"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b8687-bBnJMGnih4PT.jpg"
+        },
+        "genres": [
+          "Adventure",
+          "Comedy",
+          "Sci-Fi"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798273800,
+      "media": {
+        "id": 195571,
+        "title": {
+          "romaji": "Shuiro no Kamen"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195571-fvj7u5GI7BRT.jpg"
         },
         "genres": [
           "Action",
           "Drama",
-          "Romance",
           "Supernatural"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798275600,
+      "media": {
+        "id": 235,
+        "title": {
+          "romaji": "Meitantei Conan"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg"
+        },
+        "genres": [
+          "Adventure",
+          "Comedy",
+          "Mystery",
+          "Psychological"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798277100,
+      "media": {
+        "id": 212799,
+        "title": {
+          "romaji": "Marronnier Oukoku no Shichinin no Kishi"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png"
+        },
+        "genres": [
+          "Drama",
+          "Fantasy",
+          "Romance"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798279200,
+      "media": {
+        "id": 205907,
+        "title": {
+          "romaji": "Huo Wang"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205907-kwoIib8HTf1r.jpg"
+        },
+        "genres": [
+          "Adventure",
+          "Drama",
+          "Horror",
+          "Psychological",
+          "Supernatural"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798293600,
+      "media": {
+        "id": 195604,
+        "title": {
+          "romaji": "Black Clover 2nd Season"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg"
+        },
+        "genres": [
+          "Action",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798295400,
+      "media": {
+        "id": 199007,
+        "title": {
+          "romaji": "#Zombie Sagashitemasu"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199007-8R1HsnflnHJE.jpg"
+        },
+        "genres": [
+          "Action",
+          "Comedy",
+          "Horror",
+          "Mystery",
+          "Supernatural"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798296300,
+      "media": {
+        "id": 203473,
+        "title": {
+          "romaji": "Kyoufu Collector"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg"
+        },
+        "genres": [
+          "Horror",
+          "Mystery",
+          "Supernatural"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798299000,
+      "media": {
+        "id": 191656,
+        "title": {
+          "romaji": "Seitokai ni mo Ana wa Aru!"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png"
+        },
+        "genres": [
+          "Comedy",
+          "Ecchi",
+          "Slice of Life"
         ]
       }
     }
