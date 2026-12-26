@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-13.36.04_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-20.41.30_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `CARDFIGHT!! VANGUARD (15th Anniv. Remastered) - 29 [1080p][YT]` | **386.94 MB** | [🌐 Tosho](https://animetosho.net/view/714559) • [🐱 Nyaa](https://nyaa.si/view/2201194) |
-| `[Gremlin] Toaru Anbu no ITEM - 11 [1080p]` | **312.06 MB** | [🌐 Tosho](https://animetosho.net/view/714558) • [🐱 Nyaa](https://nyaa.si/view/2201192) |
-| `Ghost Meets Gal! S01 (WEBDL 1080p x264 AAC) [S1PH3R]` | **902.29 MB** | [🌐 Tosho](https://animetosho.net/view/714557) • [🐱 Nyaa](https://nyaa.si/view/2201190) |
-| `[SegsFansub] Nia Liston - The Merciless Maiden - 12 [1080p AMZN WEB...` | **1338.63 MB** | [🌐 Tosho](https://animetosho.net/view/714554) • [🐱 Nyaa](https://nekobt.to/torrents/16016863429380) |
-| `Scott.Pilgrim.Takes.Off.S01.1080p.BluRay.REMUX.AVC.DTS-HD.MA5.1-NAN0` | **39622.05 MB** | [🌐 Tosho](https://animetosho.net/view/714551) • [🐱 Nyaa](https://nyaa.si/view/2201177) |
-| `[ToonsHub] The First Order S02E03 1080p BILI WEB-DL AAC2.0 H.265 (D...` | **713.59 MB** | [🌐 Tosho](https://animetosho.net/view/714549) • [🐱 Nyaa](https://nyaa.si/view/2201175) |
-| `[ASW] Rilakkuma - 38 [1080p HEVC x265 10Bit][AAC]` | **19.08 MB** | [🌐 Tosho](https://animetosho.net/view/714545) • [🐱 Nyaa](https://nyaa.si/view/2201171) |
-| `[Gecko] Spare Me, Great Lord! - S03E15 (大王饶命; Da Wang Rao Ming 3; M...` | **183.95 MB** | [🌐 Tosho](https://animetosho.net/view/714544) • [🐱 Nyaa](https://nyaa.si/view/2201170) |
-| `RILAKKUMA S01E38 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264-Tsundere-Ra...` | **57.05 MB** | [🌐 Tosho](https://animetosho.net/view/714546) • [🐱 Nyaa](https://nekobt.to/torrents/16015621282816) |
-| `[AnoZu] RILAKKUMA S01E38 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264` | **61.76 MB** | [🌐 Tosho](https://animetosho.net/view/714542) • [🐱 Nyaa](https://nyaa.si/view/2201167) |
-| `[ToonsHub] RILAKKUMA S01E38 1080p CR WEB-DL DUAL AAC2.0 H.264 (Dual...` | **61.37 MB** | [🌐 Tosho](https://animetosho.net/view/714543) • [🐱 Nyaa](https://nyaa.si/view/2201166) |
-| `[ToonsHub] Hands off Sawaranaide Kotesashi-kun S01E05 1080p UNCENSO...` | **717.74 MB** | [🌐 Tosho](https://animetosho.net/view/714535) • [🐱 Nyaa](https://nyaa.si/view/2201165) |
-| `RILAKKUMA S01E38 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (Dual-Audi...` | **64.79 MB** | [🌐 Tosho](https://animetosho.net/view/714536) • [🐱 Nyaa](https://nyaa.si/view/2201164) |
-| `[Erai-raws] Rilakkuma - 38 [1080p CR WEB-DL AVC AAC][MultiSub][BB3A...` | **60.50 MB** | [🌐 Tosho](https://animetosho.net/view/714538) • [🐱 Nyaa](https://nyaa.si/view/2201162) |
-| `[SubsPlease] Rilakkuma - 38 (1080p) [2BE6B943].mkv` | **63.01 MB** | [🌐 Tosho](https://animetosho.net/view/714541) • [🐱 Nyaa](https://nyaa.si/view/2201159) |
+| `[Shridhuu][1080p] Beyond Time's Gaze - 光阴之外 - Guangyin Zhi Wai - S0...` | **472.22 MB** | [🌐 Tosho](https://animetosho.net/view/714614) • [🐱 Nyaa](https://nyaa.si/view/2201291) |
+| `[ASW] Detective Conan - 1225 [1080p HEVC x265 10Bit][AAC]` | **179.13 MB** | [🌐 Tosho](https://animetosho.net/view/714613) • [🐱 Nyaa](https://nyaa.si/view/2201286) |
+| `[Feibanyama] Dragon Ball Super Beerus S01E05 [CR WebRip 1080p H265 ...` | **1184.48 MB** | [🌐 Tosho](https://animetosho.net/view/714612) • [🐱 Nyaa](https://nyaa.si/view/2201281) |
+| `Detective Conan S01E1225 1080p CR WEB-DL AAC2.0 H.264-VARYG (Meitan...` | **825.70 MB** | [🌐 Tosho](https://animetosho.net/view/714611) • [🐱 Nyaa](https://nyaa.si/view/2201277) |
+| `[ToonsHub] Detective Conan EP1225 1080p CR WEB-DL AAC2.0 H.264 (Mei...` | **822.96 MB** | [🌐 Tosho](https://animetosho.net/view/714610) • [🐱 Nyaa](https://nyaa.si/view/2201271) |
+| `[SubsPlease] Detective Conan - 1225 (1080p) [3E3C8FBF].mkv` | **828.56 MB** | [🌐 Tosho](https://animetosho.net/view/714607) • [🐱 Nyaa](https://nyaa.si/view/2201270) |
+| `[DONGHUA CENTRAL] Beyond Time's Gaze - 光阴之外 (Guang Yin Zhi Wai) - 5...` | **322.46 MB** | [🌐 Tosho](https://animetosho.net/view/714606) • [🐱 Nyaa](https://nyaa.si/view/2201263) |
+| `[ToonsHub] Detective Conan EP1225 1080p NF WEB-DL AAC2.0 H.264 (Mei...` | **772.10 MB** | [🌐 Tosho](https://animetosho.net/view/714605) • [🐱 Nyaa](https://nyaa.si/view/2201262) |
+| `[ToonsHub] My Girlfriends Friend S01E02 1080p UNCENSORED ADN WEB-DL...` | **262.73 MB** | [🌐 Tosho](https://animetosho.net/view/714604) • [🐱 Nyaa](https://nekobt.to/torrents/16024718532364) |
+| `[ToonsHub] My Girlfriends Friend S01E01 REPACK2 1080p UNCENSORED AD...` | **269.44 MB** | [🌐 Tosho](https://animetosho.net/view/714603) • [🐱 Nyaa](https://nyaa.si/view/2201255) |
+| `[ToonsHub] Magical Sisters LuluttoLilly S01E24 REPACK 1080p AMZN WE...` | **837.33 MB** | [🌐 Tosho](https://animetosho.net/view/714599) • [🐱 Nyaa](https://nyaa.si/view/2201252) |
+| `Detective Conan EP1225 SUBFRENCH 1080p ADN WEB-DL AAC2.0 x264-Tsund...` | **568.33 MB** | [🌐 Tosho](https://animetosho.net/view/714601) • [🐱 Nyaa](https://nekobt.to/torrents/16024336070157) |
+| `[ToonsHub] Ghost Meets Gal S01E14 1080p AMZN WEB-DL DDP2.0 H.264 (M...` | **119.64 MB** | [🌐 Tosho](https://animetosho.net/view/714598) • [🐱 Nyaa](https://nyaa.si/view/2201249) |
+| `[ToonsHub] Ghost Meets Gal S01E13 1080p AMZN WEB-DL DDP2.0 H.264 (M...` | **92.33 MB** | [🌐 Tosho](https://animetosho.net/view/714597) • [🐱 Nyaa](https://nyaa.si/view/2201248) |
+| `[ToonsHub] Spare Me Great Lord S03E15 1080p IVI WEB-DL AAC2.0 H.264...` | **572.98 MB** | [🌐 Tosho](https://animetosho.net/view/714595) • [🐱 Nyaa](https://nyaa.si/view/2201247) |
 
 ---
 <div align="center">
