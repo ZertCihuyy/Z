@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-01.28.04_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-05.17.26_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `BanG Dream! Ave Mujica prima aurora (2026) 1080p Blu-ray Remux AVC ...` | **13018.37 MB** | [🌐 Tosho](https://animetosho.net/view/714720) • [🐱 Nyaa](https://nyaa.si/view/2201436) |
+| `[Buzz-Subs] Black Clover (2017) S02E13 (1080p Web-Encode AV1) [Eng-...` | **515.27 MB** | [🌐 Tosho](https://animetosho.net/view/714715) • [🐱 Nyaa](https://nekobt.to/torrents/16031821819401) |
+| `[Buzz-Subs] Black Clover (2017) S02E13 (1080p CR WEB-DL AAC H.264) ...` | **1727.59 MB** | [🌐 Tosho](https://animetosho.net/view/714713) • [🐱 Nyaa](https://nekobt.to/torrents/16031790336008) |
+| `[Anime Time] Kingdom (S01+S02+S03+S04+S05+S06) [1080p][HEVC 10bit x...` | **66952.93 MB** | [🌐 Tosho](https://animetosho.net/view/714714) • [🐱 Nyaa](https://nyaa.si/view/2201425) |
+| `Detective Conan S01E1225 1080p NF WEB-DL AAC2.0 H.264-VARYG (Meitan...` | **765.98 MB** | [🌐 Tosho](https://animetosho.net/view/714712) • [🐱 Nyaa](https://nyaa.si/view/2201423) |
+| `[SubsMix] A Tale of the Secret Saint - Season 01 (S01) (WEB 1080p A...` | **16197.65 MB** | [🌐 Tosho](https://animetosho.net/view/714711) • [🐱 Nyaa](https://nyaa.si/view/2201420) |
+| `[Judas] Dark Summoner to Dekite Iru (I'm Dating a Dark Summoner) [U...` | **139.10 MB** | [🌐 Tosho](https://animetosho.net/view/714709) • [🐱 Nyaa](https://nyaa.si/view/2201419) |
+| `[Judas] Dark Summoner to Dekite Iru (I'm Dating a Dark Summoner) [U...` | **164.96 MB** | [🌐 Tosho](https://animetosho.net/view/714710) • [🐱 Nyaa](https://nyaa.si/view/2201417) |
+| `The Seven Knights of the Marronnier Kingdom S01E12 MULTi 1080p AMZN...` | **441.70 MB** | [🌐 Tosho](https://animetosho.net/view/714708) • [🐱 Nyaa](https://nekobt.to/torrents/16030895251969) |
+| `The Seven Knights of the Marronnier Kingdom S01E12 MULTi 1080p AMZN...` | **1085.05 MB** | [🌐 Tosho](https://animetosho.net/view/714707) • [🐱 Nyaa](https://nekobt.to/torrents/16030883820042) |
+| `The Seven Knights of the Marronnier Kingdom S01E12 MULTi 1080p AMZN...` | **297.05 MB** | [🌐 Tosho](https://animetosho.net/view/714706) • [🐱 Nyaa](https://nekobt.to/torrents/16030870115333) |
+| `[TSPlease] The Ramparts of Ice S02E12 1080p DSNP WEB-DL DUAL DDP2.0...` | **745.04 MB** | [🌐 Tosho](https://animetosho.net/view/714705) • [🐱 Nyaa](https://nekobt.to/torrents/16030759011849) |
 | `[DKB] Black Clover - S02E13 [1080p][END][HEVC x265 10bit][Multi-Sub...` | **803.17 MB** | [🌐 Tosho](https://animetosho.net/view/714704) • [🐱 Nyaa](https://nyaa.si/view/2201411) |
 | `[ToonsHub] Even the Student Council Has Its Holes S01E09 1080p UNCE...` | **716.16 MB** | [🌐 Tosho](https://animetosho.net/view/714701) • [🐱 Nyaa](https://nekobt.to/torrents/16030407322376) |
 | `[ToonsHub] Even the Student Council Has Its Holes S01E12 1080p UNCE...` | **284.86 MB** | [🌐 Tosho](https://animetosho.net/view/714700) • [🐱 Nyaa](https://nyaa.si/view/2201403) |
-| `[ASW] Kyoufu Collector - 12 [1080p HEVC x265 10Bit][AAC]` | **333.38 MB** | [🌐 Tosho](https://animetosho.net/view/714699) • [🐱 Nyaa](https://nyaa.si/view/2201402) |
-| `[Kaleido-mini] Summer Pockets - S01 - (BD 1080p AV1 10-bit Opus 2.0...` | **7992.77 MB** | [🌐 Tosho](https://animetosho.net/view/714697) • [🐱 Nyaa](https://nyaa.si/view/2201401) |
-| `[Kaleido-subs] Summer Pockets - S01 - (BD 1080p HEVC x265 10-bit Op...` | **62710.33 MB** | [🌐 Tosho](https://animetosho.net/view/714698) • [🐱 Nyaa](https://nyaa.si/view/2201400) |
-| `[GSH] DemVAMPS (2026) - S01E01 (WEB 1080p VP9 Opus) [RoSub]` | **18.59 MB** | [🌐 Tosho](https://animetosho.net/view/714696) • [🐱 Nyaa](https://nekobt.to/torrents/16030164364544) |
-| `[Onalrie] Kyoufu Collector - S01E12 [1080p WEBRip AV1]` | **255.45 MB** | [🌐 Tosho](https://animetosho.net/view/714695) • [🐱 Nyaa](https://onalrie.app/torrent/9e114292-164d-417d-8344-211703104d71) |
-| `[Onalrie] Black Clover - S02E13 [1080p WEBRip AV1]` | **357.92 MB** | [🌐 Tosho](https://animetosho.net/view/714694) • [🐱 Nyaa](https://onalrie.app/torrent/b063b8b4-a94e-40b1-9f2b-3ef63090b2f9) |
-| `HORROR COLLECTOR S01E12 1080p CR WEB-DL AAC2.0 H.264-VARYG (Kyoufu ...` | **931.09 MB** | [🌐 Tosho](https://animetosho.net/view/714693) • [🐱 Nyaa](https://nyaa.si/view/2201394) |
-| `[Darkmahou] Even the Student Council Has Its Holes S01E12 [1080p AD...` | **637.56 MB** | [🌐 Tosho](https://animetosho.net/view/714692) • [🐱 Nyaa](https://nekobt.to/torrents/16029705211906) |
-| `HORROR COLLECTOR S01E12 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264-Tsun...` | **923.06 MB** | [🌐 Tosho](https://animetosho.net/view/714691) • [🐱 Nyaa](https://nekobt.to/torrents/16029684813326) |
-| `[AnoZu] HORROR COLLECTOR S01E12 1080p CR WEB-DL AAC 2.0 H.264` | **927.30 MB** | [🌐 Tosho](https://animetosho.net/view/714689) • [🐱 Nyaa](https://nekobt.to/torrents/16029666379789) |
-| `[SubsPlease] Kyoufu Collector - 12 (1080p) [ACBE33B4].mkv` | **928.75 MB** | [🌐 Tosho](https://animetosho.net/view/714685) • [🐱 Nyaa](https://nyaa.si/view/2201389) |
-| `[ToonsHub] HORROR COLLECTOR S01E12 1080p CR WEB-DL AAC2.0 H.264 (Ky...` | **927.96 MB** | [🌐 Tosho](https://animetosho.net/view/714686) • [🐱 Nyaa](https://nyaa.si/view/2201388) |
 
 ---
 <div align="center">
