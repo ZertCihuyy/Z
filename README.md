@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-03.37.02_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-07.33.07_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[Gecko] Ghost Meets Gal! - S01E14 (ごーすと・みーつ・ぎゃる！) [YTB.WEB-DL 1080P...` | **46.66 MB** | [🌐 Tosho](https://animetosho.net/view/714528) • [🐱 Nyaa](https://nyaa.si/view/2201146) |
+| `[One Pace][609-610] Fishman Island 04 [1080p][2730F74C].mkv` | **1109.79 MB** | [🌐 Tosho](https://animetosho.net/view/714529) • [🐱 Nyaa](https://nyaa.si/view/2201145) |
+| `[Bird] Ghost Meets Gal! - 14 (1080p) [8E19D6DE]` | **21.62 MB** | [🌐 Tosho](https://animetosho.net/view/714526) • [🐱 Nyaa](https://nyaa.si/view/2201143) |
+| `Saving.80000.Gold.in.Another.World.for.My.Retirement.S01.REPACK.108...` | **17278.35 MB** | [🌐 Tosho](https://animetosho.net/view/714524) • [🐱 Nyaa](https://nyaa.si/view/2201142) |
+| `Project.A-Ko.2.Plot.of.the.Daitokuji.Financial.Group.1987.1080p.Blu...` | **4633.45 MB** | [🌐 Tosho](https://animetosho.net/view/714525) • [🐱 Nyaa](https://nyaa.si/view/2201141) |
+| `[Subarachii] Onegai AiPri - 38 [WEB AMZN 1080p h264 AC3].mkv` | **937.21 MB** | [🌐 Tosho](https://animetosho.net/view/714523) • [🐱 Nyaa](https://nekobt.to/torrents/16012614132745) |
+| `[ToonsHub] MAGICAL GIRL RAISING PROJECT restart S01 1080p AMZN WEB-...` | **16377.34 MB** | [🌐 Tosho](https://animetosho.net/view/714521) • [🐱 Nyaa](https://nyaa.si/view/2201134) |
+| `[T1GGR] Smart-san (Haikara-san ga Tooru) - S00 [Bluray-1080p][AV1][...` | **1895.68 MB** | [🌐 Tosho](https://animetosho.net/view/714522) • [🐱 Nyaa](https://nekobt.to/torrents/16012404166924) |
+| `[Gecko] Chiikawa - S01E37 (ちいかわ) [YTB.WEB-DL 1080P AVC, Opus M-AUD,...` | **10.04 MB** | [🌐 Tosho](https://animetosho.net/view/714520) • [🐱 Nyaa](https://nyaa.si/view/2201133) |
+| `[ToonsHub] Even the Student Council Has Its Holes S01E11 REPACK 108...` | **643.24 MB** | [🌐 Tosho](https://animetosho.net/view/714516) • [🐱 Nyaa](https://nyaa.si/view/2201124) |
+| `[ToonsHub] Even the Student Council Has Its Holes S01E10 REPACK 108...` | **637.13 MB** | [🌐 Tosho](https://animetosho.net/view/714514) • [🐱 Nyaa](https://nyaa.si/view/2201114) |
+| `[Darkmahou] Even the Student Council Has Its Holes S01E09 [1080p AD...` | **694.92 MB** | [🌐 Tosho](https://animetosho.net/view/714515) • [🐱 Nyaa](https://nekobt.to/torrents/16010568329728) |
 | `[ToonsHub] Even the Student Council Has Its Holes S01E09 REPACK 108...` | **694.67 MB** | [🌐 Tosho](https://animetosho.net/view/714512) • [🐱 Nyaa](https://nyaa.si/view/2201110) |
 | `[Erai-raws] Hotaru no Yomeiri - 12 [1080p CR WEBRip HEVC AAC][Multi...` | **407.53 MB** | [🌐 Tosho](https://animetosho.net/view/714511) • [🐱 Nyaa](https://nyaa.si/view/2201109) |
 | `[Erai-raws] Tokyo Revengers: Santen Sensou Hen - 13 [1080p DSNP WEB...` | **469.33 MB** | [🌐 Tosho](https://animetosho.net/view/714510) • [🐱 Nyaa](https://nyaa.si/view/2201108) |
-| `[sam] MF Ghost Season 3 (S03) (BD 1080p HEVC x265 10-bit FLAC) [Dua...` | **53228.14 MB** | [🌐 Tosho](https://animetosho.net/view/714509) • [🐱 Nyaa](https://nyaa.si/view/2201107) |
-| `[DKB] Tokyo Revengers: Santen Sensou-hen - S04E13 [1080p][END][HEVC...` | **442.38 MB** | [🌐 Tosho](https://animetosho.net/view/714508) • [🐱 Nyaa](https://nyaa.si/view/2201106) |
-| `[sam] Grand Blue Dreaming Season 3 (S03) (WEB 1080p HEVC x265 10-bi...` | **22392.52 MB** | [🌐 Tosho](https://animetosho.net/view/714507) • [🐱 Nyaa](https://nyaa.si/view/2201105) |
-| `[Ironclad] Tensei Goblin dakedo Shitsumon Aru - S01 [WEB.1080p.AV1]...` | **3887.38 MB** | [🌐 Tosho](https://animetosho.net/view/714506) • [🐱 Nyaa](https://nyaa.si/view/2201101) |
-| `[hydes] The Sky Crawlers (2008) (BD Remux 1080p AVC DTS-HD MA) [Dua...` | **35370.87 MB** | [🌐 Tosho](https://animetosho.net/view/714505) • [🐱 Nyaa](https://nyaa.si/view/2201100) |
-| `Tokyo Revengers S04E13 UNCENSORED MULTi 1080p DSNP WEB-DL AAC2.0 H....` | **783.23 MB** | [🌐 Tosho](https://animetosho.net/view/714503) • [🐱 Nyaa](https://nekobt.to/torrents/16009013548293) |
-| `[Erai-raws] Dragon Ball Super Beerus - 12 [1080p CR WEB-DL AVC AAC]...` | **2.66 MB** | [🌐 Tosho](https://animetosho.net/view/714502) • [🐱 Nyaa](https://nyaa.si/view/2201096) |
-| `Tokyo Revengers S04E13 1080p UNCENSORED DSNP WEB-DL DUAL AAC2.0 H.2...` | **2.66 MB** | [🌐 Tosho](https://animetosho.net/view/714501) • [🐱 Nyaa](https://nyaa.si/view/2201093) |
-| `[Onalrie] Tokyo Revengers Santen Sensou Hen - S01E13 [1080p WEBRip ...` | **287.33 MB** | [🌐 Tosho](https://animetosho.net/view/714500) • [🐱 Nyaa](https://onalrie.app/torrent/b19399ec-4634-47ac-9e54-476e87bba1bd) |
-| `[DKB] GROTESQQQUE - [1080p][HEVC x265 10bit][Dual-Audio][Multi-Subs...` | **3018.13 MB** | [🌐 Tosho](https://animetosho.net/view/714499) • [🐱 Nyaa](https://nyaa.si/view/2201087) |
-| `[Erai-raws] Tokyo Revengers: Santen Sensou Hen - 13 [1080p DSNP WEB...` | **763.65 MB** | [🌐 Tosho](https://animetosho.net/view/714497) • [🐱 Nyaa](https://nyaa.si/view/2201076) |
-| `[DKB] Hotaru no Yomeiri - S01E12 [1080p][END][HEVC x265 10bit][Mult...` | **321.26 MB** | [🌐 Tosho](https://animetosho.net/view/714494) • [🐱 Nyaa](https://nyaa.si/view/2201075) |
 
 ---
 <div align="center">
