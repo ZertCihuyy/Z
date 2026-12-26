@@ -1,48 +1,151 @@
 {
-  "last_update": "26/12/2026, 20.41.30",
-  "hari": "Sabtu",
+  "last_update": "27/12/2026, 01.28.04",
+  "hari": "Minggu",
   "data": [
     {
-      "airingAt": 1798239600,
+      "airingAt": 1798322400,
       "media": {
-        "id": 214703,
+        "id": 204269,
         "title": {
-          "romaji": "Ghost Meets Gal!"
+          "romaji": "Odekake Kozame Season 2"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214703-iXoaVH6UkiZd.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204269-fTR4iyVjTHiC.png"
         },
         "genres": [
-          "Comedy",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798244760,
-      "media": {
-        "id": 183231,
-        "title": {
-          "romaji": "Rilakkuma"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png"
-        },
-        "genres": [
-          "Fantasy",
           "Slice of Life"
         ]
       }
     },
     {
-      "airingAt": 1798246800,
+      "airingAt": 1798322400,
       "media": {
-        "id": 214260,
+        "id": 213298,
         "title": {
-          "romaji": "Zeri Feisheng"
+          "romaji": "Yuruyuru Zukan"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214260-m2fg5OwduwSt.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213298-ymB1Sw0yDZ0Y.jpg"
+        },
+        "genres": []
+      }
+    },
+    {
+      "airingAt": 1798322400,
+      "media": {
+        "id": 218011,
+        "title": {
+          "romaji": "Tanuki to Kitsune (TV)"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218011-dPgr1MlfSuhH.jpg"
+        },
+        "genres": [
+          "Comedy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798326000,
+      "media": {
+        "id": 185646,
+        "title": {
+          "romaji": "Koupen-chan"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185646-2eGmsnaSHiLC.jpg"
+        },
+        "genres": [
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798327800,
+      "media": {
+        "id": 202957,
+        "title": {
+          "romaji": "Meitantei Precure!"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202957-fxZGgJTvwXzP.jpg"
+        },
+        "genres": [
+          "Mahou Shoujo",
+          "Mystery"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798330560,
+      "media": {
+        "id": 216860,
+        "title": {
+          "romaji": "Punirunes Puni 4"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216860-ghfSopHbPVNa.png"
+        },
+        "genres": [
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798331400,
+      "media": {
+        "id": 206523,
+        "title": {
+          "romaji": "Onegai AiPri"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206523-2IaJCk4R7i63.jpg"
+        },
+        "genres": [
+          "Music"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798333200,
+      "media": {
+        "id": 217787,
+        "title": {
+          "romaji": "Pop Pap Polters"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b217787-NHLlgGiqy59P.jpg"
+        },
+        "genres": [
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798336800,
+      "media": {
+        "id": 155723,
+        "title": {
+          "romaji": "Wushen Zhuzai: Da Wei Pian"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155723-hM261Imc5yfd.png"
+        },
+        "genres": [
+          "Action",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798336800,
+      "media": {
+        "id": 213356,
+        "title": {
+          "romaji": "Guangyin Zhi Wai 2"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213356-nYFTX2yeMBd5.jpg"
         },
         "genres": [
           "Action",
@@ -52,211 +155,85 @@
       }
     },
     {
-      "airingAt": 1798250400,
+      "airingAt": 1798336800,
       "media": {
-        "id": 137683,
+        "id": 206215,
         "title": {
-          "romaji": "Douluo Dalu 2: Jueshi Tangmen"
+          "romaji": "Wu Dong Qiankun 7"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137683-IMuvIECdZNBh.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206215-bmriRWFtSSo0.jpg"
         },
         "genres": [
           "Action",
           "Adventure",
-          "Fantasy",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798356600,
+      "media": {
+        "id": 189123,
+        "title": {
+          "romaji": "Ao no Hako Season 2"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg"
+        },
+        "genres": [
+          "Romance",
+          "Slice of Life",
+          "Sports"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798358400,
+      "media": {
+        "id": 213657,
+        "title": {
+          "romaji": "Yozakura-san Chi no Daisakusen 2nd Season Part 2"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213657-ORNXVEBCjXaz.jpg"
+        },
+        "genres": [
+          "Action",
+          "Comedy",
           "Romance"
         ]
       }
     },
     {
-      "airingAt": 1798254000,
+      "airingAt": 1798360200,
       "media": {
-        "id": 202851,
+        "id": 213658,
         "title": {
-          "romaji": "Fanren Xiu Xian Zhuan Di Wu Ji"
+          "romaji": "Diamond no Ace act II: Second Season Part 2"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202851-iHwg4I1NdfMx.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213658-D3BPJaqawLxS.png"
+        },
+        "genres": [
+          "Sports"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798362000,
+      "media": {
+        "id": 118123,
+        "title": {
+          "romaji": "Holo no Graffiti"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png"
         },
         "genres": [
           "Action",
           "Adventure",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798270200,
-      "media": {
-        "id": 966,
-        "title": {
-          "romaji": "Crayon Shin-chan"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b966-QUCdKAk4ls9J.jpg"
-        },
-        "genres": [
-          "Comedy",
-          "Ecchi",
-          "Slice of Life"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798272000,
-      "media": {
-        "id": 8687,
-        "title": {
-          "romaji": "Doraemon (2005)"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b8687-bBnJMGnih4PT.jpg"
-        },
-        "genres": [
-          "Adventure",
-          "Comedy",
-          "Sci-Fi"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798273800,
-      "media": {
-        "id": 195571,
-        "title": {
-          "romaji": "Shuiro no Kamen"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195571-fvj7u5GI7BRT.jpg"
-        },
-        "genres": [
-          "Action",
-          "Drama",
-          "Supernatural"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798275600,
-      "media": {
-        "id": 235,
-        "title": {
-          "romaji": "Meitantei Conan"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg"
-        },
-        "genres": [
-          "Adventure",
-          "Comedy",
-          "Mystery",
-          "Psychological"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798277100,
-      "media": {
-        "id": 212799,
-        "title": {
-          "romaji": "Marronnier Oukoku no Shichinin no Kishi"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png"
-        },
-        "genres": [
-          "Drama",
-          "Fantasy",
-          "Romance"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798279200,
-      "media": {
-        "id": 205907,
-        "title": {
-          "romaji": "Huo Wang"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205907-kwoIib8HTf1r.jpg"
-        },
-        "genres": [
-          "Adventure",
-          "Drama",
-          "Horror",
-          "Psychological",
-          "Supernatural"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798293600,
-      "media": {
-        "id": 195604,
-        "title": {
-          "romaji": "Black Clover 2nd Season"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg"
-        },
-        "genres": [
-          "Action",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798295400,
-      "media": {
-        "id": 199007,
-        "title": {
-          "romaji": "#Zombie Sagashitemasu"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199007-8R1HsnflnHJE.jpg"
-        },
-        "genres": [
-          "Action",
-          "Comedy",
-          "Horror",
-          "Mystery",
-          "Supernatural"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798296300,
-      "media": {
-        "id": 203473,
-        "title": {
-          "romaji": "Kyoufu Collector"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg"
-        },
-        "genres": [
-          "Horror",
-          "Mystery",
-          "Supernatural"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798299000,
-      "media": {
-        "id": 191656,
-        "title": {
-          "romaji": "Seitokai ni mo Ana wa Aru!"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png"
-        },
-        "genres": [
-          "Comedy",
-          "Ecchi",
-          "Slice of Life"
+          "Comedy"
         ]
       }
     }
