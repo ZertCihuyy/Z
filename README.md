@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-07.33.07_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-13.36.04_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Gecko] Ghost Meets Gal! - S01E14 (ごーすと・みーつ・ぎゃる！) [YTB.WEB-DL 1080P...` | **46.66 MB** | [🌐 Tosho](https://animetosho.net/view/714528) • [🐱 Nyaa](https://nyaa.si/view/2201146) |
-| `[One Pace][609-610] Fishman Island 04 [1080p][2730F74C].mkv` | **1109.79 MB** | [🌐 Tosho](https://animetosho.net/view/714529) • [🐱 Nyaa](https://nyaa.si/view/2201145) |
-| `[Bird] Ghost Meets Gal! - 14 (1080p) [8E19D6DE]` | **21.62 MB** | [🌐 Tosho](https://animetosho.net/view/714526) • [🐱 Nyaa](https://nyaa.si/view/2201143) |
-| `Saving.80000.Gold.in.Another.World.for.My.Retirement.S01.REPACK.108...` | **17278.35 MB** | [🌐 Tosho](https://animetosho.net/view/714524) • [🐱 Nyaa](https://nyaa.si/view/2201142) |
-| `Project.A-Ko.2.Plot.of.the.Daitokuji.Financial.Group.1987.1080p.Blu...` | **4633.45 MB** | [🌐 Tosho](https://animetosho.net/view/714525) • [🐱 Nyaa](https://nyaa.si/view/2201141) |
-| `[Subarachii] Onegai AiPri - 38 [WEB AMZN 1080p h264 AC3].mkv` | **937.21 MB** | [🌐 Tosho](https://animetosho.net/view/714523) • [🐱 Nyaa](https://nekobt.to/torrents/16012614132745) |
-| `[ToonsHub] MAGICAL GIRL RAISING PROJECT restart S01 1080p AMZN WEB-...` | **16377.34 MB** | [🌐 Tosho](https://animetosho.net/view/714521) • [🐱 Nyaa](https://nyaa.si/view/2201134) |
-| `[T1GGR] Smart-san (Haikara-san ga Tooru) - S00 [Bluray-1080p][AV1][...` | **1895.68 MB** | [🌐 Tosho](https://animetosho.net/view/714522) • [🐱 Nyaa](https://nekobt.to/torrents/16012404166924) |
-| `[Gecko] Chiikawa - S01E37 (ちいかわ) [YTB.WEB-DL 1080P AVC, Opus M-AUD,...` | **10.04 MB** | [🌐 Tosho](https://animetosho.net/view/714520) • [🐱 Nyaa](https://nyaa.si/view/2201133) |
-| `[ToonsHub] Even the Student Council Has Its Holes S01E11 REPACK 108...` | **643.24 MB** | [🌐 Tosho](https://animetosho.net/view/714516) • [🐱 Nyaa](https://nyaa.si/view/2201124) |
-| `[ToonsHub] Even the Student Council Has Its Holes S01E10 REPACK 108...` | **637.13 MB** | [🌐 Tosho](https://animetosho.net/view/714514) • [🐱 Nyaa](https://nyaa.si/view/2201114) |
-| `[Darkmahou] Even the Student Council Has Its Holes S01E09 [1080p AD...` | **694.92 MB** | [🌐 Tosho](https://animetosho.net/view/714515) • [🐱 Nyaa](https://nekobt.to/torrents/16010568329728) |
-| `[ToonsHub] Even the Student Council Has Its Holes S01E09 REPACK 108...` | **694.67 MB** | [🌐 Tosho](https://animetosho.net/view/714512) • [🐱 Nyaa](https://nyaa.si/view/2201110) |
-| `[Erai-raws] Hotaru no Yomeiri - 12 [1080p CR WEBRip HEVC AAC][Multi...` | **407.53 MB** | [🌐 Tosho](https://animetosho.net/view/714511) • [🐱 Nyaa](https://nyaa.si/view/2201109) |
-| `[Erai-raws] Tokyo Revengers: Santen Sensou Hen - 13 [1080p DSNP WEB...` | **469.33 MB** | [🌐 Tosho](https://animetosho.net/view/714510) • [🐱 Nyaa](https://nyaa.si/view/2201108) |
+| `CARDFIGHT!! VANGUARD (15th Anniv. Remastered) - 29 [1080p][YT]` | **386.94 MB** | [🌐 Tosho](https://animetosho.net/view/714559) • [🐱 Nyaa](https://nyaa.si/view/2201194) |
+| `[Gremlin] Toaru Anbu no ITEM - 11 [1080p]` | **312.06 MB** | [🌐 Tosho](https://animetosho.net/view/714558) • [🐱 Nyaa](https://nyaa.si/view/2201192) |
+| `Ghost Meets Gal! S01 (WEBDL 1080p x264 AAC) [S1PH3R]` | **902.29 MB** | [🌐 Tosho](https://animetosho.net/view/714557) • [🐱 Nyaa](https://nyaa.si/view/2201190) |
+| `[SegsFansub] Nia Liston - The Merciless Maiden - 12 [1080p AMZN WEB...` | **1338.63 MB** | [🌐 Tosho](https://animetosho.net/view/714554) • [🐱 Nyaa](https://nekobt.to/torrents/16016863429380) |
+| `Scott.Pilgrim.Takes.Off.S01.1080p.BluRay.REMUX.AVC.DTS-HD.MA5.1-NAN0` | **39622.05 MB** | [🌐 Tosho](https://animetosho.net/view/714551) • [🐱 Nyaa](https://nyaa.si/view/2201177) |
+| `[ToonsHub] The First Order S02E03 1080p BILI WEB-DL AAC2.0 H.265 (D...` | **713.59 MB** | [🌐 Tosho](https://animetosho.net/view/714549) • [🐱 Nyaa](https://nyaa.si/view/2201175) |
+| `[ASW] Rilakkuma - 38 [1080p HEVC x265 10Bit][AAC]` | **19.08 MB** | [🌐 Tosho](https://animetosho.net/view/714545) • [🐱 Nyaa](https://nyaa.si/view/2201171) |
+| `[Gecko] Spare Me, Great Lord! - S03E15 (大王饶命; Da Wang Rao Ming 3; M...` | **183.95 MB** | [🌐 Tosho](https://animetosho.net/view/714544) • [🐱 Nyaa](https://nyaa.si/view/2201170) |
+| `RILAKKUMA S01E38 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264-Tsundere-Ra...` | **57.05 MB** | [🌐 Tosho](https://animetosho.net/view/714546) • [🐱 Nyaa](https://nekobt.to/torrents/16015621282816) |
+| `[AnoZu] RILAKKUMA S01E38 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264` | **61.76 MB** | [🌐 Tosho](https://animetosho.net/view/714542) • [🐱 Nyaa](https://nyaa.si/view/2201167) |
+| `[ToonsHub] RILAKKUMA S01E38 1080p CR WEB-DL DUAL AAC2.0 H.264 (Dual...` | **61.37 MB** | [🌐 Tosho](https://animetosho.net/view/714543) • [🐱 Nyaa](https://nyaa.si/view/2201166) |
+| `[ToonsHub] Hands off Sawaranaide Kotesashi-kun S01E05 1080p UNCENSO...` | **717.74 MB** | [🌐 Tosho](https://animetosho.net/view/714535) • [🐱 Nyaa](https://nyaa.si/view/2201165) |
+| `RILAKKUMA S01E38 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (Dual-Audi...` | **64.79 MB** | [🌐 Tosho](https://animetosho.net/view/714536) • [🐱 Nyaa](https://nyaa.si/view/2201164) |
+| `[Erai-raws] Rilakkuma - 38 [1080p CR WEB-DL AVC AAC][MultiSub][BB3A...` | **60.50 MB** | [🌐 Tosho](https://animetosho.net/view/714538) • [🐱 Nyaa](https://nyaa.si/view/2201162) |
+| `[SubsPlease] Rilakkuma - 38 (1080p) [2BE6B943].mkv` | **63.01 MB** | [🌐 Tosho](https://animetosho.net/view/714541) • [🐱 Nyaa](https://nyaa.si/view/2201159) |
 
 ---
 <div align="center">
