@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-02.24.42_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-06.06.17_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -21,21 +21,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Mehul] That Time I Got Reincarnated as a Slime - S00E10-E12 - Visi...` | **6368.71 MB** | [🌐 Tosho](https://animetosho.net/view/714949) • [🐱 Nyaa](https://nyaa.si/view/2201892) |
-| `[DKB] Hotel Inhumans - S02E13 [1080p][HEVC x265 10bit][Multi-Subs][...` | **329.13 MB** | [🌐 Tosho](https://animetosho.net/view/714946) • [🐱 Nyaa](https://nyaa.si/view/2201888) |
-| `[ToonsHub] Im Dating a Dark Summoner S01 1080p UNCENSORED AMZN WEB-...` | **7201.75 MB** | [🌐 Tosho](https://animetosho.net/view/714945) • [🐱 Nyaa](https://nekobt.to/torrents/16053089504259) |
-| `[DKB] Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodat...` | **284.39 MB** | [🌐 Tosho](https://animetosho.net/view/714943) • [🐱 Nyaa](https://nyaa.si/view/2201883) |
-| `[DKB] Yozakura-san Chi no Daisakusen - S02E24 [1080p][END][HEVC x26...` | **759.37 MB** | [🌐 Tosho](https://animetosho.net/view/714944) • [🐱 Nyaa](https://nyaa.si/view/2201882) |
-| `[DKB] Ao no Hako - S02E12 [1080p][END][HEVC x265 10bit][Dual-Audio]...` | **586.04 MB** | [🌐 Tosho](https://animetosho.net/view/714942) • [🐱 Nyaa](https://nyaa.si/view/2201881) |
-| `[Judas] Dia no Ace (Ace of the Diamond) - S04E25 [1080p][HEVC x265 ...` | **217.78 MB** | [🌐 Tosho](https://animetosho.net/view/714941) • [🐱 Nyaa](https://nyaa.si/view/2201880) |
-| `The Last Blossom | Housenka 2025 REPACK 1080p NF WEB-DL DDP5.1 H.26...` | **3629.42 MB** | [🌐 Tosho](https://animetosho.net/view/714940) • [🐱 Nyaa](https://nyaa.si/view/2201879) |
-| `[ASW] Ace of Diamond Act II S2 - 25 [1080p HEVC x265 10Bit][AAC]` | **230.96 MB** | [🌐 Tosho](https://animetosho.net/view/714939) • [🐱 Nyaa](https://nyaa.si/view/2201877) |
-| `[ASW] Dragon Ball Super - Beerus - 12 [1080p HEVC x265 10Bit][AAC]` | **448.84 MB** | [🌐 Tosho](https://animetosho.net/view/714938) • [🐱 Nyaa](https://nyaa.si/view/2201873) |
-| `[Judas] Tensei Kizoku, Kantei Skill de Nariagaru (As a Reincarnated...` | **217.78 MB** | [🌐 Tosho](https://animetosho.net/view/714937) • [🐱 Nyaa](https://nyaa.si/view/2201871) |
-| `[ASW] Hotel Inhumans S2 - 13 [1080p HEVC x265 10Bit][AAC]` | **259.39 MB** | [🌐 Tosho](https://animetosho.net/view/714935) • [🐱 Nyaa](https://nyaa.si/view/2201867) |
-| `[LeoSubs] The Demon Hunter - S03E40 (Episode 109) - 1080p HEVC 10Bi...` | **934.94 MB** | [🌐 Tosho](https://animetosho.net/view/714936) • [🐱 Nyaa](https://nyaa.si/view/2201866) |
-| `[TSPlease] BanG Dream Ave Mujica prima aurora (2026) 1080p BluRay O...` | **6459.08 MB** | [🌐 Tosho](https://animetosho.net/view/714933) • [🐱 Nyaa](https://nyaa.si/view/2201864) |
-| `[Judas] Dragon Ball Super - Beerus - S01E12 [1080p][HEVC x265 10bit...` | **404.20 MB** | [🌐 Tosho](https://animetosho.net/view/714932) • [🐱 Nyaa](https://nyaa.si/view/2201862) |
+| `[Judas] #Zombie Sagashitemasu (#I`m Looking for a Zombie) (Season 0...` | **4165.56 MB** | [🌐 Tosho](https://animetosho.net/view/714981) • [🐱 Nyaa](https://nyaa.si/view/2201932) |
+| `[Judas] Yowaki Max Reijou na no ni, Ratsuwan Kon'yakusha-sama no Ka...` | **2698.78 MB** | [🌐 Tosho](https://animetosho.net/view/714980) • [🐱 Nyaa](https://nyaa.si/view/2201931) |
+| `[SubsNoJutsu] A Certain Dark Item - S01E11 (1080p WEB x265 AAC) [CA...` | **284.09 MB** | [🌐 Tosho](https://animetosho.net/view/714979) • [🐱 Nyaa](https://nekobt.to/torrents/16056975506948) |
+| `[Judas] Vertex Force (Season 01) [1080p][HEVC x265 10bit][Multi-Sub...` | **6127.59 MB** | [🌐 Tosho](https://animetosho.net/view/714978) • [🐱 Nyaa](https://nyaa.si/view/2201930) |
+| `[Judas] Uchi no Otouto-domo ga Sumimasen (Please Excuse My Younger ...` | **6878.97 MB** | [🌐 Tosho](https://animetosho.net/view/714977) • [🐱 Nyaa](https://nyaa.si/view/2201929) |
+| `[Judas] Romelia Senki (Romelia War Chronicle) (Season 01) [1080p][H...` | **3768.41 MB** | [🌐 Tosho](https://animetosho.net/view/714975) • [🐱 Nyaa](https://nyaa.si/view/2201928) |
+| `[Judas] Ojisan wa Kawaii Mono ga Osuki (Uncle`s Obsession with Cute...` | **2289.69 MB** | [🌐 Tosho](https://animetosho.net/view/714976) • [🐱 Nyaa](https://nyaa.si/view/2201927) |
+| `[Judas] Seitokai ni mo Ana wa Aru! {Even the Student Council Has It...` | **231.80 MB** | [🌐 Tosho](https://animetosho.net/view/714974) • [🐱 Nyaa](https://nyaa.si/view/2201926) |
+| `[Yozakura] Seitokai ni mo Ana wa Aru! - S01E02 [BD 1080p 10bit HEVC...` | **514.80 MB** | [🌐 Tosho](https://animetosho.net/view/714973) • [🐱 Nyaa](https://nyaa.si/view/2201924) |
+| `[Trix] Blue Box S02E12 1080p NF WEB-DL Opus2.0 AV1 (Multi-Audio / D...` | **211.69 MB** | [🌐 Tosho](https://animetosho.net/view/714972) • [🐱 Nyaa](https://nyaa.si/view/2201922) |
+| `Dragon.Ball.Super.Beerus.S01E12.CR.1080p.WEBRip.10bits.x265-Rapta` | **265.28 MB** | [🌐 Tosho](https://animetosho.net/view/714971) • [🐱 Nyaa](https://nyaa.si/view/2201921) |
+| `[Anime Time] The World's Strongest Witch - S01E03 [1080p][HEVC 10bi...` | **669.48 MB** | [🌐 Tosho](https://animetosho.net/view/714969) • [🐱 Nyaa](https://nyaa.si/view/2201920) |
+| `[Anime Time] The World's Strongest Witch - S01E02 [1080p][HEVC 10bi...` | **662.92 MB** | [🌐 Tosho](https://animetosho.net/view/714970) • [🐱 Nyaa](https://nyaa.si/view/2201919) |
+| `[Anime Time] The World's Strongest Witch - S01E01 [1080p][HEVC 10bi...` | **696.21 MB** | [🌐 Tosho](https://animetosho.net/view/714968) • [🐱 Nyaa](https://nyaa.si/view/2201918) |
+| `[SubsNoJutsu] Firefly Wedding - S01E12 (1080p WEB x265 AAC) [5B4EDF95]` | **331.48 MB** | [🌐 Tosho](https://animetosho.net/view/714967) • [🐱 Nyaa](https://nekobt.to/torrents/16055571294983) |
 
 ---
 <div align="center">
