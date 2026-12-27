@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-14.49.45_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-21.53.05_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Doomdos] - Wan Xiang Zhi Wang - S01E03 [1080p IQ WEB-DL] [Absolute...` | **403.52 MB** | [🌐 Tosho](https://animetosho.net/view/714806) • [🐱 Nyaa](https://nyaa.si/view/2201680) |
-| `[Doomdos] - Wan Xiang Zhi Wang - S01E02 [1080p IQ WEB-DL] [Absolute...` | **481.66 MB** | [🌐 Tosho](https://animetosho.net/view/714804) • [🐱 Nyaa](https://nyaa.si/view/2201678) |
-| `[Doomdos] - Wan Xiang Zhi Wang - S01E01 [1080p IQ WEB-DL] [Absolute...` | **464.07 MB** | [🌐 Tosho](https://animetosho.net/view/714802) • [🐱 Nyaa](https://nyaa.si/view/2201675) |
-| `[SubsPlease] Uchi no Otouto-domo ga Sumimasen (01-24) (1080p) [Batch]` | **30898.67 MB** | [🌐 Tosho](https://animetosho.net/view/714799) • [🐱 Nyaa](https://nyaa.si/view/2201674) |
-| `[Doomdos] - Black Clover - S02E12 [1080p IQ WEB-DL]` | **419.57 MB** | [🌐 Tosho](https://animetosho.net/view/714796) • [🐱 Nyaa](https://nyaa.si/view/2201658) |
-| `[Doomdos] - Seitokai ni mo Ana wa Aru! - S01E12 [1080p IQ WEB-DL] [...` | **195.77 MB** | [🌐 Tosho](https://animetosho.net/view/714792) • [🐱 Nyaa](https://nyaa.si/view/2201653) |
-| `[Doomdos] - Seitokai ni mo Ana wa Aru! - S01E11 [1080p IQ WEB-DL] [...` | **213.60 MB** | [🌐 Tosho](https://animetosho.net/view/714790) • [🐱 Nyaa](https://nyaa.si/view/2201651) |
-| `[Doomdos] - AOTU Shijie Reborn - S01E06 [1080p BILIBILI COM WEB-DL]...` | **359.84 MB** | [🌐 Tosho](https://animetosho.net/view/714787) • [🐱 Nyaa](https://nyaa.si/view/2201648) |
-| `[Doomdos] - AOTU Shijie Reborn - S01E05 [1080p BILIBILI COM WEB-DL]...` | **378.03 MB** | [🌐 Tosho](https://animetosho.net/view/714785) • [🐱 Nyaa](https://nyaa.si/view/2201646) |
-| `[Doomdos] - Zeri Feisheng - S01E26 [1080p IQ WEB-DL] [A Good Day to...` | **428.12 MB** | [🌐 Tosho](https://animetosho.net/view/714784) • [🐱 Nyaa](https://nyaa.si/view/2201645) |
-| `[Doomdos] - AOTU Shijie Reborn - S01E04 [1080p BILIBILI COM WEB-DL]...` | **356.38 MB** | [🌐 Tosho](https://animetosho.net/view/714782) • [🐱 Nyaa](https://nyaa.si/view/2201643) |
-| `[Doomdos] - Da Zhuzai - S01E105 [1080p IQ WEB-DL] [The Great Ruler]` | **502.01 MB** | [🌐 Tosho](https://animetosho.net/view/714779) • [🐱 Nyaa](https://nyaa.si/view/2201641) |
-| `[Doomdos] - Ling Wu Dalu - S01E244 [1080p IQ WEB-DL] [Lingwu Contin...` | **179.99 MB** | [🌐 Tosho](https://animetosho.net/view/714777) • [🐱 Nyaa](https://nyaa.si/view/2201636) |
-| `[Doomdos] - Black Clover - S02E13 [1080p BILIBILI INTERNATIONAL WEB...` | **369.89 MB** | [🌐 Tosho](https://animetosho.net/view/714775) • [🐱 Nyaa](https://nyaa.si/view/2201632) |
-| `[Doomdos] - Hotaru no Yomeiri - S01E12 [1080p BILIBILI INTERNATIONA...` | **267.81 MB** | [🌐 Tosho](https://animetosho.net/view/714774) • [🐱 Nyaa](https://nyaa.si/view/2201631) |
+| `[LeoSubs] The Demon Hunter - S03E27-S03E33 [Episode 96-102] - 1080p...` | **7274.33 MB** | [🌐 Tosho](https://animetosho.net/view/714889) • [🐱 Nyaa](https://nyaa.si/view/2201794) |
+| `[Shridhuu][1080p] Tales of Herding Gods - 牧神记 - Mushen Ji - EP001-052` | **50230.25 MB** | [🌐 Tosho](https://animetosho.net/view/714888) • [🐱 Nyaa](https://nyaa.si/view/2201792) |
+| `[ASW] Saikyosoubi - 13 [1080p HEVC x265 10Bit][AAC]` | **222.70 MB** | [🌐 Tosho](https://animetosho.net/view/714887) • [🐱 Nyaa](https://nyaa.si/view/2201791) |
+| `Full Clearing Another World under a Goddess with Zero Believers S01...` | **948.64 MB** | [🌐 Tosho](https://animetosho.net/view/714884) • [🐱 Nyaa](https://nekobt.to/torrents/16049266372619) |
+| `[AnoZu] Full Clearing Another World under a Goddess with Zero Belie...` | **913.78 MB** | [🌐 Tosho](https://animetosho.net/view/714883) • [🐱 Nyaa](https://nekobt.to/torrents/16049245461514) |
+| `Full Clearing Another World under a Goddess with Zero Believers S01...` | **919.12 MB** | [🌐 Tosho](https://animetosho.net/view/714882) • [🐱 Nyaa](https://nyaa.si/view/2201785) |
+| `[SubsPlease] Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku...` | **898.63 MB** | [🌐 Tosho](https://animetosho.net/view/714878) • [🐱 Nyaa](https://nyaa.si/view/2201784) |
+| `Full Clearing Another World under a Goddess with Zero Believers S01...` | **892.94 MB** | [🌐 Tosho](https://animetosho.net/view/714879) • [🐱 Nyaa](https://nekobt.to/torrents/16049221414669) |
+| `[ToonsHub] Full Clearing Another World under a Goddess with Zero Be...` | **937.21 MB** | [🌐 Tosho](https://animetosho.net/view/714880) • [🐱 Nyaa](https://nyaa.si/view/2201782) |
+| `[Erai-raws] Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku ...` | **898.72 MB** | [🌐 Tosho](https://animetosho.net/view/714877) • [🐱 Nyaa](https://nekobt.to/torrents/16049215662606) |
+| `[Onalrie] Mezametara Saikyou Soubi to Uchuusenmochi Datta node - S0...` | **189.51 MB** | [🌐 Tosho](https://animetosho.net/view/714873) • [🐱 Nyaa](https://onalrie.app/torrent/4472e39a-781c-46e0-a5fa-d1f3bb96c7d5) |
+| `[Yameii] Reborn as a Space Mercenary: I Woke Up Piloting the Strong...` | **830.30 MB** | [🌐 Tosho](https://animetosho.net/view/714871) • [🐱 Nyaa](https://nyaa.si/view/2201775) |
+| `[ToonsHub] Reborn as a Space Mercenary I Woke Up Piloting the Stron...` | **1012.72 MB** | [🌐 Tosho](https://animetosho.net/view/714872) • [🐱 Nyaa](https://nyaa.si/view/2201774) |
+| `Reborn as a Space Mercenary I Woke Up Piloting the Strongest Starsh...` | **895.46 MB** | [🌐 Tosho](https://animetosho.net/view/714869) • [🐱 Nyaa](https://nekobt.to/torrents/16048811089922) |
+| `[AnoZu] Reborn as a Space Mercenary: I Woke Up Piloting the Stronge...` | **895.88 MB** | [🌐 Tosho](https://animetosho.net/view/714868) • [🐱 Nyaa](https://nekobt.to/torrents/16048805234442) |
 
 ---
 <div align="center">

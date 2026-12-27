@@ -1,5 +1,5 @@
 {
-  "last_update": "27/12/2026, 14.49.45",
+  "last_update": "27/12/2026, 21.53.05",
   "data": [
     {
       "id": 21,
@@ -53,23 +53,6 @@
       }
     },
     {
-      "id": 186541,
-      "title": {
-        "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai"
-      },
-      "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg"
-      },
-      "episodes": 13,
-      "studios": {
-        "nodes": [
-          {
-            "name": "studio A-CAT"
-          }
-        ]
-      }
-    },
-    {
       "id": 206814,
       "title": {
         "romaji": "Dragon Ball Super: Beerus"
@@ -82,23 +65,6 @@
         "nodes": [
           {
             "name": "Toei Animation"
-          }
-        ]
-      }
-    },
-    {
-      "id": 205896,
-      "title": {
-        "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku"
-      },
-      "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg"
-      },
-      "episodes": 12,
-      "studios": {
-        "nodes": [
-          {
-            "name": "HORNETS"
           }
         ]
       }
@@ -167,6 +133,40 @@
         "nodes": [
           {
             "name": "Production I.G"
+          }
+        ]
+      }
+    },
+    {
+      "id": 118123,
+      "title": {
+        "romaji": "Holo no Graffiti"
+      },
+      "coverImage": {
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png"
+      },
+      "episodes": null,
+      "studios": {
+        "nodes": [
+          {
+            "name": "Cover Corp"
+          }
+        ]
+      }
+    },
+    {
+      "id": 178868,
+      "title": {
+        "romaji": "Magic Knight Rayearth (2026)"
+      },
+      "coverImage": {
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178868-mfp0HIHNJNAm.jpg"
+      },
+      "episodes": null,
+      "studios": {
+        "nodes": [
+          {
+            "name": "E&H Production"
           }
         ]
       }
