@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-05.17.26_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-08.41.02_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,6 +33,12 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[AnoZu] Star Detective Precure! S01E47 1080p CR WEB-DL AAC 2.0 H.26...` | **871.21 MB** | [🌐 Tosho](https://animetosho.net/view/714729) • [🐱 Nyaa](https://nyaa.si/view/2201483) |
+| `[SubsPlease] Meitantei Precure! - 47 (1080p) [D2C2E31D].mkv` | **876.93 MB** | [🌐 Tosho](https://animetosho.net/view/714727) • [🐱 Nyaa](https://nyaa.si/view/2201482) |
+| `[Erai-raws] Meitantei Precure - 47 [1080p CR WEB-DL AVC AAC][1596B83C]` | **872.18 MB** | [🌐 Tosho](https://animetosho.net/view/714725) • [🐱 Nyaa](https://nyaa.si/view/2201479) |
+| `[AnoZu] Magical Explorer S01 1080p CR WEB-DL Dual-Audio DDP 2.0 H.2...` | **16968.23 MB** | [🌐 Tosho](https://animetosho.net/view/714723) • [🐱 Nyaa](https://nyaa.si/view/2201454) |
+| `[Judas] Black Clover - S02E13 [1080p][HEVC x265 10bit][Multi-Subs] ...` | **484.64 MB** | [🌐 Tosho](https://animetosho.net/view/714722) • [🐱 Nyaa](https://nyaa.si/view/2201443) |
+| `[AnoZu] Im Looking for a Zombie S01 1080p CR WEB-DL Dual-Audio DDP ...` | **16151.77 MB** | [🌐 Tosho](https://animetosho.net/view/714721) • [🐱 Nyaa](https://nyaa.si/view/2201442) |
 | `BanG Dream! Ave Mujica prima aurora (2026) 1080p Blu-ray Remux AVC ...` | **13018.37 MB** | [🌐 Tosho](https://animetosho.net/view/714720) • [🐱 Nyaa](https://nyaa.si/view/2201436) |
 | `[Buzz-Subs] Black Clover (2017) S02E13 (1080p Web-Encode AV1) [Eng-...` | **515.27 MB** | [🌐 Tosho](https://animetosho.net/view/714715) • [🐱 Nyaa](https://nekobt.to/torrents/16031821819401) |
 | `[Buzz-Subs] Black Clover (2017) S02E13 (1080p CR WEB-DL AAC H.264) ...` | **1727.59 MB** | [🌐 Tosho](https://animetosho.net/view/714713) • [🐱 Nyaa](https://nekobt.to/torrents/16031790336008) |
@@ -42,12 +48,6 @@
 | `[Judas] Dark Summoner to Dekite Iru (I'm Dating a Dark Summoner) [U...` | **139.10 MB** | [🌐 Tosho](https://animetosho.net/view/714709) • [🐱 Nyaa](https://nyaa.si/view/2201419) |
 | `[Judas] Dark Summoner to Dekite Iru (I'm Dating a Dark Summoner) [U...` | **164.96 MB** | [🌐 Tosho](https://animetosho.net/view/714710) • [🐱 Nyaa](https://nyaa.si/view/2201417) |
 | `The Seven Knights of the Marronnier Kingdom S01E12 MULTi 1080p AMZN...` | **441.70 MB** | [🌐 Tosho](https://animetosho.net/view/714708) • [🐱 Nyaa](https://nekobt.to/torrents/16030895251969) |
-| `The Seven Knights of the Marronnier Kingdom S01E12 MULTi 1080p AMZN...` | **1085.05 MB** | [🌐 Tosho](https://animetosho.net/view/714707) • [🐱 Nyaa](https://nekobt.to/torrents/16030883820042) |
-| `The Seven Knights of the Marronnier Kingdom S01E12 MULTi 1080p AMZN...` | **297.05 MB** | [🌐 Tosho](https://animetosho.net/view/714706) • [🐱 Nyaa](https://nekobt.to/torrents/16030870115333) |
-| `[TSPlease] The Ramparts of Ice S02E12 1080p DSNP WEB-DL DUAL DDP2.0...` | **745.04 MB** | [🌐 Tosho](https://animetosho.net/view/714705) • [🐱 Nyaa](https://nekobt.to/torrents/16030759011849) |
-| `[DKB] Black Clover - S02E13 [1080p][END][HEVC x265 10bit][Multi-Sub...` | **803.17 MB** | [🌐 Tosho](https://animetosho.net/view/714704) • [🐱 Nyaa](https://nyaa.si/view/2201411) |
-| `[ToonsHub] Even the Student Council Has Its Holes S01E09 1080p UNCE...` | **716.16 MB** | [🌐 Tosho](https://animetosho.net/view/714701) • [🐱 Nyaa](https://nekobt.to/torrents/16030407322376) |
-| `[ToonsHub] Even the Student Council Has Its Holes S01E12 1080p UNCE...` | **284.86 MB** | [🌐 Tosho](https://animetosho.net/view/714700) • [🐱 Nyaa](https://nyaa.si/view/2201403) |
 
 ---
 <div align="center">
