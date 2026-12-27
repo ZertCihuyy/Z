@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-08.41.02_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-14.49.45_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -33,21 +33,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[AnoZu] Star Detective Precure! S01E47 1080p CR WEB-DL AAC 2.0 H.26...` | **871.21 MB** | [🌐 Tosho](https://animetosho.net/view/714729) • [🐱 Nyaa](https://nyaa.si/view/2201483) |
-| `[SubsPlease] Meitantei Precure! - 47 (1080p) [D2C2E31D].mkv` | **876.93 MB** | [🌐 Tosho](https://animetosho.net/view/714727) • [🐱 Nyaa](https://nyaa.si/view/2201482) |
-| `[Erai-raws] Meitantei Precure - 47 [1080p CR WEB-DL AVC AAC][1596B83C]` | **872.18 MB** | [🌐 Tosho](https://animetosho.net/view/714725) • [🐱 Nyaa](https://nyaa.si/view/2201479) |
-| `[AnoZu] Magical Explorer S01 1080p CR WEB-DL Dual-Audio DDP 2.0 H.2...` | **16968.23 MB** | [🌐 Tosho](https://animetosho.net/view/714723) • [🐱 Nyaa](https://nyaa.si/view/2201454) |
-| `[Judas] Black Clover - S02E13 [1080p][HEVC x265 10bit][Multi-Subs] ...` | **484.64 MB** | [🌐 Tosho](https://animetosho.net/view/714722) • [🐱 Nyaa](https://nyaa.si/view/2201443) |
-| `[AnoZu] Im Looking for a Zombie S01 1080p CR WEB-DL Dual-Audio DDP ...` | **16151.77 MB** | [🌐 Tosho](https://animetosho.net/view/714721) • [🐱 Nyaa](https://nyaa.si/view/2201442) |
-| `BanG Dream! Ave Mujica prima aurora (2026) 1080p Blu-ray Remux AVC ...` | **13018.37 MB** | [🌐 Tosho](https://animetosho.net/view/714720) • [🐱 Nyaa](https://nyaa.si/view/2201436) |
-| `[Buzz-Subs] Black Clover (2017) S02E13 (1080p Web-Encode AV1) [Eng-...` | **515.27 MB** | [🌐 Tosho](https://animetosho.net/view/714715) • [🐱 Nyaa](https://nekobt.to/torrents/16031821819401) |
-| `[Buzz-Subs] Black Clover (2017) S02E13 (1080p CR WEB-DL AAC H.264) ...` | **1727.59 MB** | [🌐 Tosho](https://animetosho.net/view/714713) • [🐱 Nyaa](https://nekobt.to/torrents/16031790336008) |
-| `[Anime Time] Kingdom (S01+S02+S03+S04+S05+S06) [1080p][HEVC 10bit x...` | **66952.93 MB** | [🌐 Tosho](https://animetosho.net/view/714714) • [🐱 Nyaa](https://nyaa.si/view/2201425) |
-| `Detective Conan S01E1225 1080p NF WEB-DL AAC2.0 H.264-VARYG (Meitan...` | **765.98 MB** | [🌐 Tosho](https://animetosho.net/view/714712) • [🐱 Nyaa](https://nyaa.si/view/2201423) |
-| `[SubsMix] A Tale of the Secret Saint - Season 01 (S01) (WEB 1080p A...` | **16197.65 MB** | [🌐 Tosho](https://animetosho.net/view/714711) • [🐱 Nyaa](https://nyaa.si/view/2201420) |
-| `[Judas] Dark Summoner to Dekite Iru (I'm Dating a Dark Summoner) [U...` | **139.10 MB** | [🌐 Tosho](https://animetosho.net/view/714709) • [🐱 Nyaa](https://nyaa.si/view/2201419) |
-| `[Judas] Dark Summoner to Dekite Iru (I'm Dating a Dark Summoner) [U...` | **164.96 MB** | [🌐 Tosho](https://animetosho.net/view/714710) • [🐱 Nyaa](https://nyaa.si/view/2201417) |
-| `The Seven Knights of the Marronnier Kingdom S01E12 MULTi 1080p AMZN...` | **441.70 MB** | [🌐 Tosho](https://animetosho.net/view/714708) • [🐱 Nyaa](https://nekobt.to/torrents/16030895251969) |
+| `[Doomdos] - Wan Xiang Zhi Wang - S01E03 [1080p IQ WEB-DL] [Absolute...` | **403.52 MB** | [🌐 Tosho](https://animetosho.net/view/714806) • [🐱 Nyaa](https://nyaa.si/view/2201680) |
+| `[Doomdos] - Wan Xiang Zhi Wang - S01E02 [1080p IQ WEB-DL] [Absolute...` | **481.66 MB** | [🌐 Tosho](https://animetosho.net/view/714804) • [🐱 Nyaa](https://nyaa.si/view/2201678) |
+| `[Doomdos] - Wan Xiang Zhi Wang - S01E01 [1080p IQ WEB-DL] [Absolute...` | **464.07 MB** | [🌐 Tosho](https://animetosho.net/view/714802) • [🐱 Nyaa](https://nyaa.si/view/2201675) |
+| `[SubsPlease] Uchi no Otouto-domo ga Sumimasen (01-24) (1080p) [Batch]` | **30898.67 MB** | [🌐 Tosho](https://animetosho.net/view/714799) • [🐱 Nyaa](https://nyaa.si/view/2201674) |
+| `[Doomdos] - Black Clover - S02E12 [1080p IQ WEB-DL]` | **419.57 MB** | [🌐 Tosho](https://animetosho.net/view/714796) • [🐱 Nyaa](https://nyaa.si/view/2201658) |
+| `[Doomdos] - Seitokai ni mo Ana wa Aru! - S01E12 [1080p IQ WEB-DL] [...` | **195.77 MB** | [🌐 Tosho](https://animetosho.net/view/714792) • [🐱 Nyaa](https://nyaa.si/view/2201653) |
+| `[Doomdos] - Seitokai ni mo Ana wa Aru! - S01E11 [1080p IQ WEB-DL] [...` | **213.60 MB** | [🌐 Tosho](https://animetosho.net/view/714790) • [🐱 Nyaa](https://nyaa.si/view/2201651) |
+| `[Doomdos] - AOTU Shijie Reborn - S01E06 [1080p BILIBILI COM WEB-DL]...` | **359.84 MB** | [🌐 Tosho](https://animetosho.net/view/714787) • [🐱 Nyaa](https://nyaa.si/view/2201648) |
+| `[Doomdos] - AOTU Shijie Reborn - S01E05 [1080p BILIBILI COM WEB-DL]...` | **378.03 MB** | [🌐 Tosho](https://animetosho.net/view/714785) • [🐱 Nyaa](https://nyaa.si/view/2201646) |
+| `[Doomdos] - Zeri Feisheng - S01E26 [1080p IQ WEB-DL] [A Good Day to...` | **428.12 MB** | [🌐 Tosho](https://animetosho.net/view/714784) • [🐱 Nyaa](https://nyaa.si/view/2201645) |
+| `[Doomdos] - AOTU Shijie Reborn - S01E04 [1080p BILIBILI COM WEB-DL]...` | **356.38 MB** | [🌐 Tosho](https://animetosho.net/view/714782) • [🐱 Nyaa](https://nyaa.si/view/2201643) |
+| `[Doomdos] - Da Zhuzai - S01E105 [1080p IQ WEB-DL] [The Great Ruler]` | **502.01 MB** | [🌐 Tosho](https://animetosho.net/view/714779) • [🐱 Nyaa](https://nyaa.si/view/2201641) |
+| `[Doomdos] - Ling Wu Dalu - S01E244 [1080p IQ WEB-DL] [Lingwu Contin...` | **179.99 MB** | [🌐 Tosho](https://animetosho.net/view/714777) • [🐱 Nyaa](https://nyaa.si/view/2201636) |
+| `[Doomdos] - Black Clover - S02E13 [1080p BILIBILI INTERNATIONAL WEB...` | **369.89 MB** | [🌐 Tosho](https://animetosho.net/view/714775) • [🐱 Nyaa](https://nyaa.si/view/2201632) |
+| `[Doomdos] - Hotaru no Yomeiri - S01E12 [1080p BILIBILI INTERNATIONA...` | **267.81 MB** | [🌐 Tosho](https://animetosho.net/view/714774) • [🐱 Nyaa](https://nyaa.si/view/2201631) |
 
 ---
 <div align="center">

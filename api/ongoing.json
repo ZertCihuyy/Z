@@ -1,5 +1,5 @@
 {
-  "last_update": "27/12/2026, 08.41.02",
+  "last_update": "27/12/2026, 14.49.45",
   "data": [
     {
       "id": 21,
@@ -31,23 +31,6 @@
         "nodes": [
           {
             "name": "TMS Entertainment"
-          }
-        ]
-      }
-    },
-    {
-      "id": 189123,
-      "title": {
-        "romaji": "Ao no Hako Season 2"
-      },
-      "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg"
-      },
-      "episodes": 12,
-      "studios": {
-        "nodes": [
-          {
-            "name": "Electric Circus"
           }
         ]
       }
@@ -167,6 +150,23 @@
         "nodes": [
           {
             "name": "Shin-Ei Animation"
+          }
+        ]
+      }
+    },
+    {
+      "id": 203275,
+      "title": {
+        "romaji": "Demons' Crest"
+      },
+      "coverImage": {
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
+      },
+      "episodes": null,
+      "studios": {
+        "nodes": [
+          {
+            "name": "Production I.G"
           }
         ]
       }
