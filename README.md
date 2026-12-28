@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-17.28.17_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-04.01.26_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -9,33 +9,32 @@
 
 ---
 
-### 📅 Jadwal Rilis Hari Ini: **Senin**
+### 📅 Jadwal Rilis Hari Ini: **Selasa**
 | Poster | Jam (WIB) | Judul Anime | Genre |
 | :---: | :---: | --- | --- |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137653-1wHbCVvABGOr.png" width="45" style="border-radius: 4px;"> | `09.00` | **[Xian Ni](https://anilist.co/anime/137653)** | *Action, Adventure, Drama, Fantasy* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218938-i29Q90gbQcZQ.png" width="45" style="border-radius: 4px;"> | `16.00` | **[Hotaru no Yomeiri: Choitashi](https://anilist.co/anime/218938)** | *Comedy, Romance* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg" width="45" style="border-radius: 4px;"> | `21.00` | **[PSYЯEN](https://anilist.co/anime/204011)** | *Action, Adventure, Sci-Fi* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187990-tNyQPmr9TkYi.png" width="45" style="border-radius: 4px;"> | `21.00` | **[Battle Spirits [Re] Zekkai no Kuu](https://anilist.co/anime/187990)** | *Action, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202282-gGj9USPkRIJ6.jpg" width="45" style="border-radius: 4px;"> | `22.00` | **[Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW](https://anilist.co/anime/202282)** | *Adventure, Fantasy* |
 
 ### 📥 Rilisan Terbaru (1080p)
 > *Otomatis dipindai dari database Animetosho XYZ & Nyaa.*
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Onalrie] Diamond no Ace Act II S02 Part 2 - E12 [1080p WEBRip AV1]...` | **194.45 MB** | [🌐 Tosho](https://animetosho.net/view/715033) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2181070) |
-| `[Darkmahou] The Last Blossom (2025) [1080p NF WEB-DL H.264][PT-BR]` | **3630.61 MB** | [🌐 Tosho](https://animetosho.net/view/715032) • [🐱 Nyaa](https://nekobt.to/torrents/16066949251334) |
-| `[Onalrie] Marronnier Oukoku no Shichinin no Kishi - S01E12 [1080p W...` | **408.11 MB** | [🌐 Tosho](https://animetosho.net/view/715031) • [🐱 Nyaa](https://onalrie.app/torrent/c7d5c98c-6d6b-48fe-81b7-7962c649229b) |
-| `[Onalrie] Hotel Inhumans - S02E13 [1080p WEBRip AV1]` | **230.15 MB** | [🌐 Tosho](https://animetosho.net/view/715030) • [🐱 Nyaa](https://onalrie.app/torrent/f1beef3e-f378-42df-b069-0be1a6cbf212) |
-| `[Onalrie] Meitantei Precure - S01E47 [1080p WEBRip AV1]` | **502.93 MB** | [🌐 Tosho](https://animetosho.net/view/715029) • [🐱 Nyaa](https://onalrie.app/torrent/5bed2d79-0528-4014-908e-ab91329ce1a4) |
-| `[Onalrie] Ao no Hako - S02E12 [1080p WEBRip AV1]` | **366.70 MB** | [🌐 Tosho](https://animetosho.net/view/715028) • [🐱 Nyaa](https://onalrie.app/torrent/d77b595c-af81-45bd-b513-3fe27001a7c5) |
-| `[LuckFansubs] Seitokai ni mo Ana wa Aru S01E12 1080p WEB-DL [PT-BR ...` | **667.73 MB** | [🌐 Tosho](https://animetosho.net/view/715026) • [🐱 Nyaa](https://nekobt.to/torrents/16063104254210) |
-| `[Erai-raws] Diamond no Ace: Act II Second Season Part 2 - 12 [1080p...` | **275.61 MB** | [🌐 Tosho](https://animetosho.net/view/715024) • [🐱 Nyaa](https://nyaa.si/view/2201998) |
-| `[Erai-raws] Marronnier Oukoku no Shichinin no Kishi - 12 [1080p AMZ...` | **431.19 MB** | [🌐 Tosho](https://animetosho.net/view/715025) • [🐱 Nyaa](https://nyaa.si/view/2201997) |
-| `Star Detective Precure S01E47 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.26...` | **871.24 MB** | [🌐 Tosho](https://animetosho.net/view/715023) • [🐱 Nyaa](https://nekobt.to/torrents/16062097839371) |
-| `[Mr. Yosha] Dragon Ball Super Beerus - S01E12 (CR WEB 1080p DDP 2.0...` | **1534.67 MB** | [🌐 Tosho](https://animetosho.net/view/715020) • [🐱 Nyaa](https://nyaa.si/view/2201988) |
-| `[Anime Time] The World's Strongest Witch - S01E09 [1080p][HEVC 10bi...` | **660.17 MB** | [🌐 Tosho](https://animetosho.net/view/715019) • [🐱 Nyaa](https://nyaa.si/view/2201982) |
-| `[Anime Time] The World's Strongest Witch - S01E08 [1080p][HEVC 10bi...` | **685.43 MB** | [🌐 Tosho](https://animetosho.net/view/715018) • [🐱 Nyaa](https://nyaa.si/view/2201981) |
-| `[Anime Time] The World's Strongest Witch - S01E07 [1080p][HEVC 10bi...` | **686.77 MB** | [🌐 Tosho](https://animetosho.net/view/715017) • [🐱 Nyaa](https://nyaa.si/view/2201980) |
-| `[Erai-raws] Meitantei Precure - 47 [1080p CR WEBRip HEVC AAC][Multi...` | **651.52 MB** | [🌐 Tosho](https://animetosho.net/view/715014) • [🐱 Nyaa](https://nekobt.to/torrents/16059686103552) |
+| `[Erai-raws] Psyren - 10 [1080p CR WEBRip HEVC AAC][MultiSub][DA09A1D1]` | **431.04 MB** | [🌐 Tosho](https://animetosho.net/view/715139) • [🐱 Nyaa](https://nekobt.to/torrents/16077214936840) |
+| `The Ramparts of Ice S02 1080p NF WEB-DL MULTi AAC2.0 H.264-VARYG (K...` | **16759.87 MB** | [🌐 Tosho](https://animetosho.net/view/715138) • [🐱 Nyaa](https://nyaa.si/view/2202180) |
+| `Urusei Yatsura 2022 S02E01 Fantasy Balloon Gum-Love Knows No Barrie...` | **1635.98 MB** | [🌐 Tosho](https://animetosho.net/view/715137) • [🐱 Nyaa](https://nyaa.si/view/2202179) |
+| `[VARYG] The Ramparts of Ice S02 1080p NF DUAL WEB-DL AAC2.0 H.264 (...` | **11816.59 MB** | [🌐 Tosho](https://animetosho.net/view/715136) • [🐱 Nyaa](https://nekobt.to/torrents/16076987413263) |
+| `[BlackRabbit] That Time I Got Reincarnated as a Slime (2018) - S01 ...` | **9310.67 MB** | [🌐 Tosho](https://animetosho.net/view/715134) • [🐱 Nyaa](https://nekobt.to/torrents/16076778083847) |
+| `[ItaRemuxxer] Clannad S01E15 [1080p BluRay x265] [Sub-ITA].mkv` | **1152.90 MB** | [🌐 Tosho](https://animetosho.net/view/715129) • [🐱 Nyaa](https://animetosho.net/view/715129) |
+| `[ItaRemuxxer] Clannad S01E14 [1080p BluRay x265] [Sub-ITA].mkv` | **1074.03 MB** | [🌐 Tosho](https://animetosho.net/view/715128) • [🐱 Nyaa](https://animetosho.net/view/715128) |
+| `[ItaRemuxxer] Clannad S01E13 [1080p BluRay x265] [Sub-ITA].mkv` | **945.26 MB** | [🌐 Tosho](https://animetosho.net/view/715127) • [🐱 Nyaa](https://animetosho.net/view/715127) |
+| `[ItaRemuxxer] Clannad S01E12 [1080p BluRay x265] [Sub-ITA].mkv` | **1137.60 MB** | [🌐 Tosho](https://animetosho.net/view/715126) • [🐱 Nyaa](https://animetosho.net/view/715126) |
+| `[ItaRemuxxer] Clannad S01E11 [1080p BluRay x265] [Sub-ITA].mkv` | **878.88 MB** | [🌐 Tosho](https://animetosho.net/view/715124) • [🐱 Nyaa](https://animetosho.net/view/715124) |
+| `[Trix] Blue Box S02 (Batch) 1080p NF WEB-DL Opus2.0 AV1 (Multi-Audi...` | **2491.21 MB** | [🌐 Tosho](https://animetosho.net/view/715125) • [🐱 Nyaa](https://nekobt.to/torrents/16076516579334) |
+| `[MariMax] Maomao's Diaries (The Apothecary Diaries Mini Anime) S03E...` | **126.59 MB** | [🌐 Tosho](https://animetosho.net/view/715123) • [🐱 Nyaa](https://nekobt.to/torrents/16076422970638) |
+| `[Trix] The Ramparts of Ice S02 (Batch) 1080p NF WEB-DL AAC2.0 AV1 (...` | **2306.60 MB** | [🌐 Tosho](https://animetosho.net/view/715122) • [🐱 Nyaa](https://nyaa.si/view/2202160) |
+| `[Trix] JoJos Bizarre Adventure (2012) S06 (01-12) (Cour 1 Batch) 10...` | **3477.27 MB** | [🌐 Tosho](https://animetosho.net/view/715121) • [🐱 Nyaa](https://nekobt.to/torrents/16076216313613) |
+| `[ASW] Spirit Circle - 05 [1080p HEVC x265 10Bit][AAC]` | **551.52 MB** | [🌐 Tosho](https://animetosho.net/view/715120) • [🐱 Nyaa](https://nyaa.si/view/2202149) |
 
 ---
 <div align="center">

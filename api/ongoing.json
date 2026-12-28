@@ -1,5 +1,5 @@
 {
-  "last_update": "28/12/2026, 17.28.17",
+  "last_update": "29/12/2026, 04.01.26",
   "data": [
     {
       "id": 21,
@@ -87,23 +87,6 @@
       }
     },
     {
-      "id": 204011,
-      "title": {
-        "romaji": "PSYЯEN"
-      },
-      "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg"
-      },
-      "episodes": 10,
-      "studios": {
-        "nodes": [
-          {
-            "name": "Satelight"
-          }
-        ]
-      }
-    },
-    {
       "id": 966,
       "title": {
         "romaji": "Crayon Shin-chan"
@@ -167,6 +150,23 @@
         "nodes": [
           {
             "name": "E&H Production"
+          }
+        ]
+      }
+    },
+    {
+      "id": 140842,
+      "title": {
+        "romaji": "Chiikawa"
+      },
+      "coverImage": {
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx140842-T0geOCa3zS0A.jpg"
+      },
+      "episodes": null,
+      "studios": {
+        "nodes": [
+          {
+            "name": "Doga Kobo"
           }
         ]
       }
