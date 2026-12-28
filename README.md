@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-06.06.17_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-09.48.31_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -21,21 +21,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Judas] #Zombie Sagashitemasu (#I`m Looking for a Zombie) (Season 0...` | **4165.56 MB** | [🌐 Tosho](https://animetosho.net/view/714981) • [🐱 Nyaa](https://nyaa.si/view/2201932) |
-| `[Judas] Yowaki Max Reijou na no ni, Ratsuwan Kon'yakusha-sama no Ka...` | **2698.78 MB** | [🌐 Tosho](https://animetosho.net/view/714980) • [🐱 Nyaa](https://nyaa.si/view/2201931) |
-| `[SubsNoJutsu] A Certain Dark Item - S01E11 (1080p WEB x265 AAC) [CA...` | **284.09 MB** | [🌐 Tosho](https://animetosho.net/view/714979) • [🐱 Nyaa](https://nekobt.to/torrents/16056975506948) |
-| `[Judas] Vertex Force (Season 01) [1080p][HEVC x265 10bit][Multi-Sub...` | **6127.59 MB** | [🌐 Tosho](https://animetosho.net/view/714978) • [🐱 Nyaa](https://nyaa.si/view/2201930) |
-| `[Judas] Uchi no Otouto-domo ga Sumimasen (Please Excuse My Younger ...` | **6878.97 MB** | [🌐 Tosho](https://animetosho.net/view/714977) • [🐱 Nyaa](https://nyaa.si/view/2201929) |
-| `[Judas] Romelia Senki (Romelia War Chronicle) (Season 01) [1080p][H...` | **3768.41 MB** | [🌐 Tosho](https://animetosho.net/view/714975) • [🐱 Nyaa](https://nyaa.si/view/2201928) |
-| `[Judas] Ojisan wa Kawaii Mono ga Osuki (Uncle`s Obsession with Cute...` | **2289.69 MB** | [🌐 Tosho](https://animetosho.net/view/714976) • [🐱 Nyaa](https://nyaa.si/view/2201927) |
-| `[Judas] Seitokai ni mo Ana wa Aru! {Even the Student Council Has It...` | **231.80 MB** | [🌐 Tosho](https://animetosho.net/view/714974) • [🐱 Nyaa](https://nyaa.si/view/2201926) |
-| `[Yozakura] Seitokai ni mo Ana wa Aru! - S01E02 [BD 1080p 10bit HEVC...` | **514.80 MB** | [🌐 Tosho](https://animetosho.net/view/714973) • [🐱 Nyaa](https://nyaa.si/view/2201924) |
-| `[Trix] Blue Box S02E12 1080p NF WEB-DL Opus2.0 AV1 (Multi-Audio / D...` | **211.69 MB** | [🌐 Tosho](https://animetosho.net/view/714972) • [🐱 Nyaa](https://nyaa.si/view/2201922) |
-| `Dragon.Ball.Super.Beerus.S01E12.CR.1080p.WEBRip.10bits.x265-Rapta` | **265.28 MB** | [🌐 Tosho](https://animetosho.net/view/714971) • [🐱 Nyaa](https://nyaa.si/view/2201921) |
-| `[Anime Time] The World's Strongest Witch - S01E03 [1080p][HEVC 10bi...` | **669.48 MB** | [🌐 Tosho](https://animetosho.net/view/714969) • [🐱 Nyaa](https://nyaa.si/view/2201920) |
-| `[Anime Time] The World's Strongest Witch - S01E02 [1080p][HEVC 10bi...` | **662.92 MB** | [🌐 Tosho](https://animetosho.net/view/714970) • [🐱 Nyaa](https://nyaa.si/view/2201919) |
-| `[Anime Time] The World's Strongest Witch - S01E01 [1080p][HEVC 10bi...` | **696.21 MB** | [🌐 Tosho](https://animetosho.net/view/714968) • [🐱 Nyaa](https://nyaa.si/view/2201918) |
-| `[SubsNoJutsu] Firefly Wedding - S01E12 (1080p WEB x265 AAC) [5B4EDF95]` | **331.48 MB** | [🌐 Tosho](https://animetosho.net/view/714967) • [🐱 Nyaa](https://nekobt.to/torrents/16055571294983) |
+| `[Erai-raws] Meitantei Precure - 47 [1080p CR WEBRip HEVC AAC][Multi...` | **651.52 MB** | [🌐 Tosho](https://animetosho.net/view/715014) • [🐱 Nyaa](https://nekobt.to/torrents/16059686103552) |
+| `[Erai-raws] Blue Box S02E12 [1080p NF WEBRip HEVC EAC3][MultiSub][7...` | **548.85 MB** | [🌐 Tosho](https://animetosho.net/view/715013) • [🐱 Nyaa](https://nekobt.to/torrents/16059672413199) |
+| `[Erai-raws] Meitantei Precure - 47 [1080p CR WEB-DL AVC AAC][MultiS...` | **880.19 MB** | [🌐 Tosho](https://animetosho.net/view/715010) • [🐱 Nyaa](https://nekobt.to/torrents/16059662374913) |
+| `[Doomdos] - Ling Wu Dalu - S01E245 [1080p IQ WEB-DL] [Lingwu Contin...` | **210.51 MB** | [🌐 Tosho](https://animetosho.net/view/715009) • [🐱 Nyaa](https://nyaa.si/view/2201965) |
+| `[Erai-raws] HOTEL INHUMANS S02E13 [1080p CR WEBRip HEVC AAC][MultiS...` | **322.60 MB** | [🌐 Tosho](https://animetosho.net/view/715008) • [🐱 Nyaa](https://nekobt.to/torrents/16058970174213) |
+| `[Anime Time] The World's Strongest Witch - S01E06 [1080p][HEVC 10bi...` | **668.36 MB** | [🌐 Tosho](https://animetosho.net/view/715007) • [🐱 Nyaa](https://nyaa.si/view/2201959) |
+| `[Anime Time] The World's Strongest Witch - S01E05 [1080p][HEVC 10bi...` | **663.26 MB** | [🌐 Tosho](https://animetosho.net/view/715006) • [🐱 Nyaa](https://nyaa.si/view/2201958) |
+| `[Anime Time] The World's Strongest Witch - S01E04 [1080p][HEVC 10bi...` | **672.41 MB** | [🌐 Tosho](https://animetosho.net/view/715005) • [🐱 Nyaa](https://nyaa.si/view/2201957) |
+| `[Darkmahou] BanG Dream! Ave Mujica: Prima Aurora (2026) [BD 1080p H...` | **6460.60 MB** | [🌐 Tosho](https://animetosho.net/view/715004) • [🐱 Nyaa](https://nekobt.to/torrents/16058478995720) |
+| `[Erai-raws] Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku ...` | **508.78 MB** | [🌐 Tosho](https://animetosho.net/view/715003) • [🐱 Nyaa](https://nekobt.to/torrents/16058178417668) |
+| `[Erai-raws] Mezametara Saikyou Soubi to Uchuusenmochi Datta node - ...` | **382.58 MB** | [🌐 Tosho](https://animetosho.net/view/715002) • [🐱 Nyaa](https://nyaa.si/view/2201954) |
+| `[Unfucked] Spirit Circle - S01E07 (1080p CR WEB-DL AVC AAC 2.0) [Mu...` | **926.98 MB** | [🌐 Tosho](https://animetosho.net/view/714995) • [🐱 Nyaa](https://nyaa.si/view/2201953) |
+| `[Unfucked] Spirit Circle - S01E06 (1080p CR WEB-DL AVC AAC 2.0) [Mu...` | **921.12 MB** | [🌐 Tosho](https://animetosho.net/view/714996) • [🐱 Nyaa](https://nyaa.si/view/2201952) |
+| `[Unfucked] Spirit Circle - S01E05 (1080p CR WEB-DL AVC AAC 2.0) [Mu...` | **1016.78 MB** | [🌐 Tosho](https://animetosho.net/view/714997) • [🐱 Nyaa](https://nyaa.si/view/2201951) |
+| `[Unfucked] Spirit Circle - S01E04 (1080p CR WEB-DL AVC AAC 2.0) [Mu...` | **937.48 MB** | [🌐 Tosho](https://animetosho.net/view/714998) • [🐱 Nyaa](https://nyaa.si/view/2201950) |
 
 ---
 <div align="center">
