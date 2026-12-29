@@ -1,16 +1,48 @@
 {
-  "last_update": "29/12/2026, 18.39.28",
-  "hari": "Selasa",
+  "last_update": "30/12/2026, 02.09.03",
+  "hari": "Rabu",
   "data": [
     {
-      "airingAt": 1798552800,
+      "airingAt": 1798585200,
       "media": {
-        "id": 187990,
+        "id": 204656,
         "title": {
-          "romaji": "Battle Spirits [Re] Zekkai no Kuu"
+          "romaji": "mofusand"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187990-tNyQPmr9TkYi.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg"
+        },
+        "genres": [
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798596000,
+      "media": {
+        "id": 199409,
+        "title": {
+          "romaji": "Yi Nian Yongheng 4"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199409-tZnVTAQ9P6fY.png"
+        },
+        "genres": [
+          "Action",
+          "Comedy",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798596000,
+      "media": {
+        "id": 214974,
+        "title": {
+          "romaji": "Da Xia Shou Mu Ren"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg"
         },
         "genres": [
           "Action",
@@ -19,16 +51,36 @@
       }
     },
     {
-      "airingAt": 1798556400,
+      "airingAt": 1798633800,
       "media": {
-        "id": 202282,
+        "id": 152677,
         "title": {
-          "romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW"
+          "romaji": "Tantei wa Mou, Shindeiru. Season 2"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202282-gGj9USPkRIJ6.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png"
         },
         "genres": [
+          "Comedy",
+          "Drama",
+          "Mystery",
+          "Romance",
+          "Supernatural"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798642800,
+      "media": {
+        "id": 202503,
+        "title": {
+          "romaji": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png"
+        },
+        "genres": [
+          "Action",
           "Adventure",
           "Fantasy"
         ]

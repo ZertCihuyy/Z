@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-18.39.28_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-02.09.03_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -9,32 +9,35 @@
 
 ---
 
-### 📅 Jadwal Rilis Hari Ini: **Selasa**
+### 📅 Jadwal Rilis Hari Ini: **Rabu**
 | Poster | Jam (WIB) | Judul Anime | Genre |
 | :---: | :---: | --- | --- |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187990-tNyQPmr9TkYi.png" width="45" style="border-radius: 4px;"> | `21.00` | **[Battle Spirits [Re] Zekkai no Kuu](https://anilist.co/anime/187990)** | *Action, Fantasy* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202282-gGj9USPkRIJ6.jpg" width="45" style="border-radius: 4px;"> | `22.00` | **[Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW](https://anilist.co/anime/202282)** | *Adventure, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg" width="45" style="border-radius: 4px;"> | `06.00` | **[mofusand](https://anilist.co/anime/204656)** | *Slice of Life* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199409-tZnVTAQ9P6fY.png" width="45" style="border-radius: 4px;"> | `09.00` | **[Yi Nian Yongheng 4](https://anilist.co/anime/199409)** | *Action, Comedy, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg" width="45" style="border-radius: 4px;"> | `09.00` | **[Da Xia Shou Mu Ren](https://anilist.co/anime/214974)** | *Action, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png" width="45" style="border-radius: 4px;"> | `19.30` | **[Tantei wa Mou, Shindeiru. Season 2](https://anilist.co/anime/152677)** | *Comedy, Drama, Mystery, Romance, Supernatural* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png" width="45" style="border-radius: 4px;"> | `22.00` | **[Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru](https://anilist.co/anime/202503)** | *Action, Adventure, Fantasy* |
 
 ### 📥 Rilisan Terbaru (1080p)
 > *Otomatis dipindai dari database Animetosho XYZ & Nyaa.*
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Gecko] Rilakkuma - S01E38 (リラックマ) [CTHP.WEB-DL 1080P AVC, AAC, D-S...` | **47.03 MB** | [🌐 Tosho](https://animetosho.net/view/715161) • [🐱 Nyaa](https://nyaa.si/view/2202234) |
-| `[SubsNoJutsu] Toradora! - S01E02 (1080p BD AV1 OPUS) [8C99F2E3]` | **280.94 MB** | [🌐 Tosho](https://animetosho.net/view/715160) • [🐱 Nyaa](https://nekobt.to/torrents/16089983923719) |
-| `[FrixySubs] Tokyo Revengers - S04 [1080p DSNP WEB-DL H.264 AAC] [Na...` | **10401.16 MB** | [🌐 Tosho](https://animetosho.net/view/715159) • [🐱 Nyaa](https://nekobt.to/torrents/16089960036614) |
-| `[SubsNoJutsu] Shangri-La Frontier - S02E22 (1080p BD x265 OPUS) [7F...` | **645.19 MB** | [🌐 Tosho](https://animetosho.net/view/715158) • [🐱 Nyaa](https://nekobt.to/torrents/16089136854021) |
-| `[DONGHUA CENTRAL] A Record of a Mortal's Journey to Immortality - 凡...` | **3391.55 MB** | [🌐 Tosho](https://animetosho.net/view/715157) • [🐱 Nyaa](https://nyaa.si/view/2202224) |
-| `[hydes] Vampire Princess Miyu (OVA) (1988) (BD Remux 1080p AVC FLAC...` | **19971.44 MB** | [🌐 Tosho](https://animetosho.net/view/715155) • [🐱 Nyaa](https://nyaa.si/view/2202223) |
-| `[ILikeTrains] TETSURYO! Meet With Tetsudou Musume - S01E11 1080p WE...` | **931.49 MB** | [🌐 Tosho](https://animetosho.net/view/715152) • [🐱 Nyaa](https://nekobt.to/torrents/16084205797645) |
-| `[Ommex] Doraemon (2005) Episode 948 [ENG SUB][1080p x265 AAC]` | **530.75 MB** | [🌐 Tosho](https://animetosho.net/view/715151) • [🐱 Nyaa](https://nyaa.si/view/2202205) |
-| `[Seigyoku] Punirunes Puni4 - 13 (WEB 1080p) [73069C25]` | **404.59 MB** | [🌐 Tosho](https://animetosho.net/view/715150) • [🐱 Nyaa](https://nyaa.si/view/2202203) |
-| `Trinity Seven S01 (1080p BD Remux Multi Audio AC3 2.0 H.264)` | **6711.58 MB** | [🌐 Tosho](https://animetosho.net/view/715148) • [🐱 Nyaa](https://nekobt.to/torrents/16081042589964) |
-| `[KronnosRzer] Seitokai ni mo Ana wa Aru! - S01E12 [1080p] [WEB-DL] ...` | **788.50 MB** | [🌐 Tosho](https://animetosho.net/view/715147) • [🐱 Nyaa](https://nekobt.to/torrents/16080364835083) |
-| `[BlackRabbit] Magic Knight Rayearth (1994) - S02 v3 [Bluray-1080p][...` | **13467.30 MB** | [🌐 Tosho](https://animetosho.net/view/715146) • [🐱 Nyaa](https://nekobt.to/torrents/16079934042881) |
-| `I Cieli di Escaflowne (1996) - 01-26 [BD 1080p x264 8bit][Dual-Audi...` | **83474.80 MB** | [🌐 Tosho](https://animetosho.net/view/715145) • [🐱 Nyaa](https://nyaa.si/view/2202190) |
-| `[T1GGR] After War Gundam X - S01 [Bluray-1080p][AV1][Opus-2.0][JA][...` | **10065.87 MB** | [🌐 Tosho](https://animetosho.net/view/715144) • [🐱 Nyaa](https://nekobt.to/torrents/16078802420230) |
-| `[HxHR] Hunter x Hunter (1999) 071-092 (Hunter x Hunter 1999 Greed I...` | **59724.55 MB** | [🌐 Tosho](https://animetosho.net/view/715153) • [🐱 Nyaa](https://nekobt.to/torrents/15988951733505) |
+| `[DKB] Battle Spirits [Re]: Zekkai no Kuu - S01E12 [1080p][HEVC x265...` | **607.76 MB** | [🌐 Tosho](https://animetosho.net/view/715208) • [🐱 Nyaa](https://nyaa.si/view/2202298) |
+| `No Game No Life S01 (1080p BDRip Multi Audio AC3 2.0 AV1)` | **10074.00 MB** | [🌐 Tosho](https://animetosho.net/view/715207) • [🐱 Nyaa](https://nekobt.to/torrents/16097150204928) |
+| `[ToonsHub] Welsh and Shedar S01E09 1080p NF WEB-DL DUAL AAC2.0 H.26...` | **317.86 MB** | [🌐 Tosho](https://animetosho.net/view/715206) • [🐱 Nyaa](https://nekobt.to/torrents/16096994216968) |
+| `[ToonsHub] Welsh and Shedar S01E08 1080p NF WEB-DL DUAL AAC2.0 H.26...` | **294.33 MB** | [🌐 Tosho](https://animetosho.net/view/715205) • [🐱 Nyaa](https://nekobt.to/torrents/16096967838731) |
+| `Urusei Yatsura 2022 S02E01 Fantasy Balloon Gum-Love Knows No Barrie...` | **1620.22 MB** | [🌐 Tosho](https://animetosho.net/view/715204) • [🐱 Nyaa](https://nyaa.si/view/2202293) |
+| `[giosann] This Monster Wants to Eat Me S01 [BD 1080p Opus H.265]` | **46128.46 MB** | [🌐 Tosho](https://animetosho.net/view/715203) • [🐱 Nyaa](https://nekobt.to/torrents/16096396156175) |
+| `[giosann] This Monster Wants to Eat Me S01 [BD 1080p Opus H.265]` | **46152.00 MB** | [🌐 Tosho](https://animetosho.net/view/715202) • [🐱 Nyaa](https://nekobt.to/torrents/16096336845574) |
+| `One Piece S01E1166 Encountering Loki-Gunko of the Knights of God 10...` | **1433.98 MB** | [🌐 Tosho](https://animetosho.net/view/715200) • [🐱 Nyaa](https://nyaa.si/view/2202287) |
+| `[Yameii] ONE PIECE - S23E11 [English Dub] [CR WEB-DL 1080p H264 AAC...` | **1378.70 MB** | [🌐 Tosho](https://animetosho.net/view/715198) • [🐱 Nyaa](https://nekobt.to/torrents/16095886843142) |
+| `[Yameii] The Classroom of a Black Cat and a Witch - S01E07 [English...` | **1585.44 MB** | [🌐 Tosho](https://animetosho.net/view/715195) • [🐱 Nyaa](https://nyaa.si/view/2202280) |
+| `[AnoZu] The Classroom of a Black Cat and a Witch S01E07 1080p CR WE...` | **1649.65 MB** | [🌐 Tosho](https://animetosho.net/view/715193) • [🐱 Nyaa](https://nyaa.si/view/2202277) |
+| `The Classroom of a Black Cat and a Witch S01E07 Cross Magic 1080p C...` | **1642.16 MB** | [🌐 Tosho](https://animetosho.net/view/715192) • [🐱 Nyaa](https://nyaa.si/view/2202276) |
+| `[ToonsHub] The Classroom of a Black Cat and a Witch S01E07 1080p CR...` | **1639.93 MB** | [🌐 Tosho](https://animetosho.net/view/715191) • [🐱 Nyaa](https://nekobt.to/torrents/16094844783368) |
+| `[Shridhuu][1080p HBR] Jade Dynasty - 诛仙 - Zhu Xian - S04E20` | **922.58 MB** | [🌐 Tosho](https://animetosho.net/view/715189) • [🐱 Nyaa](https://nyaa.si/view/2202271) |
+| `[ASW] Battle Spirits Re - Zekkai no Kuu - 12 [1080p HEVC x265 10Bit...` | **542.38 MB** | [🌐 Tosho](https://animetosho.net/view/715188) • [🐱 Nyaa](https://nyaa.si/view/2202266) |
 
 ---
 <div align="center">
