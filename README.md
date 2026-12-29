@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-04.01.26_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-10.38.15_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -20,6 +20,14 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[Ommex] Doraemon (2005) Episode 948 [ENG SUB][1080p x265 AAC]` | **530.75 MB** | [🌐 Tosho](https://animetosho.net/view/715151) • [🐱 Nyaa](https://nyaa.si/view/2202205) |
+| `[Seigyoku] Punirunes Puni4 - 13 (WEB 1080p) [73069C25]` | **404.59 MB** | [🌐 Tosho](https://animetosho.net/view/715150) • [🐱 Nyaa](https://nyaa.si/view/2202203) |
+| `Trinity Seven S01 (1080p BD Remux Multi Audio AC3 2.0 H.264)` | **6711.58 MB** | [🌐 Tosho](https://animetosho.net/view/715148) • [🐱 Nyaa](https://nekobt.to/torrents/16081042589964) |
+| `[KronnosRzer] Seitokai ni mo Ana wa Aru! - S01E12 [1080p] [WEB-DL] ...` | **788.50 MB** | [🌐 Tosho](https://animetosho.net/view/715147) • [🐱 Nyaa](https://nekobt.to/torrents/16080364835083) |
+| `[BlackRabbit] Magic Knight Rayearth (1994) - S02 v3 [Bluray-1080p][...` | **13467.30 MB** | [🌐 Tosho](https://animetosho.net/view/715146) • [🐱 Nyaa](https://nekobt.to/torrents/16079934042881) |
+| `I Cieli di Escaflowne (1996) - 01-26 [BD 1080p x264 8bit][Dual-Audi...` | **83474.80 MB** | [🌐 Tosho](https://animetosho.net/view/715145) • [🐱 Nyaa](https://nyaa.si/view/2202190) |
+| `[T1GGR] After War Gundam X - S01 [Bluray-1080p][AV1][Opus-2.0][JA][...` | **10065.87 MB** | [🌐 Tosho](https://animetosho.net/view/715144) • [🐱 Nyaa](https://nekobt.to/torrents/16078802420230) |
+| `[Chihiro] Slime Taoshite 300-nen Shiranai Uchi ni Level Max ni Natt...` | **1206.94 MB** | [🌐 Tosho](https://animetosho.net/view/715140) • [🐱 Nyaa](https://nyaa.si/view/2202185) |
 | `[Erai-raws] Psyren - 10 [1080p CR WEBRip HEVC AAC][MultiSub][DA09A1D1]` | **431.04 MB** | [🌐 Tosho](https://animetosho.net/view/715139) • [🐱 Nyaa](https://nekobt.to/torrents/16077214936840) |
 | `The Ramparts of Ice S02 1080p NF WEB-DL MULTi AAC2.0 H.264-VARYG (K...` | **16759.87 MB** | [🌐 Tosho](https://animetosho.net/view/715138) • [🐱 Nyaa](https://nyaa.si/view/2202180) |
 | `Urusei Yatsura 2022 S02E01 Fantasy Balloon Gum-Love Knows No Barrie...` | **1635.98 MB** | [🌐 Tosho](https://animetosho.net/view/715137) • [🐱 Nyaa](https://nyaa.si/view/2202179) |
@@ -27,14 +35,6 @@
 | `[BlackRabbit] That Time I Got Reincarnated as a Slime (2018) - S01 ...` | **9310.67 MB** | [🌐 Tosho](https://animetosho.net/view/715134) • [🐱 Nyaa](https://nekobt.to/torrents/16076778083847) |
 | `[ItaRemuxxer] Clannad S01E15 [1080p BluRay x265] [Sub-ITA].mkv` | **1152.90 MB** | [🌐 Tosho](https://animetosho.net/view/715129) • [🐱 Nyaa](https://animetosho.net/view/715129) |
 | `[ItaRemuxxer] Clannad S01E14 [1080p BluRay x265] [Sub-ITA].mkv` | **1074.03 MB** | [🌐 Tosho](https://animetosho.net/view/715128) • [🐱 Nyaa](https://animetosho.net/view/715128) |
-| `[ItaRemuxxer] Clannad S01E13 [1080p BluRay x265] [Sub-ITA].mkv` | **945.26 MB** | [🌐 Tosho](https://animetosho.net/view/715127) • [🐱 Nyaa](https://animetosho.net/view/715127) |
-| `[ItaRemuxxer] Clannad S01E12 [1080p BluRay x265] [Sub-ITA].mkv` | **1137.60 MB** | [🌐 Tosho](https://animetosho.net/view/715126) • [🐱 Nyaa](https://animetosho.net/view/715126) |
-| `[ItaRemuxxer] Clannad S01E11 [1080p BluRay x265] [Sub-ITA].mkv` | **878.88 MB** | [🌐 Tosho](https://animetosho.net/view/715124) • [🐱 Nyaa](https://animetosho.net/view/715124) |
-| `[Trix] Blue Box S02 (Batch) 1080p NF WEB-DL Opus2.0 AV1 (Multi-Audi...` | **2491.21 MB** | [🌐 Tosho](https://animetosho.net/view/715125) • [🐱 Nyaa](https://nekobt.to/torrents/16076516579334) |
-| `[MariMax] Maomao's Diaries (The Apothecary Diaries Mini Anime) S03E...` | **126.59 MB** | [🌐 Tosho](https://animetosho.net/view/715123) • [🐱 Nyaa](https://nekobt.to/torrents/16076422970638) |
-| `[Trix] The Ramparts of Ice S02 (Batch) 1080p NF WEB-DL AAC2.0 AV1 (...` | **2306.60 MB** | [🌐 Tosho](https://animetosho.net/view/715122) • [🐱 Nyaa](https://nyaa.si/view/2202160) |
-| `[Trix] JoJos Bizarre Adventure (2012) S06 (01-12) (Cour 1 Batch) 10...` | **3477.27 MB** | [🌐 Tosho](https://animetosho.net/view/715121) • [🐱 Nyaa](https://nekobt.to/torrents/16076216313613) |
-| `[ASW] Spirit Circle - 05 [1080p HEVC x265 10Bit][AAC]` | **551.52 MB** | [🌐 Tosho](https://animetosho.net/view/715120) • [🐱 Nyaa](https://nyaa.si/view/2202149) |
 
 ---
 <div align="center">
