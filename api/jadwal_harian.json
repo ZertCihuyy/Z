@@ -1,41 +1,9 @@
 {
-  "last_update": "30/12/2026, 22.16.25",
-  "hari": "Rabu",
+  "last_update": "31/12/2026, 04.28.29",
+  "hari": "Kamis",
   "data": [
     {
-      "airingAt": 1798585200,
-      "media": {
-        "id": 204656,
-        "title": {
-          "romaji": "mofusand"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg"
-        },
-        "genres": [
-          "Slice of Life"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798596000,
-      "media": {
-        "id": 199409,
-        "title": {
-          "romaji": "Yi Nian Yongheng 4"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199409-tZnVTAQ9P6fY.png"
-        },
-        "genres": [
-          "Action",
-          "Comedy",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798596000,
+      "airingAt": 1798682400,
       "media": {
         "id": 214974,
         "title": {
@@ -51,37 +19,134 @@
       }
     },
     {
-      "airingAt": 1798633800,
+      "airingAt": 1798682400,
       "media": {
-        "id": 152677,
+        "id": 168102,
         "title": {
-          "romaji": "Tantei wa Mou, Shindeiru. Season 2"
+          "romaji": "Xing Men"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg"
+        },
+        "genres": [
+          "Action",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798682400,
+      "media": {
+        "id": 122510,
+        "title": {
+          "romaji": "Xue Zhong Han Dao Xíng"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx122510-DJKXCRJcpxdF.jpg"
+        },
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798686000,
+      "media": {
+        "id": 188753,
+        "title": {
+          "romaji": "Gekkan! Nanmono Anime"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188753-Rkuiizca4QFD.png"
         },
         "genres": [
           "Comedy",
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798686000,
+      "media": {
+        "id": 206283,
+        "title": {
+          "romaji": "Diyi Xulie 2"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206283-pvaO7h1CYzpr.jpg"
+        },
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy",
+          "Sci-Fi"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798709400,
+      "media": {
+        "id": 217624,
+        "title": {
+          "romaji": "PetitCure: Precure Fairies Season 4"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217624-Cwkze5dZ5txL.jpg"
+        },
+        "genres": [
+          "Fantasy",
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798718400,
+      "media": {
+        "id": 195448,
+        "title": {
+          "romaji": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195448-S7Pw4XDOkfvw.jpg"
+        },
+        "genres": [
           "Drama",
           "Mystery",
-          "Romance",
           "Supernatural"
         ]
       }
     },
     {
-      "airingAt": 1798642800,
+      "airingAt": 1798727400,
       "media": {
-        "id": 202503,
+        "id": 213497,
         "title": {
-          "romaji": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru"
+          "romaji": "Sudachi no Maoujou"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg"
         },
         "genres": [
           "Action",
           "Adventure",
+          "Comedy",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798729200,
+      "media": {
+        "id": 205289,
+        "title": {
+          "romaji": "Norman the Snowman: Kodomo-tachi no Hitotsuboshi"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205289-jGEo3EiniWyB.jpg"
+        },
+        "genres": [
           "Fantasy"
         ]
       }
