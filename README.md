@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-07.35.20_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-14.12.20_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -23,6 +23,13 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[ILikeTrains] TETSURYO! Meet With Tetsudou Musume - S01E12 1080p WE...` | **908.71 MB** | [🌐 Tosho](https://animetosho.net/view/715248) • [🐱 Nyaa](https://nekobt.to/torrents/16108142296076) |
+| `[Gecko] mofusand the animation - S00E01 - New Year's Eve Special Re...` | **300.98 MB** | [🌐 Tosho](https://animetosho.net/view/715247) • [🐱 Nyaa](https://nyaa.si/view/2202393) |
+| `[AI-Raws] Detroit metal city デトロイト メタル シティ BDRip 1080p MKV` | **8867.83 MB** | [🌐 Tosho](https://animetosho.net/view/715246) • [🐱 Nyaa](https://nyaa.si/view/2202388) |
+| `[Gecko] Battle Spirits [Re] ZEKKAI NO KU - S01E12 (Battle Spirits [...` | **679.14 MB** | [🌐 Tosho](https://animetosho.net/view/715245) • [🐱 Nyaa](https://nekobt.to/torrents/16106043681035) |
+| `[Pantsu]_Mera_x_Death_-_The_Strange_Love_Between_Me_and_the_Reaper_...` | **421.06 MB** | [🌐 Tosho](https://animetosho.net/view/715244) • [🐱 Nyaa](https://nyaa.si/view/2202385) |
+| `[Gecko] The Guardian of Daxia - S01E29 (大夏守墓人; Daxia Shou Mu Ren) [...` | **137.31 MB** | [🌐 Tosho](https://animetosho.net/view/715243) • [🐱 Nyaa](https://nekobt.to/torrents/16105043674886) |
+| `[ZG & Ommex] Doraemon Movie 28 - Nobita and the Green Giant Legend ...` | **3083.13 MB** | [🌐 Tosho](https://animetosho.net/view/715242) • [🐱 Nyaa](https://nyaa.si/view/2202376) |
 | `[SubsPlease] Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakak...` | **15921.36 MB** | [🌐 Tosho](https://animetosho.net/view/715236) • [🐱 Nyaa](https://nyaa.si/view/2202360) |
 | `[ToonsHub] The Fable S01 1080p NF WEB-DL DUAL AAC2.0 H.264 (Dual-Au...` | **21447.03 MB** | [🌐 Tosho](https://animetosho.net/view/715235) • [🐱 Nyaa](https://nekobt.to/torrents/16101707922442) |
 | `[Gecko] Chiikawa - S01E39 (ちいかわ) [YTB.WEB-DL 1080P AVC, Opus M-AUD,...` | **11.38 MB** | [🌐 Tosho](https://animetosho.net/view/715234) • [🐱 Nyaa](https://nekobt.to/torrents/16101575857413) |
@@ -31,13 +38,6 @@
 | `WELSH and SHEDARS S01E09 Applesauce 1080p NF WEB-DL DUAL DDP2.0 H.2...` | **882.53 MB** | [🌐 Tosho](https://animetosho.net/view/715231) • [🐱 Nyaa](https://nyaa.si/view/2202346) |
 | `[ItaRemuxxer] Clannad S01E22 [1080p BluRay x265] [Sub-ITA].mkv` | **960.45 MB** | [🌐 Tosho](https://animetosho.net/view/715230) • [🐱 Nyaa](https://animetosho.net/view/715230) |
 | `WELSH and SHEDARS S01E08 Kitty Broth 1080p NF WEB-DL MULTI DDP2.0 H...` | **919.05 MB** | [🌐 Tosho](https://animetosho.net/view/715228) • [🐱 Nyaa](https://nyaa.si/view/2202345) |
-| `[ItaRemuxxer] Clannad S01E21 [1080p BluRay x265] [Sub-ITA].mkv` | **1054.77 MB** | [🌐 Tosho](https://animetosho.net/view/715227) • [🐱 Nyaa](https://animetosho.net/view/715227) |
-| `WELSH and SHEDARS S01E08 Kitty Broth 1080p NF WEB-DL DUAL DDP2.0 H....` | **882.98 MB** | [🌐 Tosho](https://animetosho.net/view/715229) • [🐱 Nyaa](https://nyaa.si/view/2202344) |
-| `[SubsPlease] Magical Explorer (01-13) (1080p) [Batch]` | **16028.33 MB** | [🌐 Tosho](https://animetosho.net/view/715226) • [🐱 Nyaa](https://nyaa.si/view/2202340) |
-| `[SubsPlease] VERTEX FORCE (01-12) (1080p) [Batch]` | **15872.05 MB** | [🌐 Tosho](https://animetosho.net/view/715219) • [🐱 Nyaa](https://nyaa.si/view/2202335) |
-| `[Chihiro] Slime Taoshite 300-nen Shiranai Uchi ni Level Max ni Natt...` | **1215.27 MB** | [🌐 Tosho](https://animetosho.net/view/715222) • [🐱 Nyaa](https://nyaa.si/view/2202332) |
-| `The Ramparts of Ice S02 MULTi 1080p NF WEB-DL AAC2.0 x264-Tsundere-...` | **11808.53 MB** | [🌐 Tosho](https://animetosho.net/view/715217) • [🐱 Nyaa](https://nekobt.to/torrents/16099334489344) |
-| `The Ramparts of Ice S02 MULTi 1080p NF WEB-DL AAC2.0 H.265-Tsundere...` | **2491.37 MB** | [🌐 Tosho](https://animetosho.net/view/715216) • [🐱 Nyaa](https://nekobt.to/torrents/16099294592524) |
 
 ---
 <div align="center">
