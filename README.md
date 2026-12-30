@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-02.09.03_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-07.35.20_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -23,21 +23,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[DKB] Battle Spirits [Re]: Zekkai no Kuu - S01E12 [1080p][HEVC x265...` | **607.76 MB** | [🌐 Tosho](https://animetosho.net/view/715208) • [🐱 Nyaa](https://nyaa.si/view/2202298) |
-| `No Game No Life S01 (1080p BDRip Multi Audio AC3 2.0 AV1)` | **10074.00 MB** | [🌐 Tosho](https://animetosho.net/view/715207) • [🐱 Nyaa](https://nekobt.to/torrents/16097150204928) |
-| `[ToonsHub] Welsh and Shedar S01E09 1080p NF WEB-DL DUAL AAC2.0 H.26...` | **317.86 MB** | [🌐 Tosho](https://animetosho.net/view/715206) • [🐱 Nyaa](https://nekobt.to/torrents/16096994216968) |
-| `[ToonsHub] Welsh and Shedar S01E08 1080p NF WEB-DL DUAL AAC2.0 H.26...` | **294.33 MB** | [🌐 Tosho](https://animetosho.net/view/715205) • [🐱 Nyaa](https://nekobt.to/torrents/16096967838731) |
-| `Urusei Yatsura 2022 S02E01 Fantasy Balloon Gum-Love Knows No Barrie...` | **1620.22 MB** | [🌐 Tosho](https://animetosho.net/view/715204) • [🐱 Nyaa](https://nyaa.si/view/2202293) |
-| `[giosann] This Monster Wants to Eat Me S01 [BD 1080p Opus H.265]` | **46128.46 MB** | [🌐 Tosho](https://animetosho.net/view/715203) • [🐱 Nyaa](https://nekobt.to/torrents/16096396156175) |
-| `[giosann] This Monster Wants to Eat Me S01 [BD 1080p Opus H.265]` | **46152.00 MB** | [🌐 Tosho](https://animetosho.net/view/715202) • [🐱 Nyaa](https://nekobt.to/torrents/16096336845574) |
-| `One Piece S01E1166 Encountering Loki-Gunko of the Knights of God 10...` | **1433.98 MB** | [🌐 Tosho](https://animetosho.net/view/715200) • [🐱 Nyaa](https://nyaa.si/view/2202287) |
-| `[Yameii] ONE PIECE - S23E11 [English Dub] [CR WEB-DL 1080p H264 AAC...` | **1378.70 MB** | [🌐 Tosho](https://animetosho.net/view/715198) • [🐱 Nyaa](https://nekobt.to/torrents/16095886843142) |
-| `[Yameii] The Classroom of a Black Cat and a Witch - S01E07 [English...` | **1585.44 MB** | [🌐 Tosho](https://animetosho.net/view/715195) • [🐱 Nyaa](https://nyaa.si/view/2202280) |
-| `[AnoZu] The Classroom of a Black Cat and a Witch S01E07 1080p CR WE...` | **1649.65 MB** | [🌐 Tosho](https://animetosho.net/view/715193) • [🐱 Nyaa](https://nyaa.si/view/2202277) |
-| `The Classroom of a Black Cat and a Witch S01E07 Cross Magic 1080p C...` | **1642.16 MB** | [🌐 Tosho](https://animetosho.net/view/715192) • [🐱 Nyaa](https://nyaa.si/view/2202276) |
-| `[ToonsHub] The Classroom of a Black Cat and a Witch S01E07 1080p CR...` | **1639.93 MB** | [🌐 Tosho](https://animetosho.net/view/715191) • [🐱 Nyaa](https://nekobt.to/torrents/16094844783368) |
-| `[Shridhuu][1080p HBR] Jade Dynasty - 诛仙 - Zhu Xian - S04E20` | **922.58 MB** | [🌐 Tosho](https://animetosho.net/view/715189) • [🐱 Nyaa](https://nyaa.si/view/2202271) |
-| `[ASW] Battle Spirits Re - Zekkai no Kuu - 12 [1080p HEVC x265 10Bit...` | **542.38 MB** | [🌐 Tosho](https://animetosho.net/view/715188) • [🐱 Nyaa](https://nyaa.si/view/2202266) |
+| `[SubsPlease] Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakak...` | **15921.36 MB** | [🌐 Tosho](https://animetosho.net/view/715236) • [🐱 Nyaa](https://nyaa.si/view/2202360) |
+| `[ToonsHub] The Fable S01 1080p NF WEB-DL DUAL AAC2.0 H.264 (Dual-Au...` | **21447.03 MB** | [🌐 Tosho](https://animetosho.net/view/715235) • [🐱 Nyaa](https://nekobt.to/torrents/16101707922442) |
+| `[Gecko] Chiikawa - S01E39 (ちいかわ) [YTB.WEB-DL 1080P AVC, Opus M-AUD,...` | **11.38 MB** | [🌐 Tosho](https://animetosho.net/view/715234) • [🐱 Nyaa](https://nekobt.to/torrents/16101575857413) |
+| `[Erai-raws] Battle Spirits -Re- Zekkai no Kuu - 12 [1080p CR WEBRip...` | **676.09 MB** | [🌐 Tosho](https://animetosho.net/view/715233) • [🐱 Nyaa](https://nekobt.to/torrents/16101283168264) |
+| `WELSH and SHEDARS S01E09 Applesauce 1080p NF WEB-DL MULTI DDP2.0 H....` | **915.64 MB** | [🌐 Tosho](https://animetosho.net/view/715232) • [🐱 Nyaa](https://nyaa.si/view/2202347) |
+| `WELSH and SHEDARS S01E09 Applesauce 1080p NF WEB-DL DUAL DDP2.0 H.2...` | **882.53 MB** | [🌐 Tosho](https://animetosho.net/view/715231) • [🐱 Nyaa](https://nyaa.si/view/2202346) |
+| `[ItaRemuxxer] Clannad S01E22 [1080p BluRay x265] [Sub-ITA].mkv` | **960.45 MB** | [🌐 Tosho](https://animetosho.net/view/715230) • [🐱 Nyaa](https://animetosho.net/view/715230) |
+| `WELSH and SHEDARS S01E08 Kitty Broth 1080p NF WEB-DL MULTI DDP2.0 H...` | **919.05 MB** | [🌐 Tosho](https://animetosho.net/view/715228) • [🐱 Nyaa](https://nyaa.si/view/2202345) |
+| `[ItaRemuxxer] Clannad S01E21 [1080p BluRay x265] [Sub-ITA].mkv` | **1054.77 MB** | [🌐 Tosho](https://animetosho.net/view/715227) • [🐱 Nyaa](https://animetosho.net/view/715227) |
+| `WELSH and SHEDARS S01E08 Kitty Broth 1080p NF WEB-DL DUAL DDP2.0 H....` | **882.98 MB** | [🌐 Tosho](https://animetosho.net/view/715229) • [🐱 Nyaa](https://nyaa.si/view/2202344) |
+| `[SubsPlease] Magical Explorer (01-13) (1080p) [Batch]` | **16028.33 MB** | [🌐 Tosho](https://animetosho.net/view/715226) • [🐱 Nyaa](https://nyaa.si/view/2202340) |
+| `[SubsPlease] VERTEX FORCE (01-12) (1080p) [Batch]` | **15872.05 MB** | [🌐 Tosho](https://animetosho.net/view/715219) • [🐱 Nyaa](https://nyaa.si/view/2202335) |
+| `[Chihiro] Slime Taoshite 300-nen Shiranai Uchi ni Level Max ni Natt...` | **1215.27 MB** | [🌐 Tosho](https://animetosho.net/view/715222) • [🐱 Nyaa](https://nyaa.si/view/2202332) |
+| `The Ramparts of Ice S02 MULTi 1080p NF WEB-DL AAC2.0 x264-Tsundere-...` | **11808.53 MB** | [🌐 Tosho](https://animetosho.net/view/715217) • [🐱 Nyaa](https://nekobt.to/torrents/16099334489344) |
+| `The Ramparts of Ice S02 MULTi 1080p NF WEB-DL AAC2.0 H.265-Tsundere...` | **2491.37 MB** | [🌐 Tosho](https://animetosho.net/view/715216) • [🐱 Nyaa](https://nekobt.to/torrents/16099294592524) |
 
 ---
 <div align="center">
