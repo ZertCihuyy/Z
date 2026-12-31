@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-15.56.22_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-23.59.23_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -21,6 +21,7 @@
 | <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206283-pvaO7h1CYzpr.jpg" width="45" style="border-radius: 4px;"> | `10.00` | **[Diyi Xulie 2](https://anilist.co/anime/206283)** | *Action, Adventure, Fantasy, Sci-Fi* |
 | <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217624-Cwkze5dZ5txL.jpg" width="45" style="border-radius: 4px;"> | `16.30` | **[PetitCure: Precure Fairies Season 4](https://anilist.co/anime/217624)** | *Fantasy, Slice of Life* |
 | <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195448-S7Pw4XDOkfvw.jpg" width="45" style="border-radius: 4px;"> | `19.00` | **[MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre](https://anilist.co/anime/195448)** | *Drama, Mystery, Supernatural* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195448-S7Pw4XDOkfvw.jpg" width="45" style="border-radius: 4px;"> | `19.30` | **[MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre](https://anilist.co/anime/195448)** | *Drama, Mystery, Supernatural* |
 | <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg" width="45" style="border-radius: 4px;"> | `21.30` | **[Sudachi no Maoujou](https://anilist.co/anime/213497)** | *Action, Adventure, Comedy, Fantasy* |
 | <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205289-jGEo3EiniWyB.jpg" width="45" style="border-radius: 4px;"> | `22.00` | **[Norman the Snowman: Kodomo-tachi no Hitotsuboshi](https://anilist.co/anime/205289)** | *Fantasy* |
 
@@ -29,21 +30,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Onalrie] Star Gate - S01E01 Rev. 2 (CA) [1080p WEBRip AV1]` | **241.99 MB** | [🌐 Tosho](https://animetosho.net/view/715446) • [🐱 Nyaa](https://onalrie.app/torrent/4388b911-5d35-4a10-8ed5-e101dbfeb9bd) |
-| `[Headpatter] Tari Tari Season 1 (BD Remux 1080p x264 8-bit FLAC)` | **77132.01 MB** | [🌐 Tosho](https://animetosho.net/view/715445) • [🐱 Nyaa](https://nekobt.to/torrents/16132195271433) |
-| `[Spartanoah] Yosuga no Sora S00E01-E05 (BD Remux 1080p AVC FLAC2.0)...` | **17630.92 MB** | [🌐 Tosho](https://animetosho.net/view/715444) • [🐱 Nyaa](https://nekobt.to/torrents/16132024775694) |
-| `[Headpatter] 365 Days to the Wedding Season 1 (BD 1080p HEVC 10-bit...` | **10120.20 MB** | [🌐 Tosho](https://animetosho.net/view/715443) • [🐱 Nyaa](https://nekobt.to/torrents/16131972657418) |
-| `[Headpatter] Tari Tari Season 1 (BD 1080p x264 10-bit Opus)` | **12257.46 MB** | [🌐 Tosho](https://animetosho.net/view/715442) • [🐱 Nyaa](https://nekobt.to/torrents/16131837893893) |
-| `[scourgeofgrozny] Bottom-tier Character Tomozaki - Specials (S00E01...` | **2493.84 MB** | [🌐 Tosho](https://animetosho.net/view/715440) • [🐱 Nyaa](https://nyaa.si/view/2202687) |
-| `[Shridhuu][1080p] A Good Day to Ascend - 择日飞升 - Zeri Feisheng - S01E26` | **487.75 MB** | [🌐 Tosho](https://animetosho.net/view/715439) • [🐱 Nyaa](https://nyaa.si/view/2202685) |
-| `[Gecko] The Guardian of Daxia - S01E30 (大夏守墓人; Daxia Shou Mu Ren) [...` | **123.02 MB** | [🌐 Tosho](https://animetosho.net/view/715437) • [🐱 Nyaa](https://nyaa.si/view/2202678) |
-| `[ASW] Xing Men - 01 [1080p HEVC x265 10Bit][AAC]` | **397.86 MB** | [🌐 Tosho](https://animetosho.net/view/715436) • [🐱 Nyaa](https://nyaa.si/view/2202671) |
-| `[ASW] Xing Men - 02 [1080p HEVC x265 10Bit][AAC]` | **318.84 MB** | [🌐 Tosho](https://animetosho.net/view/715435) • [🐱 Nyaa](https://nyaa.si/view/2202670) |
-| `[Spartanoah] Yosuga no Sora Season 1 (BD Remux 1080p AVC FLAC2.0) |...` | **40684.63 MB** | [🌐 Tosho](https://animetosho.net/view/715434) • [🐱 Nyaa](https://nyaa.si/view/2202669) |
-| `[ToonsHub] Ingoku Danchi Deviants Apartment Complex S01E08 1080p UN...` | **89.72 MB** | [🌐 Tosho](https://animetosho.net/view/715431) • [🐱 Nyaa](https://nyaa.si/view/2202658) |
-| `[Erai-raws] Star Gate - 01 (CA) [1080p CR WEBRip HEVC AAC][MultiSub...` | **516.59 MB** | [🌐 Tosho](https://animetosho.net/view/715430) • [🐱 Nyaa](https://nekobt.to/torrents/16128012345094) |
-| `[Lazyleido-Mini] DIGIMON BEATBREAK - 41 (S01E41) - (WEB 1080p AV1 1...` | **837.34 MB** | [🌐 Tosho](https://animetosho.net/view/715428) • [🐱 Nyaa](https://nyaa.si/view/2202653) |
-| `[Lazyleido] DIGIMON BEATBREAK - 41 (S01E41) - (WEB 1080p HEVC x265 ...` | **1778.68 MB** | [🌐 Tosho](https://animetosho.net/view/715429) • [🐱 Nyaa](https://nyaa.si/view/2202652) |
+| `[ASW] Wazamonogatari - Karen Ogre - 01 [1080p HEVC x265 10Bit][AAC]` | **556.01 MB** | [🌐 Tosho](https://animetosho.net/view/715506) • [🐱 Nyaa](https://nyaa.si/view/2202799) |
+| `[Shridhuu][1080p] Perfect World - 完美世界 - Wanmei Shijie - EP289` | **1567.94 MB** | [🌐 Tosho](https://animetosho.net/view/715504) • [🐱 Nyaa](https://nyaa.si/view/2202798) |
+| `Dragon Ball Super Beerus S01E08 Revenge F 1080p CR WEB-DL MULTi AAC...` | **1145.25 MB** | [🌐 Tosho](https://animetosho.net/view/715503) • [🐱 Nyaa](https://nyaa.si/view/2202795) |
+| `[Yameii] Dragon Ball Super: Beerus - S01E08 [English Dub] [CR WEB-D...` | **901.56 MB** | [🌐 Tosho](https://animetosho.net/view/715502) • [🐱 Nyaa](https://nekobt.to/torrents/16139195192079) |
+| `Dragon Ball Super Beerus S01E08 Revenge F 1080p CR WEB-DL DUAL AAC2...` | **955.11 MB** | [🌐 Tosho](https://animetosho.net/view/715500) • [🐱 Nyaa](https://nyaa.si/view/2202792) |
+| `[ToonsHub] Dragon Ball Super Beerus S01E08 1080p CR WEB-DL DUAL AAC...` | **953.31 MB** | [🌐 Tosho](https://animetosho.net/view/715499) • [🐱 Nyaa](https://nekobt.to/torrents/16139087280910) |
+| `[Prejudice-Studio] 离巢的魔王城 Sudachi no Maoujou - 01 [B-Intl WEB-DL 10...` | **231.37 MB** | [🌐 Tosho](https://animetosho.net/view/715498) • [🐱 Nyaa](https://nyaa.si/view/2202782) |
+| `[SubsPlease] Wazamonogatari - Karen Ogre - 02 (1080p) [41D5B39C].mkv` | **1156.14 MB** | [🌐 Tosho](https://animetosho.net/view/715495) • [🐱 Nyaa](https://nyaa.si/view/2202779) |
+| `[SubsPlease] Wazamonogatari - Karen Ogre - 01 (1080p) [824564CA].mkv` | **1195.88 MB** | [🌐 Tosho](https://animetosho.net/view/715497) • [🐱 Nyaa](https://nyaa.si/view/2202776) |
+| `[ToonsHub] The Ramparts of Ice S02E13 1080p DSNP WEB-DL DUAL DDP2.0...` | **754.55 MB** | [🌐 Tosho](https://animetosho.net/view/715491) • [🐱 Nyaa](https://nyaa.si/view/2202771) |
+| `[ASW] Sudachi no Maoujou - 01 [1080p HEVC x265 10Bit][AAC]` | **236.43 MB** | [🌐 Tosho](https://animetosho.net/view/715490) • [🐱 Nyaa](https://nyaa.si/view/2202762) |
+| `[ItaRemuxxer] Clannad S02E15 [1080p BluRay x265] [Sub-ITA].mkv` | **725.74 MB** | [🌐 Tosho](https://animetosho.net/view/715489) • [🐱 Nyaa](https://animetosho.net/view/715489) |
+| `[ItaRemuxxer] Clannad S02E14 [1080p BluRay x265] [Sub-ITA].mkv` | **898.41 MB** | [🌐 Tosho](https://animetosho.net/view/715488) • [🐱 Nyaa](https://animetosho.net/view/715488) |
+| `[ItaRemuxxer] Clannad S02E13 [1080p BluRay x265] [Sub-ITA].mkv` | **1110.57 MB** | [🌐 Tosho](https://animetosho.net/view/715487) • [🐱 Nyaa](https://animetosho.net/view/715487) |
+| `[ItaRemuxxer] Clannad S02E12 [1080p BluRay x265] [Sub-ITA].mkv` | **1119.67 MB** | [🌐 Tosho](https://animetosho.net/view/715486) • [🐱 Nyaa](https://animetosho.net/view/715486) |
 
 ---
 <div align="center">

@@ -1,5 +1,5 @@
 {
-  "last_update": "31/12/2026, 15.56.22",
+  "last_update": "31/12/2026, 23.59.23",
   "hari": "Kamis",
   "data": [
     {
@@ -135,6 +135,23 @@
     },
     {
       "airingAt": 1798718400,
+      "media": {
+        "id": 195448,
+        "title": {
+          "romaji": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195448-S7Pw4XDOkfvw.jpg"
+        },
+        "genres": [
+          "Drama",
+          "Mystery",
+          "Supernatural"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798720200,
       "media": {
         "id": 195448,
         "title": {
