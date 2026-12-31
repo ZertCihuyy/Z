@@ -1,16 +1,16 @@
 {
-  "last_update": "31/12/2026, 23.59.23",
-  "hari": "Kamis",
+  "last_update": "1/1/2027, 05.35.46",
+  "hari": "Jumat",
   "data": [
     {
-      "airingAt": 1798682400,
+      "airingAt": 1798772400,
       "media": {
-        "id": 214974,
+        "id": 202846,
         "title": {
-          "romaji": "Da Xia Shou Mu Ren"
+          "romaji": "Zhen Hun Jie 5"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png"
         },
         "genres": [
           "Action",
@@ -19,79 +19,14 @@
       }
     },
     {
-      "airingAt": 1798682400,
+      "airingAt": 1798794000,
       "media": {
-        "id": 122510,
+        "id": 219924,
         "title": {
-          "romaji": "Xue Zhong Han Dao Xíng"
+          "romaji": "Atashinchi NEXT 3"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx122510-DJKXCRJcpxdF.jpg"
-        },
-        "genres": [
-          "Action",
-          "Adventure",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798682400,
-      "media": {
-        "id": 168102,
-        "title": {
-          "romaji": "Xing Men"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg"
-        },
-        "genres": [
-          "Action",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798682400,
-      "media": {
-        "id": 168102,
-        "title": {
-          "romaji": "Xing Men"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg"
-        },
-        "genres": [
-          "Action",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798682400,
-      "media": {
-        "id": 168102,
-        "title": {
-          "romaji": "Xing Men"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg"
-        },
-        "genres": [
-          "Action",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798686000,
-      "media": {
-        "id": 188753,
-        "title": {
-          "romaji": "Gekkan! Nanmono Anime"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188753-Rkuiizca4QFD.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219924-QcWVi4SqWsXm.jpg"
         },
         "genres": [
           "Comedy",
@@ -100,103 +35,53 @@
       }
     },
     {
-      "airingAt": 1798686000,
+      "airingAt": 1798804800,
       "media": {
-        "id": 206283,
+        "id": 203275,
         "title": {
-          "romaji": "Diyi Xulie 2"
+          "romaji": "Demons' Crest"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206283-pvaO7h1CYzpr.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
         },
         "genres": [
           "Action",
           "Adventure",
-          "Fantasy",
-          "Sci-Fi"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798709400,
-      "media": {
-        "id": 217624,
-        "title": {
-          "romaji": "PetitCure: Precure Fairies Season 4"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217624-Cwkze5dZ5txL.jpg"
-        },
-        "genres": [
-          "Fantasy",
-          "Slice of Life"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798718400,
-      "media": {
-        "id": 195448,
-        "title": {
-          "romaji": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195448-S7Pw4XDOkfvw.jpg"
-        },
-        "genres": [
-          "Drama",
-          "Mystery",
-          "Supernatural"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798720200,
-      "media": {
-        "id": 195448,
-        "title": {
-          "romaji": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195448-S7Pw4XDOkfvw.jpg"
-        },
-        "genres": [
-          "Drama",
-          "Mystery",
-          "Supernatural"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798727400,
-      "media": {
-        "id": 213497,
-        "title": {
-          "romaji": "Sudachi no Maoujou"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg"
-        },
-        "genres": [
-          "Action",
-          "Adventure",
-          "Comedy",
           "Fantasy"
         ]
       }
     },
     {
-      "airingAt": 1798729200,
+      "airingAt": 1798810200,
       "media": {
-        "id": 205289,
+        "id": 207782,
         "title": {
-          "romaji": "Norman the Snowman: Kodomo-tachi no Hitotsuboshi"
+          "romaji": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205289-jGEo3EiniWyB.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg"
         },
         "genres": [
-          "Fantasy"
+          "Fantasy",
+          "Romance"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798819200,
+      "media": {
+        "id": 174427,
+        "title": {
+          "romaji": "Zombie no Afureta Sekai de Ore dake ga Osowarenai"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174427-ozv3bFtwB08m.jpg"
+        },
+        "genres": [
+          "Action",
+          "Ecchi",
+          "Supernatural",
+          "Thriller"
         ]
       }
     }
