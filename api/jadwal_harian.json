@@ -1,5 +1,5 @@
 {
-  "last_update": "31/12/2026, 08.52.36",
+  "last_update": "31/12/2026, 15.56.22",
   "hari": "Kamis",
   "data": [
     {
@@ -11,6 +11,39 @@
         },
         "coverImage": {
           "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg"
+        },
+        "genres": [
+          "Action",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798682400,
+      "media": {
+        "id": 122510,
+        "title": {
+          "romaji": "Xue Zhong Han Dao Xíng"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx122510-DJKXCRJcpxdF.jpg"
+        },
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798682400,
+      "media": {
+        "id": 168102,
+        "title": {
+          "romaji": "Xing Men"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg"
         },
         "genres": [
           "Action",
@@ -37,16 +70,15 @@
     {
       "airingAt": 1798682400,
       "media": {
-        "id": 122510,
+        "id": 168102,
         "title": {
-          "romaji": "Xue Zhong Han Dao Xíng"
+          "romaji": "Xing Men"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx122510-DJKXCRJcpxdF.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg"
         },
         "genres": [
           "Action",
-          "Adventure",
           "Fantasy"
         ]
       }
