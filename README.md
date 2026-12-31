@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-04.28.29_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-08.52.36_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -27,21 +27,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[FrixySubs] BLACK TORCH - S01E05 [1080p CR WEB-DL H.264 AAC] [Napis...` | **1390.89 MB** | [🌐 Tosho](https://animetosho.net/view/715369) • [🐱 Nyaa](https://nekobt.to/torrents/16121239094542) |
-| `[FoundYears] Nia Liston - The Merciless Maiden - S01E07 (1080p HEVC...` | **1106.32 MB** | [🌐 Tosho](https://animetosho.net/view/715368) • [🐱 Nyaa](https://nekobt.to/torrents/16121003147520) |
-| `[FoundYears] Reincarnated as a Sword - S02E11 (ADN WEB-DL 1080p AVC...` | **851.33 MB** | [🌐 Tosho](https://animetosho.net/view/715367) • [🐱 Nyaa](https://nekobt.to/torrents/16120961377295) |
-| `[FrixySubs] BLACK TORCH - S01E04 [1080p CR WEB-DL H.264 AAC] [Napis...` | **1391.41 MB** | [🌐 Tosho](https://animetosho.net/view/715366) • [🐱 Nyaa](https://nekobt.to/torrents/16120669552129) |
-| `[Judas] Majutsu o Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Ju...` | **450.28 MB** | [🌐 Tosho](https://animetosho.net/view/715365) • [🐱 Nyaa](https://nyaa.si/view/2202591) |
-| `Naruto Shippuden Box 06 Remastered [1080p x265 FLAC Multi] - Ryūjin 竜神` | **31201.19 MB** | [🌐 Tosho](https://animetosho.net/view/715364) • [🐱 Nyaa](https://nyaa.si/view/2202590) |
-| `[Ironclad] The Reincarnated Elf Left on a Journey to Master His Mag...` | **467.95 MB** | [🌐 Tosho](https://animetosho.net/view/715363) • [🐱 Nyaa](https://nekobt.to/torrents/16119669724679) |
-| `[TSPlease] Full Clearing Another World under a Goddess with Zero Be...` | **936.69 MB** | [🌐 Tosho](https://animetosho.net/view/715362) • [🐱 Nyaa](https://nekobt.to/torrents/16119336456205) |
-| `[TSPlease] HORROR COLLECTOR S01E12 1080p CR WEB-DL AAC2.0 H.264 (En...` | **927.70 MB** | [🌐 Tosho](https://animetosho.net/view/715361) • [🐱 Nyaa](https://nekobt.to/torrents/16119239431682) |
-| `[Cryooon] Witch Hat Atelier Season 1 (S01) (BD Remux 1080p AVC FLAC...` | **83418.22 MB** | [🌐 Tosho](https://animetosho.net/view/715360) • [🐱 Nyaa](https://nyaa.si/view/2202544) |
-| `[FrixySubs] Romelia War Chronicle - S01E08 [1080p CR WEB-DL H.264 A...` | **1384.30 MB** | [🌐 Tosho](https://animetosho.net/view/715359) • [🐱 Nyaa](https://nekobt.to/torrents/16119153624833) |
-| `[GSH] Vampire Wars (1990) (WEB 1080p AVC DDP) [RoSub] | Vampire Sen...` | **1485.49 MB** | [🌐 Tosho](https://animetosho.net/view/715358) • [🐱 Nyaa](https://nekobt.to/torrents/16119133153280) |
-| `[TSPlease] The Vermilion Mask S01E12 1080p CR WEB-DL AAC2.0 H.264 (...` | **1040.76 MB** | [🌐 Tosho](https://animetosho.net/view/715357) • [🐱 Nyaa](https://nekobt.to/torrents/16119127985679) |
-| `[DKB] Tantei wa Mou, Shindeiru. - S02E13 [1080p][END][HEVC x265 10b...` | **412.20 MB** | [🌐 Tosho](https://animetosho.net/view/715356) • [🐱 Nyaa](https://nyaa.si/view/2202541) |
-| `[SubsNoJutsu] Spirit Circle - S01E01 (1080p WEB x265 AAC) [3F338CDE]` | **635.35 MB** | [🌐 Tosho](https://animetosho.net/view/715355) • [🐱 Nyaa](https://nekobt.to/torrents/16118555924480) |
+| `[scourgeofgrozny] Bottom-tier Character Tomozaki - Specials (S00E01...` | **2493.84 MB** | [🌐 Tosho](https://animetosho.net/view/715400) • [🐱 Nyaa](https://nyaa.si/view/2202615) |
+| `[Doomdos] - Nitian Xie Shen Nian Fan - S02E70 [1080p IQ WEB-DL] [Ag...` | **427.57 MB** | [🌐 Tosho](https://animetosho.net/view/715397) • [🐱 Nyaa](https://nyaa.si/view/2202611) |
+| `[Erai-raws] Disney Twisted-Wonderland: Episode of Savanaclaw - 01 [...` | **405.55 MB** | [🌐 Tosho](https://animetosho.net/view/715396) • [🐱 Nyaa](https://nyaa.si/view/2202609) |
+| `[Erai-raws] Mission: Yozakura Family S02E24 [1080p DSNP WEBRip HEVC...` | **705.07 MB** | [🌐 Tosho](https://animetosho.net/view/715395) • [🐱 Nyaa](https://nekobt.to/torrents/16124419461382) |
+| `[Onalrie] Disney Twisted-Wonderland Episode of Savanaclaw - E02 [10...` | **256.35 MB** | [🌐 Tosho](https://animetosho.net/view/715394) • [🐱 Nyaa](https://onalrie.app/torrent/093efb2b-5e1b-433d-8f0a-a89b476101ea) |
+| `[ItaRemuxxer] Clannad S02E10 [1080p BluRay x265] [Sub-ITA].mkv` | **773.15 MB** | [🌐 Tosho](https://animetosho.net/view/715393) • [🐱 Nyaa](https://animetosho.net/view/715393) |
+| `[ItaRemuxxer] Clannad S02E09 [1080p BluRay x265] [Sub-ITA].mkv` | **769.04 MB** | [🌐 Tosho](https://animetosho.net/view/715392) • [🐱 Nyaa](https://animetosho.net/view/715392) |
+| `[ItaRemuxxer] Clannad S02E08 [1080p BluRay x265] [Sub-ITA].mkv` | **859.80 MB** | [🌐 Tosho](https://animetosho.net/view/715391) • [🐱 Nyaa](https://animetosho.net/view/715391) |
+| `[ItaRemuxxer] Clannad S02E07 [1080p BluRay x265] [Sub-ITA].mkv` | **728.96 MB** | [🌐 Tosho](https://animetosho.net/view/715390) • [🐱 Nyaa](https://animetosho.net/view/715390) |
+| `[ItaRemuxxer] Clannad S02E06 [1080p BluRay x265] [Sub-ITA].mkv` | **855.79 MB** | [🌐 Tosho](https://animetosho.net/view/715389) • [🐱 Nyaa](https://animetosho.net/view/715389) |
+| `[Onalrie] Disney Twisted-Wonderland Episode of Savanaclaw - E01 [10...` | **323.38 MB** | [🌐 Tosho](https://animetosho.net/view/715388) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2183453) |
+| `[Onalrie] Yozakura-san Chi no Daisakusen S02 Part 2 - E12 [1080p WE...` | **370.74 MB** | [🌐 Tosho](https://animetosho.net/view/715387) • [🐱 Nyaa](https://onalrie.app/torrent/2f84e8f0-c00b-4a6e-bcd9-7540947817be) |
+| `[Erai-raws] Disney Twisted-Wonderland: Episode of Savanaclaw - 02 [...` | **737.34 MB** | [🌐 Tosho](https://animetosho.net/view/715383) • [🐱 Nyaa](https://nyaa.si/view/2202605) |
+| `[Erai-raws] Disney Twisted-Wonderland: Episode of Savanaclaw - 01 [...` | **888.65 MB** | [🌐 Tosho](https://animetosho.net/view/715385) • [🐱 Nyaa](https://nyaa.si/view/2202603) |
+| `[Erai-raws] Yozakura-san Chi no Daisakusen 2nd Season Part 2 - 12 [...` | **899.12 MB** | [🌐 Tosho](https://animetosho.net/view/715381) • [🐱 Nyaa](https://nyaa.si/view/2202601) |
 
 ---
 <div align="center">
