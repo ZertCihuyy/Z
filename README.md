@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-10.12.15_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-18.18.52_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -23,21 +23,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[ToonsHub] Three-Body Animated Anthology Parallel Realms S01E03 108...` | **393.87 MB** | [🌐 Tosho](https://animetosho.net/view/715559) • [🐱 Nyaa](https://nyaa.si/view/2202920) |
-| `[Doomdos] - Da Zhuzai - S01E106 [1080p IQ WEB-DL] [The Great Ruler]` | **486.04 MB** | [🌐 Tosho](https://animetosho.net/view/715552) • [🐱 Nyaa](https://nyaa.si/view/2202907) |
-| `[Doomdos] - Ling Wu Dalu - S01E246 [1080p IQ WEB-DL] [Lingwu Contin...` | **198.61 MB** | [🌐 Tosho](https://animetosho.net/view/715550) • [🐱 Nyaa](https://nyaa.si/view/2202905) |
-| `[BSA] Wazamonogatari Karen Ogre E02 [1080p][HEVC x265 10bit][Multi-...` | **521.37 MB** | [🌐 Tosho](https://animetosho.net/view/715548) • [🐱 Nyaa](https://nyaa.si/view/2202902) |
-| `[BSA] Wazamonogatari Karen Ogre E01 [1080p][HEVC x265 10bit][Multi-...` | **628.66 MB** | [🌐 Tosho](https://animetosho.net/view/715549) • [🐱 Nyaa](https://nyaa.si/view/2202901) |
-| `[ToonsHub] Atashinchi NEXT S01E06-E10 1080p AMZN WEB-DL DDP2.0 H.26...` | **1069.72 MB** | [🌐 Tosho](https://animetosho.net/view/715547) • [🐱 Nyaa](https://nyaa.si/view/2202900) |
-| `[ToonsHub] Atashinchi NEXT S01E01-E05 1080p AMZN WEB-DL DDP2.0 H.26...` | **1082.38 MB** | [🌐 Tosho](https://animetosho.net/view/715546) • [🐱 Nyaa](https://nekobt.to/torrents/16147558006529) |
-| `[Doomdos] - Da Zhuzai - S01E106 [1080p IQ WEB-DL] [The Great Ruler]` | **485.72 MB** | [🌐 Tosho](https://animetosho.net/view/715545) • [🐱 Nyaa](https://nyaa.si/view/2202889) |
-| `[Doomdos] - Da Zhuzai - S01E106 [1080p IQ WEB-DL] [The Great Ruler]` | **485.72 MB** | [🌐 Tosho](https://animetosho.net/view/715543) • [🐱 Nyaa](https://nyaa.si/view/2202887) |
-| `[SubVision] World Is Dancing - 10 (WEB 1080p x264 8Bit AAC)` | **743.37 MB** | [🌐 Tosho](https://animetosho.net/view/715542) • [🐱 Nyaa](https://nekobt.to/torrents/16146760440333) |
-| `[SubVision] World Is Dancing - 09 (WEB 1080p x264 8Bit AAC)` | **762.74 MB** | [🌐 Tosho](https://animetosho.net/view/715541) • [🐱 Nyaa](https://nekobt.to/torrents/16146265633289) |
-| `[scourgeofgrozny] Bottom-tier Character Tomozaki - Specials (S00E01...` | **2493.84 MB** | [🌐 Tosho](https://animetosho.net/view/715540) • [🐱 Nyaa](https://nyaa.si/view/2202870) |
-| `[Seigyoku] Mahou no Shimai LuluttoLilly (WEB 1080p Batch) | Magical...` | **16317.52 MB** | [🌐 Tosho](https://animetosho.net/view/715539) • [🐱 Nyaa](https://nyaa.si/view/2202869) |
-| `[Onalrie] Sudachi no Maoujou - S01E01 [1080p WEBRip AV1].mkv` | **196.70 MB** | [🌐 Tosho](https://animetosho.net/view/715538) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2184330) |
-| `[Onalrie] Monogatari Series Off and Monster Season - Wazamonogatari...` | **392.55 MB** | [🌐 Tosho](https://animetosho.net/view/715537) • [🐱 Nyaa](https://onalrie.app/torrent/c59a35fc-a88a-4a78-b127-724ef73c8c05) |
+| `[Bird] Atashin'chi NEXT - 11 (1080p) [834E8209]` | **81.79 MB** | [🌐 Tosho](https://animetosho.net/view/715595) • [🐱 Nyaa](https://nyaa.si/view/2202982) |
+| `[Bird] Atashin'chi NEXT 2 (1080p) [Batch]` | **299.60 MB** | [🌐 Tosho](https://animetosho.net/view/715596) • [🐱 Nyaa](https://nyaa.si/view/2202981) |
+| `[SubsNoJutsu] Gachiakuta - S01E02 (1080p BD x265 OPUS) [08A1F238]` | **339.44 MB** | [🌐 Tosho](https://animetosho.net/view/715594) • [🐱 Nyaa](https://nekobt.to/torrents/16156523391757) |
+| `[SubsNoJutsu] Spirit Circle - S01E03 (1080p WEB x265 AAC) [97B47A5C]` | **602.45 MB** | [🌐 Tosho](https://animetosho.net/view/715593) • [🐱 Nyaa](https://nekobt.to/torrents/16155880541451) |
+| `[RUBaDUB] I Parry Everything (S1 Complete) (1080p) (Dual Audio)` | **9432.41 MB** | [🌐 Tosho](https://animetosho.net/view/715592) • [🐱 Nyaa](https://nyaa.si/view/2202967) |
+| `[Darkmahou] The Three-Body Problem Parallel Realms S01E02 [1080p BI...` | **636.71 MB** | [🌐 Tosho](https://animetosho.net/view/715590) • [🐱 Nyaa](https://nekobt.to/torrents/16154254468352) |
+| `[Darkmahou] The Three-Body Problem Parallel Realms S01E01 [1080p BI...` | **656.08 MB** | [🌐 Tosho](https://animetosho.net/view/715591) • [🐱 Nyaa](https://nekobt.to/torrents/16154253671947) |
+| `[Anime Time] Horimiya & The Missing Pieces [BD] [Dual Audio][1080p]...` | **20137.87 MB** | [🌐 Tosho](https://animetosho.net/view/715589) • [🐱 Nyaa](https://nyaa.si/view/2202962) |
+| `[Anime Time] Alya Sometimes Hides Her Feelings In Russian (Season 1...` | **9128.51 MB** | [🌐 Tosho](https://animetosho.net/view/715588) • [🐱 Nyaa](https://nyaa.si/view/2202961) |
+| `[SubsPlease] Shiotaiou no Satou-san ga Ore ni dake Amai (01-12) (10...` | **16090.84 MB** | [🌐 Tosho](https://animetosho.net/view/715586) • [🐱 Nyaa](https://nyaa.si/view/2202960) |
+| `[Khaoklong] IDOLiSH7 First BEAT! Movie Edition Part 2 (2025) [FLIXE...` | **1798.45 MB** | [🌐 Tosho](https://animetosho.net/view/715583) • [🐱 Nyaa](https://nekobt.to/torrents/16152656010756) |
+| `[Khaoklong] IDOLiSH7 First BEAT! Movie Edition Part 1 (2025) [FLIXE...` | **1746.50 MB** | [🌐 Tosho](https://animetosho.net/view/715582) • [🐱 Nyaa](https://nekobt.to/torrents/16152562809359) |
+| `[SubsPlease] Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo ...` | **14109.76 MB** | [🌐 Tosho](https://animetosho.net/view/715581) • [🐱 Nyaa](https://nyaa.si/view/2202951) |
+| `[Shridhuu][1080p] Perfect World - 完美世界 - Wanmei Shijie - EP290` | **1193.61 MB** | [🌐 Tosho](https://animetosho.net/view/715578) • [🐱 Nyaa](https://nyaa.si/view/2202948) |
+| `[DBD-Raws][Bang Dream! Ave Mujica Prima Aurora][正片+SP+特典][1080P][BD...` | **4881.43 MB** | [🌐 Tosho](https://animetosho.net/view/715576) • [🐱 Nyaa](https://nyaa.si/view/2202946) |
 
 ---
 <div align="center">
