@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-05.35.46_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-10.12.15_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -23,21 +23,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[ToonsHub] Three-Body Animated Anthology Parallel Realms S01E03 108...` | **393.87 MB** | [🌐 Tosho](https://animetosho.net/view/715559) • [🐱 Nyaa](https://nyaa.si/view/2202920) |
+| `[Doomdos] - Da Zhuzai - S01E106 [1080p IQ WEB-DL] [The Great Ruler]` | **486.04 MB** | [🌐 Tosho](https://animetosho.net/view/715552) • [🐱 Nyaa](https://nyaa.si/view/2202907) |
+| `[Doomdos] - Ling Wu Dalu - S01E246 [1080p IQ WEB-DL] [Lingwu Contin...` | **198.61 MB** | [🌐 Tosho](https://animetosho.net/view/715550) • [🐱 Nyaa](https://nyaa.si/view/2202905) |
+| `[BSA] Wazamonogatari Karen Ogre E02 [1080p][HEVC x265 10bit][Multi-...` | **521.37 MB** | [🌐 Tosho](https://animetosho.net/view/715548) • [🐱 Nyaa](https://nyaa.si/view/2202902) |
+| `[BSA] Wazamonogatari Karen Ogre E01 [1080p][HEVC x265 10bit][Multi-...` | **628.66 MB** | [🌐 Tosho](https://animetosho.net/view/715549) • [🐱 Nyaa](https://nyaa.si/view/2202901) |
+| `[ToonsHub] Atashinchi NEXT S01E06-E10 1080p AMZN WEB-DL DDP2.0 H.26...` | **1069.72 MB** | [🌐 Tosho](https://animetosho.net/view/715547) • [🐱 Nyaa](https://nyaa.si/view/2202900) |
+| `[ToonsHub] Atashinchi NEXT S01E01-E05 1080p AMZN WEB-DL DDP2.0 H.26...` | **1082.38 MB** | [🌐 Tosho](https://animetosho.net/view/715546) • [🐱 Nyaa](https://nekobt.to/torrents/16147558006529) |
+| `[Doomdos] - Da Zhuzai - S01E106 [1080p IQ WEB-DL] [The Great Ruler]` | **485.72 MB** | [🌐 Tosho](https://animetosho.net/view/715545) • [🐱 Nyaa](https://nyaa.si/view/2202889) |
+| `[Doomdos] - Da Zhuzai - S01E106 [1080p IQ WEB-DL] [The Great Ruler]` | **485.72 MB** | [🌐 Tosho](https://animetosho.net/view/715543) • [🐱 Nyaa](https://nyaa.si/view/2202887) |
+| `[SubVision] World Is Dancing - 10 (WEB 1080p x264 8Bit AAC)` | **743.37 MB** | [🌐 Tosho](https://animetosho.net/view/715542) • [🐱 Nyaa](https://nekobt.to/torrents/16146760440333) |
+| `[SubVision] World Is Dancing - 09 (WEB 1080p x264 8Bit AAC)` | **762.74 MB** | [🌐 Tosho](https://animetosho.net/view/715541) • [🐱 Nyaa](https://nekobt.to/torrents/16146265633289) |
+| `[scourgeofgrozny] Bottom-tier Character Tomozaki - Specials (S00E01...` | **2493.84 MB** | [🌐 Tosho](https://animetosho.net/view/715540) • [🐱 Nyaa](https://nyaa.si/view/2202870) |
+| `[Seigyoku] Mahou no Shimai LuluttoLilly (WEB 1080p Batch) | Magical...` | **16317.52 MB** | [🌐 Tosho](https://animetosho.net/view/715539) • [🐱 Nyaa](https://nyaa.si/view/2202869) |
 | `[Onalrie] Sudachi no Maoujou - S01E01 [1080p WEBRip AV1].mkv` | **196.70 MB** | [🌐 Tosho](https://animetosho.net/view/715538) • [🐱 Nyaa](https://www.tokyotosho.info/details.php?id=2184330) |
 | `[Onalrie] Monogatari Series Off and Monster Season - Wazamonogatari...` | **392.55 MB** | [🌐 Tosho](https://animetosho.net/view/715537) • [🐱 Nyaa](https://onalrie.app/torrent/c59a35fc-a88a-4a78-b127-724ef73c8c05) |
-| `[Onalrie] Monogatari Series Off and Monster Season - Wazamonogatari...` | **483.95 MB** | [🌐 Tosho](https://animetosho.net/view/715536) • [🐱 Nyaa](https://onalrie.app/torrent/6c27a2a4-5f19-4d69-bae5-bdb9845ff1a2) |
-| `[Anime Time] Dragon Ball Super Beerus - S01E08 [1080p][HEVC 10bit x...` | **668.05 MB** | [🌐 Tosho](https://animetosho.net/view/715535) • [🐱 Nyaa](https://nyaa.si/view/2202853) |
-| `[Judas] Sudachi no Maou-jou (The Fledgling Demon Lord's Starter Sho...` | **254.18 MB** | [🌐 Tosho](https://animetosho.net/view/715534) • [🐱 Nyaa](https://nyaa.si/view/2202852) |
-| `[Erai-raws] Sudachi no Maoujou - 01 [1080p CR WEB-DL AVC AAC][Multi...` | **904.51 MB** | [🌐 Tosho](https://animetosho.net/view/715533) • [🐱 Nyaa](https://nyaa.si/view/2202847) |
-| `[Erai-raws] Monogatari Series: Off and Monster Season - Wazamonogat...` | **1156.57 MB** | [🌐 Tosho](https://animetosho.net/view/715531) • [🐱 Nyaa](https://nyaa.si/view/2202845) |
-| `[Erai-raws] Monogatari Series: Off and Monster Season - Wazamonogat...` | **1195.96 MB** | [🌐 Tosho](https://animetosho.net/view/715529) • [🐱 Nyaa](https://nyaa.si/view/2202843) |
-| `[BSA] Sudachi no Maoujou - S01E01 [1080p][HEVC x265 10bit][Dual-Aud...` | **273.69 MB** | [🌐 Tosho](https://animetosho.net/view/715526) • [🐱 Nyaa](https://nyaa.si/view/2202842) |
-| `[Some-Stuffs] Steel Ball Run - JoJo's Bizarre Adventure 07 (1080p) ...` | **868.16 MB** | [🌐 Tosho](https://animetosho.net/view/715527) • [🐱 Nyaa](https://nyaa.si/view/2202841) |
-| `[Yameii] The Fledgling Demon Lord's Starter Shop - S01E01 [English ...` | **901.90 MB** | [🌐 Tosho](https://animetosho.net/view/715524) • [🐱 Nyaa](https://nekobt.to/torrents/16143262342154) |
-| `[AnoZu] Dragon Ball Super: Beerus S01E08 1080p CR WEB-DL Dual-Audio...` | **970.99 MB** | [🌐 Tosho](https://animetosho.net/view/715523) • [🐱 Nyaa](https://nyaa.si/view/2202837) |
-| `[BSA] Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. -...` | **3247.10 MB** | [🌐 Tosho](https://animetosho.net/view/715522) • [🐱 Nyaa](https://nyaa.si/view/2202836) |
-| `[Gecko] Chiikawa - S01E241-E362 (ちいかわ) [IQ.WEB-DL 1080P AVC, AAC, M...` | **1317.83 MB** | [🌐 Tosho](https://animetosho.net/view/715521) • [🐱 Nyaa](https://nekobt.to/torrents/16142433428225) |
-| `Welsh and Shedar S01E10 1080p YT WEB-DL DUAL AAC2.0 H.264 (Aoki Den...` | **151.23 MB** | [🌐 Tosho](https://animetosho.net/view/715520) • [🐱 Nyaa](https://nyaa.si/view/2202832) |
 
 ---
 <div align="center">
