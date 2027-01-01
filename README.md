@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-18.18.52_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-01.55.51_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -9,35 +9,39 @@
 
 ---
 
-### 📅 Jadwal Rilis Hari Ini: **Jumat**
+### 📅 Jadwal Rilis Hari Ini: **Sabtu**
 | Poster | Jam (WIB) | Judul Anime | Genre |
 | :---: | :---: | --- | --- |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png" width="45" style="border-radius: 4px;"> | `10.00` | **[Zhen Hun Jie 5](https://anilist.co/anime/202846)** | *Action, Fantasy* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219924-QcWVi4SqWsXm.jpg" width="45" style="border-radius: 4px;"> | `16.00` | **[Atashinchi NEXT 3](https://anilist.co/anime/219924)** | *Comedy, Slice of Life* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg" width="45" style="border-radius: 4px;"> | `19.00` | **[Demons' Crest](https://anilist.co/anime/203275)** | *Action, Adventure, Fantasy* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg" width="45" style="border-radius: 4px;"> | `20.30` | **[Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu](https://anilist.co/anime/207782)** | *Fantasy, Romance* |
-| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174427-ozv3bFtwB08m.jpg" width="45" style="border-radius: 4px;"> | `23.00` | **[Zombie no Afureta Sekai de Ore dake ga Osowarenai](https://anilist.co/anime/174427)** | *Action, Ecchi, Supernatural, Thriller* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png" width="45" style="border-radius: 4px;"> | `07.26` | **[Rilakkuma](https://anilist.co/anime/183231)** | *Fantasy, Slice of Life* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214260-m2fg5OwduwSt.jpg" width="45" style="border-radius: 4px;"> | `08.00` | **[Zeri Feisheng](https://anilist.co/anime/214260)** | *Action, Adventure, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137683-IMuvIECdZNBh.png" width="45" style="border-radius: 4px;"> | `09.00` | **[Douluo Dalu 2: Jueshi Tangmen](https://anilist.co/anime/137683)** | *Action, Adventure, Fantasy, Romance* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202851-iHwg4I1NdfMx.jpg" width="45" style="border-radius: 4px;"> | `10.00` | **[Fanren Xiu Xian Zhuan Di Wu Ji](https://anilist.co/anime/202851)** | *Action, Adventure, Fantasy* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b966-QUCdKAk4ls9J.jpg" width="45" style="border-radius: 4px;"> | `14.30` | **[Crayon Shin-chan](https://anilist.co/anime/966)** | *Comedy, Ecchi, Slice of Life* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b8687-bBnJMGnih4PT.jpg" width="45" style="border-radius: 4px;"> | `15.00` | **[Doraemon (2005)](https://anilist.co/anime/8687)** | *Adventure, Comedy, Sci-Fi* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg" width="45" style="border-radius: 4px;"> | `16.00` | **[Meitantei Conan](https://anilist.co/anime/235)** | *Adventure, Comedy, Mystery, Psychological* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205907-kwoIib8HTf1r.jpg" width="45" style="border-radius: 4px;"> | `17.00` | **[Huo Wang](https://anilist.co/anime/205907)** | *Adventure, Drama, Horror, Psychological, Supernatural* |
+| <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217011-QvTccL06Wc4d.jpg" width="45" style="border-radius: 4px;"> | `19.30` | **[Neko to Ryuu 2nd Season](https://anilist.co/anime/217011)** | *Adventure, Fantasy* |
 
 ### 📥 Rilisan Terbaru (1080p)
 > *Otomatis dipindai dari database Animetosho XYZ & Nyaa.*
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Bird] Atashin'chi NEXT - 11 (1080p) [834E8209]` | **81.79 MB** | [🌐 Tosho](https://animetosho.net/view/715595) • [🐱 Nyaa](https://nyaa.si/view/2202982) |
-| `[Bird] Atashin'chi NEXT 2 (1080p) [Batch]` | **299.60 MB** | [🌐 Tosho](https://animetosho.net/view/715596) • [🐱 Nyaa](https://nyaa.si/view/2202981) |
-| `[SubsNoJutsu] Gachiakuta - S01E02 (1080p BD x265 OPUS) [08A1F238]` | **339.44 MB** | [🌐 Tosho](https://animetosho.net/view/715594) • [🐱 Nyaa](https://nekobt.to/torrents/16156523391757) |
-| `[SubsNoJutsu] Spirit Circle - S01E03 (1080p WEB x265 AAC) [97B47A5C]` | **602.45 MB** | [🌐 Tosho](https://animetosho.net/view/715593) • [🐱 Nyaa](https://nekobt.to/torrents/16155880541451) |
-| `[RUBaDUB] I Parry Everything (S1 Complete) (1080p) (Dual Audio)` | **9432.41 MB** | [🌐 Tosho](https://animetosho.net/view/715592) • [🐱 Nyaa](https://nyaa.si/view/2202967) |
-| `[Darkmahou] The Three-Body Problem Parallel Realms S01E02 [1080p BI...` | **636.71 MB** | [🌐 Tosho](https://animetosho.net/view/715590) • [🐱 Nyaa](https://nekobt.to/torrents/16154254468352) |
-| `[Darkmahou] The Three-Body Problem Parallel Realms S01E01 [1080p BI...` | **656.08 MB** | [🌐 Tosho](https://animetosho.net/view/715591) • [🐱 Nyaa](https://nekobt.to/torrents/16154253671947) |
-| `[Anime Time] Horimiya & The Missing Pieces [BD] [Dual Audio][1080p]...` | **20137.87 MB** | [🌐 Tosho](https://animetosho.net/view/715589) • [🐱 Nyaa](https://nyaa.si/view/2202962) |
-| `[Anime Time] Alya Sometimes Hides Her Feelings In Russian (Season 1...` | **9128.51 MB** | [🌐 Tosho](https://animetosho.net/view/715588) • [🐱 Nyaa](https://nyaa.si/view/2202961) |
-| `[SubsPlease] Shiotaiou no Satou-san ga Ore ni dake Amai (01-12) (10...` | **16090.84 MB** | [🌐 Tosho](https://animetosho.net/view/715586) • [🐱 Nyaa](https://nyaa.si/view/2202960) |
-| `[Khaoklong] IDOLiSH7 First BEAT! Movie Edition Part 2 (2025) [FLIXE...` | **1798.45 MB** | [🌐 Tosho](https://animetosho.net/view/715583) • [🐱 Nyaa](https://nekobt.to/torrents/16152656010756) |
-| `[Khaoklong] IDOLiSH7 First BEAT! Movie Edition Part 1 (2025) [FLIXE...` | **1746.50 MB** | [🌐 Tosho](https://animetosho.net/view/715582) • [🐱 Nyaa](https://nekobt.to/torrents/16152562809359) |
-| `[SubsPlease] Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo ...` | **14109.76 MB** | [🌐 Tosho](https://animetosho.net/view/715581) • [🐱 Nyaa](https://nyaa.si/view/2202951) |
-| `[Shridhuu][1080p] Perfect World - 完美世界 - Wanmei Shijie - EP290` | **1193.61 MB** | [🌐 Tosho](https://animetosho.net/view/715578) • [🐱 Nyaa](https://nyaa.si/view/2202948) |
-| `[DBD-Raws][Bang Dream! Ave Mujica Prima Aurora][正片+SP+特典][1080P][BD...` | **4881.43 MB** | [🌐 Tosho](https://animetosho.net/view/715576) • [🐱 Nyaa](https://nyaa.si/view/2202946) |
+| `[ToonsHub] Welsh and Shedar S01E10 1080p NF WEB-DL DUAL AAC2.0 H.26...` | **854.90 MB** | [🌐 Tosho](https://animetosho.net/view/715651) • [🐱 Nyaa](https://nyaa.si/view/2203087) |
+| `[Darkmahou] In a World Full of Zombies I'm the Only One Who Doesn't...` | **656.56 MB** | [🌐 Tosho](https://animetosho.net/view/715650) • [🐱 Nyaa](https://nekobt.to/torrents/16163220914188) |
+| `[GHOST] Devils Line (BD 1080p HEVC 10bit Dual Audio AC3)` | **13902.17 MB** | [🌐 Tosho](https://animetosho.net/view/715649) • [🐱 Nyaa](https://nyaa.si/view/2203086) |
+| `[ToonsHub] Im Dating a Dark Summoner S00E09 1080p HIDIVE WEB-DL AAC...` | **389.29 MB** | [🌐 Tosho](https://animetosho.net/view/715648) • [🐱 Nyaa](https://nyaa.si/view/2203085) |
+| `[Feibanyama] Blue Box S02E10 [AMZN WebRip 1080p H265 Veryslow EAC3 ...` | **468.52 MB** | [🌐 Tosho](https://animetosho.net/view/715647) • [🐱 Nyaa](https://nyaa.si/view/2203082) |
+| `[ItaRemuxxer] Clannad S02E20 [1080p BluRay x265] [Sub-ITA].mkv` | **815.05 MB** | [🌐 Tosho](https://animetosho.net/view/715646) • [🐱 Nyaa](https://animetosho.net/view/715646) |
+| `[ItaRemuxxer] Clannad S02E19 [1080p BluRay x265] [Sub-ITA].mkv` | **675.36 MB** | [🌐 Tosho](https://animetosho.net/view/715645) • [🐱 Nyaa](https://animetosho.net/view/715645) |
+| `[ItaRemuxxer] Clannad S02E18 [1080p BluRay x265] [Sub-ITA].mkv` | **768.07 MB** | [🌐 Tosho](https://animetosho.net/view/715644) • [🐱 Nyaa](https://animetosho.net/view/715644) |
+| `[ItaRemuxxer] Clannad S02E17 [1080p BluRay x265] [Sub-ITA].mkv` | **1096.39 MB** | [🌐 Tosho](https://animetosho.net/view/715643) • [🐱 Nyaa](https://animetosho.net/view/715643) |
+| `[ItaRemuxxer] Clannad S02E16 [1080p BluRay x265] [Sub-ITA].mkv` | **862.57 MB** | [🌐 Tosho](https://animetosho.net/view/715642) • [🐱 Nyaa](https://animetosho.net/view/715642) |
+| `[VoidWalkers] BLAME! (2017) [BD][1080p JP+EN Opus AV1][EN-subs]` | **1494.95 MB** | [🌐 Tosho](https://animetosho.net/view/715641) • [🐱 Nyaa](https://nekobt.to/torrents/16162474455307) |
+| `[ASW] Dark Summoner to Dekiteiru - Omake Shorts - 09 [1080p HEVC x2...` | **272.81 MB** | [🌐 Tosho](https://animetosho.net/view/715640) • [🐱 Nyaa](https://nyaa.si/view/2203079) |
+| `[BSA] Odebu Akujo ni Tensei shitara - S01E01 [1080p][HEVC x265 10bi...` | **295.57 MB** | [🌐 Tosho](https://animetosho.net/view/715639) • [🐱 Nyaa](https://nyaa.si/view/2203077) |
+| `In a World Full of Zombies Im the Only One Who Doesnt Get Attacked ...` | **329.72 MB** | [🌐 Tosho](https://animetosho.net/view/715638) • [🐱 Nyaa](https://nyaa.si/view/2203075) |
+| `[SubsPlease] Dark Summoner to Dekiteiru - Omake Shorts - 09 (1080p)...` | **389.25 MB** | [🌐 Tosho](https://animetosho.net/view/715636) • [🐱 Nyaa](https://nyaa.si/view/2203073) |
 
 ---
 <div align="center">

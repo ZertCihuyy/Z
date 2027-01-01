@@ -1,48 +1,32 @@
 {
-  "last_update": "1/1/2027, 18.18.52",
-  "hari": "Jumat",
+  "last_update": "2/1/2027, 01.55.51",
+  "hari": "Sabtu",
   "data": [
     {
-      "airingAt": 1798772400,
+      "airingAt": 1798849560,
       "media": {
-        "id": 202846,
+        "id": 183231,
         "title": {
-          "romaji": "Zhen Hun Jie 5"
+          "romaji": "Rilakkuma"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png"
         },
         "genres": [
-          "Action",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798794000,
-      "media": {
-        "id": 219924,
-        "title": {
-          "romaji": "Atashinchi NEXT 3"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219924-QcWVi4SqWsXm.jpg"
-        },
-        "genres": [
-          "Comedy",
+          "Fantasy",
           "Slice of Life"
         ]
       }
     },
     {
-      "airingAt": 1798804800,
+      "airingAt": 1798851600,
       "media": {
-        "id": 203275,
+        "id": 214260,
         "title": {
-          "romaji": "Demons' Crest"
+          "romaji": "Zeri Feisheng"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214260-m2fg5OwduwSt.jpg"
         },
         "genres": [
           "Action",
@@ -52,36 +36,124 @@
       }
     },
     {
-      "airingAt": 1798810200,
+      "airingAt": 1798855200,
       "media": {
-        "id": 207782,
+        "id": 137683,
         "title": {
-          "romaji": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu"
+          "romaji": "Douluo Dalu 2: Jueshi Tangmen"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137683-IMuvIECdZNBh.png"
         },
         "genres": [
+          "Action",
+          "Adventure",
           "Fantasy",
           "Romance"
         ]
       }
     },
     {
-      "airingAt": 1798819200,
+      "airingAt": 1798858800,
       "media": {
-        "id": 174427,
+        "id": 202851,
         "title": {
-          "romaji": "Zombie no Afureta Sekai de Ore dake ga Osowarenai"
+          "romaji": "Fanren Xiu Xian Zhuan Di Wu Ji"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174427-ozv3bFtwB08m.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202851-iHwg4I1NdfMx.jpg"
         },
         "genres": [
           "Action",
+          "Adventure",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798875000,
+      "media": {
+        "id": 966,
+        "title": {
+          "romaji": "Crayon Shin-chan"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b966-QUCdKAk4ls9J.jpg"
+        },
+        "genres": [
+          "Comedy",
           "Ecchi",
-          "Supernatural",
-          "Thriller"
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798876800,
+      "media": {
+        "id": 8687,
+        "title": {
+          "romaji": "Doraemon (2005)"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b8687-bBnJMGnih4PT.jpg"
+        },
+        "genres": [
+          "Adventure",
+          "Comedy",
+          "Sci-Fi"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798880400,
+      "media": {
+        "id": 235,
+        "title": {
+          "romaji": "Meitantei Conan"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg"
+        },
+        "genres": [
+          "Adventure",
+          "Comedy",
+          "Mystery",
+          "Psychological"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798884000,
+      "media": {
+        "id": 205907,
+        "title": {
+          "romaji": "Huo Wang"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205907-kwoIib8HTf1r.jpg"
+        },
+        "genres": [
+          "Adventure",
+          "Drama",
+          "Horror",
+          "Psychological",
+          "Supernatural"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798893000,
+      "media": {
+        "id": 217011,
+        "title": {
+          "romaji": "Neko to Ryuu 2nd Season"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217011-QvTccL06Wc4d.jpg"
+        },
+        "genres": [
+          "Adventure",
+          "Fantasy"
         ]
       }
     }
