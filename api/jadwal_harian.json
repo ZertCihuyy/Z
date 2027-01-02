@@ -1,32 +1,90 @@
 {
-  "last_update": "2/1/2027, 21.20.01",
-  "hari": "Sabtu",
+  "last_update": "3/1/2027, 02.31.08",
+  "hari": "Minggu",
   "data": [
     {
-      "airingAt": 1798849560,
+      "airingAt": 1798927200,
       "media": {
-        "id": 183231,
+        "id": 204269,
         "title": {
-          "romaji": "Rilakkuma"
+          "romaji": "Odekake Kozame Season 2"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204269-fTR4iyVjTHiC.png"
         },
         "genres": [
-          "Fantasy",
           "Slice of Life"
         ]
       }
     },
     {
-      "airingAt": 1798851600,
+      "airingAt": 1798927200,
       "media": {
-        "id": 214260,
+        "id": 213298,
         "title": {
-          "romaji": "Zeri Feisheng"
+          "romaji": "Yuruyuru Zukan"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214260-m2fg5OwduwSt.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213298-ymB1Sw0yDZ0Y.jpg"
+        },
+        "genres": []
+      }
+    },
+    {
+      "airingAt": 1798930800,
+      "media": {
+        "id": 185646,
+        "title": {
+          "romaji": "Koupen-chan"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185646-2eGmsnaSHiLC.jpg"
+        },
+        "genres": [
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798935360,
+      "media": {
+        "id": 216860,
+        "title": {
+          "romaji": "Punirunes Puni 4"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216860-ghfSopHbPVNa.png"
+        },
+        "genres": [
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798941600,
+      "media": {
+        "id": 155723,
+        "title": {
+          "romaji": "Wushen Zhuzai: Da Wei Pian"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155723-hM261Imc5yfd.png"
+        },
+        "genres": [
+          "Action",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798941600,
+      "media": {
+        "id": 213356,
+        "title": {
+          "romaji": "Guangyin Zhi Wai 2"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213356-nYFTX2yeMBd5.jpg"
         },
         "genres": [
           "Action",
@@ -36,17 +94,119 @@
       }
     },
     {
-      "airingAt": 1798855200,
+      "airingAt": 1798941600,
       "media": {
-        "id": 137683,
+        "id": 206215,
         "title": {
-          "romaji": "Douluo Dalu 2: Jueshi Tangmen"
+          "romaji": "Wu Dong Qiankun 7"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137683-IMuvIECdZNBh.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206215-bmriRWFtSSo0.jpg"
         },
         "genres": [
           "Action",
+          "Adventure",
+          "Fantasy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798966800,
+      "media": {
+        "id": 118123,
+        "title": {
+          "romaji": "Holo no Graffiti"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png"
+        },
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798968600,
+      "media": {
+        "id": 2406,
+        "title": {
+          "romaji": "Sazae-san"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx2406-nP8NIct9Sci3.jpg"
+        },
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798981200,
+      "media": {
+        "id": 207328,
+        "title": {
+          "romaji": "Yuukyuu no Gusha Asley no, Kenja no Susume"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207328-IukfCTafnp3u.jpg"
+        },
+        "genres": [
+          "Comedy",
+          "Fantasy",
+          "Romance",
+          "Supernatural"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798984800,
+      "media": {
+        "id": 214969,
+        "title": {
+          "romaji": "Akazukin, Tabi no Tochuu de Shitai to Deau."
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214969-ODQE9OC4V2G6.jpg"
+        },
+        "genres": [
+          "Fantasy",
+          "Mystery"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798986600,
+      "media": {
+        "id": 186741,
+        "title": {
+          "romaji": "Himekishi-sama no Himo"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186741-jfAFI71jie1x.jpg"
+        },
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Fantasy",
+          "Romance"
+        ]
+      }
+    },
+    {
+      "airingAt": 1798988400,
+      "media": {
+        "id": 209463,
+        "title": {
+          "romaji": "Kanata Kara"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209463-Yxk2q10RXgg8.jpg"
+        },
+        "genres": [
           "Adventure",
           "Fantasy",
           "Romance"
@@ -54,88 +214,33 @@
       }
     },
     {
-      "airingAt": 1798858800,
+      "airingAt": 1798992000,
       "media": {
-        "id": 202851,
+        "id": 219618,
         "title": {
-          "romaji": "Fanren Xiu Xian Zhuan Di Wu Ji"
+          "romaji": "Karada ni Ii Otoko"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202851-iHwg4I1NdfMx.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219618-UXxjFAtf3MNt.jpg"
         },
         "genres": [
-          "Action",
-          "Adventure",
-          "Fantasy"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798875000,
-      "media": {
-        "id": 966,
-        "title": {
-          "romaji": "Crayon Shin-chan"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b966-QUCdKAk4ls9J.jpg"
-        },
-        "genres": [
-          "Comedy",
-          "Ecchi",
-          "Slice of Life"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798876800,
-      "media": {
-        "id": 8687,
-        "title": {
-          "romaji": "Doraemon (2005)"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b8687-bBnJMGnih4PT.jpg"
-        },
-        "genres": [
-          "Adventure",
-          "Comedy",
-          "Sci-Fi"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798884000,
-      "media": {
-        "id": 205907,
-        "title": {
-          "romaji": "Huo Wang"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205907-kwoIib8HTf1r.jpg"
-        },
-        "genres": [
-          "Adventure",
           "Drama",
-          "Horror",
-          "Psychological",
-          "Supernatural"
+          "Romance"
         ]
       }
     },
     {
-      "airingAt": 1798893000,
+      "airingAt": 1798992300,
       "media": {
-        "id": 217011,
+        "id": 219621,
         "title": {
-          "romaji": "Neko to Ryuu 2nd Season"
+          "romaji": "Hagure Idol: Jigoku-hen"
         },
         "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217011-QvTccL06Wc4d.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219621-1Knelst55abX.jpg"
         },
         "genres": [
-          "Adventure",
-          "Fantasy"
+          "Action"
         ]
       }
     }
