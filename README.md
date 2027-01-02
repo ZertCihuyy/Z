@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-01.55.51_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-07.29.02_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -27,21 +27,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
+| `[Erai-raws] Demons Crest - 10 [1080p AMZN WEBRip HEVC EAC3][MultiSu...` | **437.67 MB** | [🌐 Tosho](https://animetosho.net/view/715668) • [🐱 Nyaa](https://nekobt.to/torrents/16168918529806) |
+| `[Mehul] That Time I Got Reincarnated as a Slime - S00E02-E06 (OAD) ...` | **11332.87 MB** | [🌐 Tosho](https://animetosho.net/view/715666) • [🐱 Nyaa](https://nyaa.si/view/2203124) |
+| `[Chihiro] Slime Taoshite 300-nen Shiranai Uchi ni Level Max ni Natt...` | **1141.79 MB** | [🌐 Tosho](https://animetosho.net/view/715665) • [🐱 Nyaa](https://nyaa.si/view/2203123) |
+| `[Cryon] Cyberpunk: Edgerunners Season 1 (S01v2) (BD 1080p AV1 10-bi...` | **11236.95 MB** | [🌐 Tosho](https://animetosho.net/view/715664) • [🐱 Nyaa](https://nyaa.si/view/2203121) |
+| `[Cryon] Arknights Season 1-3 (S01v2 S02v2 S03v2) (BD 1080p AV1 10-b...` | **13395.99 MB** | [🌐 Tosho](https://animetosho.net/view/715663) • [🐱 Nyaa](https://nyaa.si/view/2203120) |
+| `[Gecko] Chiikawa - S01E40 (ちいかわ) [YTB.WEB-DL 1080P AVC, Opus M-AUD,...` | **10.40 MB** | [🌐 Tosho](https://animetosho.net/view/715662) • [🐱 Nyaa](https://nekobt.to/torrents/16166797456389) |
+| `[Cryooon] Wistoria: Wand and Sword Season 2 (S02v3) (BD Remux 1080p...` | **68978.28 MB** | [🌐 Tosho](https://animetosho.net/view/715661) • [🐱 Nyaa](https://nyaa.si/view/2203117) |
+| `[Anime Time] The Iceblade Sorcerer Shall Rule The World (Season 2 E...` | **6123.31 MB** | [🌐 Tosho](https://animetosho.net/view/715660) • [🐱 Nyaa](https://nyaa.si/view/2203116) |
+| `[CicakRumah] The Final-Boss Prince Is Somehow Obsessed with the Chu...` | **1008.58 MB** | [🌐 Tosho](https://animetosho.net/view/715658) • [🐱 Nyaa](https://nekobt.to/torrents/16165415879428) |
+| `[Subarachii] Onegai AiPri - 39 [WEB AMZN 1080p h264 AC3].mkv` | **1329.17 MB** | [🌐 Tosho](https://animetosho.net/view/715657) • [🐱 Nyaa](https://nekobt.to/torrents/16165365718281) |
+| `[Gecko] Chibi Godzilla Raids Again - S01E124 (ちびゴジラの逆襲; Chibi Godzi...` | **46.54 MB** | [🌐 Tosho](https://animetosho.net/view/715656) • [🐱 Nyaa](https://nekobt.to/torrents/16165054172419) |
+| `[Judas] Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni...` | **229.22 MB** | [🌐 Tosho](https://animetosho.net/view/715655) • [🐱 Nyaa](https://nyaa.si/view/2203111) |
+| `[Anime Time] The Iceblade Sorcerer Shall Rule The World (Season 1) ...` | **9442.15 MB** | [🌐 Tosho](https://animetosho.net/view/715652) • [🐱 Nyaa](https://nyaa.si/view/2203098) |
+| `[Anime Time] The Fragrant Flower Blooms With Dignity (Season 1) [BD...` | **10149.19 MB** | [🌐 Tosho](https://animetosho.net/view/715653) • [🐱 Nyaa](https://nyaa.si/view/2203097) |
 | `[ToonsHub] Welsh and Shedar S01E10 1080p NF WEB-DL DUAL AAC2.0 H.26...` | **854.90 MB** | [🌐 Tosho](https://animetosho.net/view/715651) • [🐱 Nyaa](https://nyaa.si/view/2203087) |
-| `[Darkmahou] In a World Full of Zombies I'm the Only One Who Doesn't...` | **656.56 MB** | [🌐 Tosho](https://animetosho.net/view/715650) • [🐱 Nyaa](https://nekobt.to/torrents/16163220914188) |
-| `[GHOST] Devils Line (BD 1080p HEVC 10bit Dual Audio AC3)` | **13902.17 MB** | [🌐 Tosho](https://animetosho.net/view/715649) • [🐱 Nyaa](https://nyaa.si/view/2203086) |
-| `[ToonsHub] Im Dating a Dark Summoner S00E09 1080p HIDIVE WEB-DL AAC...` | **389.29 MB** | [🌐 Tosho](https://animetosho.net/view/715648) • [🐱 Nyaa](https://nyaa.si/view/2203085) |
-| `[Feibanyama] Blue Box S02E10 [AMZN WebRip 1080p H265 Veryslow EAC3 ...` | **468.52 MB** | [🌐 Tosho](https://animetosho.net/view/715647) • [🐱 Nyaa](https://nyaa.si/view/2203082) |
-| `[ItaRemuxxer] Clannad S02E20 [1080p BluRay x265] [Sub-ITA].mkv` | **815.05 MB** | [🌐 Tosho](https://animetosho.net/view/715646) • [🐱 Nyaa](https://animetosho.net/view/715646) |
-| `[ItaRemuxxer] Clannad S02E19 [1080p BluRay x265] [Sub-ITA].mkv` | **675.36 MB** | [🌐 Tosho](https://animetosho.net/view/715645) • [🐱 Nyaa](https://animetosho.net/view/715645) |
-| `[ItaRemuxxer] Clannad S02E18 [1080p BluRay x265] [Sub-ITA].mkv` | **768.07 MB** | [🌐 Tosho](https://animetosho.net/view/715644) • [🐱 Nyaa](https://animetosho.net/view/715644) |
-| `[ItaRemuxxer] Clannad S02E17 [1080p BluRay x265] [Sub-ITA].mkv` | **1096.39 MB** | [🌐 Tosho](https://animetosho.net/view/715643) • [🐱 Nyaa](https://animetosho.net/view/715643) |
-| `[ItaRemuxxer] Clannad S02E16 [1080p BluRay x265] [Sub-ITA].mkv` | **862.57 MB** | [🌐 Tosho](https://animetosho.net/view/715642) • [🐱 Nyaa](https://animetosho.net/view/715642) |
-| `[VoidWalkers] BLAME! (2017) [BD][1080p JP+EN Opus AV1][EN-subs]` | **1494.95 MB** | [🌐 Tosho](https://animetosho.net/view/715641) • [🐱 Nyaa](https://nekobt.to/torrents/16162474455307) |
-| `[ASW] Dark Summoner to Dekiteiru - Omake Shorts - 09 [1080p HEVC x2...` | **272.81 MB** | [🌐 Tosho](https://animetosho.net/view/715640) • [🐱 Nyaa](https://nyaa.si/view/2203079) |
-| `[BSA] Odebu Akujo ni Tensei shitara - S01E01 [1080p][HEVC x265 10bi...` | **295.57 MB** | [🌐 Tosho](https://animetosho.net/view/715639) • [🐱 Nyaa](https://nyaa.si/view/2203077) |
-| `In a World Full of Zombies Im the Only One Who Doesnt Get Attacked ...` | **329.72 MB** | [🌐 Tosho](https://animetosho.net/view/715638) • [🐱 Nyaa](https://nyaa.si/view/2203075) |
-| `[SubsPlease] Dark Summoner to Dekiteiru - Omake Shorts - 09 (1080p)...` | **389.25 MB** | [🌐 Tosho](https://animetosho.net/view/715636) • [🐱 Nyaa](https://nyaa.si/view/2203073) |
 
 ---
 <div align="center">
