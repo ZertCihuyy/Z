@@ -1,5 +1,5 @@
 {
-  "last_update": "2/1/2027, 13.58.27",
+  "last_update": "2/1/2027, 21.20.01",
   "hari": "Sabtu",
   "data": [
     {
@@ -101,24 +101,6 @@
           "Adventure",
           "Comedy",
           "Sci-Fi"
-        ]
-      }
-    },
-    {
-      "airingAt": 1798880400,
-      "media": {
-        "id": 235,
-        "title": {
-          "romaji": "Meitantei Conan"
-        },
-        "coverImage": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg"
-        },
-        "genres": [
-          "Adventure",
-          "Comedy",
-          "Mystery",
-          "Psychological"
         ]
       }
     },

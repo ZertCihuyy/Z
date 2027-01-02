@@ -1,5 +1,5 @@
 {
-  "last_update": "2/1/2027, 13.58.27",
+  "last_update": "2/1/2027, 21.20.01",
   "data": [
     {
       "id": 21,
@@ -104,23 +104,6 @@
       }
     },
     {
-      "id": 118123,
-      "title": {
-        "romaji": "Holo no Graffiti"
-      },
-      "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png"
-      },
-      "episodes": null,
-      "studios": {
-        "nodes": [
-          {
-            "name": "Cover Corp"
-          }
-        ]
-      }
-    },
-    {
       "id": 202503,
       "title": {
         "romaji": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru"
@@ -138,6 +121,43 @@
       }
     },
     {
+      "id": 118123,
+      "title": {
+        "romaji": "Holo no Graffiti"
+      },
+      "coverImage": {
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png"
+      },
+      "episodes": null,
+      "studios": {
+        "nodes": [
+          {
+            "name": "Cover Corp"
+          }
+        ]
+      }
+    },
+    {
+      "id": 219548,
+      "title": {
+        "romaji": "Spirit Circle"
+      },
+      "coverImage": {
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg"
+      },
+      "episodes": 18,
+      "studios": {
+        "nodes": [
+          {
+            "name": "EOTA"
+          },
+          {
+            "name": "NAGOMI"
+          }
+        ]
+      }
+    },
+    {
       "id": 140842,
       "title": {
         "romaji": "Chiikawa"
@@ -150,23 +170,6 @@
         "nodes": [
           {
             "name": "Doga Kobo"
-          }
-        ]
-      }
-    },
-    {
-      "id": 178868,
-      "title": {
-        "romaji": "Magic Knight Rayearth (2026)"
-      },
-      "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178868-mfp0HIHNJNAm.jpg"
-      },
-      "episodes": null,
-      "studios": {
-        "nodes": [
-          {
-            "name": "E&H Production"
           }
         ]
       }
