@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎬 Zert's Anime & Torrent Tracker
-![Update](https://img.shields.io/badge/Last_Sync-07.29.02_WIB-00ffff?style=for-the-badge&logo=github)
+![Update](https://img.shields.io/badge/Last_Sync-13.58.27_WIB-00ffff?style=for-the-badge&logo=github)
 
 **[ 🏠 Beranda ](README.md) • [ 🏆 Top 10 Anime ](TOP_ANIME.md) • [ 🌟 Ongoing Season ](ONGOING.md)**
 
@@ -27,21 +27,21 @@
 
 | Judul File | Ukuran | Link Download |
 | --- | :---: | :---: |
-| `[Erai-raws] Demons Crest - 10 [1080p AMZN WEBRip HEVC EAC3][MultiSu...` | **437.67 MB** | [🌐 Tosho](https://animetosho.net/view/715668) • [🐱 Nyaa](https://nekobt.to/torrents/16168918529806) |
-| `[Mehul] That Time I Got Reincarnated as a Slime - S00E02-E06 (OAD) ...` | **11332.87 MB** | [🌐 Tosho](https://animetosho.net/view/715666) • [🐱 Nyaa](https://nyaa.si/view/2203124) |
-| `[Chihiro] Slime Taoshite 300-nen Shiranai Uchi ni Level Max ni Natt...` | **1141.79 MB** | [🌐 Tosho](https://animetosho.net/view/715665) • [🐱 Nyaa](https://nyaa.si/view/2203123) |
-| `[Cryon] Cyberpunk: Edgerunners Season 1 (S01v2) (BD 1080p AV1 10-bi...` | **11236.95 MB** | [🌐 Tosho](https://animetosho.net/view/715664) • [🐱 Nyaa](https://nyaa.si/view/2203121) |
-| `[Cryon] Arknights Season 1-3 (S01v2 S02v2 S03v2) (BD 1080p AV1 10-b...` | **13395.99 MB** | [🌐 Tosho](https://animetosho.net/view/715663) • [🐱 Nyaa](https://nyaa.si/view/2203120) |
-| `[Gecko] Chiikawa - S01E40 (ちいかわ) [YTB.WEB-DL 1080P AVC, Opus M-AUD,...` | **10.40 MB** | [🌐 Tosho](https://animetosho.net/view/715662) • [🐱 Nyaa](https://nekobt.to/torrents/16166797456389) |
-| `[Cryooon] Wistoria: Wand and Sword Season 2 (S02v3) (BD Remux 1080p...` | **68978.28 MB** | [🌐 Tosho](https://animetosho.net/view/715661) • [🐱 Nyaa](https://nyaa.si/view/2203117) |
-| `[Anime Time] The Iceblade Sorcerer Shall Rule The World (Season 2 E...` | **6123.31 MB** | [🌐 Tosho](https://animetosho.net/view/715660) • [🐱 Nyaa](https://nyaa.si/view/2203116) |
-| `[CicakRumah] The Final-Boss Prince Is Somehow Obsessed with the Chu...` | **1008.58 MB** | [🌐 Tosho](https://animetosho.net/view/715658) • [🐱 Nyaa](https://nekobt.to/torrents/16165415879428) |
-| `[Subarachii] Onegai AiPri - 39 [WEB AMZN 1080p h264 AC3].mkv` | **1329.17 MB** | [🌐 Tosho](https://animetosho.net/view/715657) • [🐱 Nyaa](https://nekobt.to/torrents/16165365718281) |
-| `[Gecko] Chibi Godzilla Raids Again - S01E124 (ちびゴジラの逆襲; Chibi Godzi...` | **46.54 MB** | [🌐 Tosho](https://animetosho.net/view/715656) • [🐱 Nyaa](https://nekobt.to/torrents/16165054172419) |
-| `[Judas] Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni...` | **229.22 MB** | [🌐 Tosho](https://animetosho.net/view/715655) • [🐱 Nyaa](https://nyaa.si/view/2203111) |
-| `[Anime Time] The Iceblade Sorcerer Shall Rule The World (Season 1) ...` | **9442.15 MB** | [🌐 Tosho](https://animetosho.net/view/715652) • [🐱 Nyaa](https://nyaa.si/view/2203098) |
-| `[Anime Time] The Fragrant Flower Blooms With Dignity (Season 1) [BD...` | **10149.19 MB** | [🌐 Tosho](https://animetosho.net/view/715653) • [🐱 Nyaa](https://nyaa.si/view/2203097) |
-| `[ToonsHub] Welsh and Shedar S01E10 1080p NF WEB-DL DUAL AAC2.0 H.26...` | **854.90 MB** | [🌐 Tosho](https://animetosho.net/view/715651) • [🐱 Nyaa](https://nyaa.si/view/2203087) |
+| `[CicakRumah] Koupen-chan - S01E89 (コウペンちゃん) [AMZN.WEB-DL 1080P AVC,...` | **81.99 MB** | [🌐 Tosho](https://animetosho.net/view/715711) • [🐱 Nyaa](https://nyaa.si/view/2203219) |
+| `[Cryon] 86 EIGHTY-SIX Season 1 (S01v2) (BD 1080p AV1 10-bit Opus) [...` | **17038.35 MB** | [🌐 Tosho](https://animetosho.net/view/715709) • [🐱 Nyaa](https://nyaa.si/view/2203206) |
+| `[Beltraz] Wash It All Away (2026) - S01 (BD 1080p HEVC OPUS) | Kire...` | **5978.66 MB** | [🌐 Tosho](https://animetosho.net/view/715708) • [🐱 Nyaa](https://nekobt.to/torrents/16174373070088) |
+| `Magic Knight Rayearth (2026) S01E09 MULTi AD 1080p CR WEB-DL AAC2.0...` | **1462.62 MB** | [🌐 Tosho](https://animetosho.net/view/715707) • [🐱 Nyaa](https://nekobt.to/torrents/16174203963399) |
+| `[Cryon] Umamusume: Cinderella Gray Season 1 (S01v2) (BD 1080p AV1 1...` | **17596.41 MB** | [🌐 Tosho](https://animetosho.net/view/715701) • [🐱 Nyaa](https://nyaa.si/view/2203202) |
+| `Devils Crest S01E10 MULTi 1080p AMZN WEB-DL DDP2.0 H.265-Tsundere-R...` | **360.97 MB** | [🌐 Tosho](https://animetosho.net/view/715704) • [🐱 Nyaa](https://nekobt.to/torrents/16174187542016) |
+| `Devils Crest S01E10 MULTi 1080p AMZN WEB-DL DDP2.0 H.264-Tsundere-R...` | **800.11 MB** | [🌐 Tosho](https://animetosho.net/view/715703) • [🐱 Nyaa](https://nekobt.to/torrents/16174178966785) |
+| `Devils Crest S01E10 MULTi 1080p AMZN WEB-DL DDP2.0 AV1-Tsundere-Raw...` | **291.66 MB** | [🌐 Tosho](https://animetosho.net/view/715702) • [🐱 Nyaa](https://nekobt.to/torrents/16174161616396) |
+| `The Apothecary Diaries S03E11 MULTi AD 1080p CR WEB-DL AAC2.0 H.264...` | **969.79 MB** | [🌐 Tosho](https://animetosho.net/view/715699) • [🐱 Nyaa](https://nekobt.to/torrents/16174120989189) |
+| `The Final Boss Prince is Somehow Obsessed with the Chubby Villaines...` | **1000.50 MB** | [🌐 Tosho](https://animetosho.net/view/715698) • [🐱 Nyaa](https://nekobt.to/torrents/16174091161871) |
+| `[FSP] Douluo Dalu II - Soul Land 2 - 186 [1080p]` | **462.92 MB** | [🌐 Tosho](https://animetosho.net/view/715696) • [🐱 Nyaa](https://nyaa.si/view/2203193) |
+| `[Cryon] BanG Dream! Ave Mujica Season 1 (S01v2) (BD 1080p AV1 10-bi...` | **10903.28 MB** | [🌐 Tosho](https://animetosho.net/view/715695) • [🐱 Nyaa](https://nyaa.si/view/2203192) |
+| `[Cryon] Fate/strange Fake Season 1 + Special (S00v2 S01v2) (BD 1080...` | **14546.46 MB** | [🌐 Tosho](https://animetosho.net/view/715694) • [🐱 Nyaa](https://nyaa.si/view/2203191) |
+| `[LbE3L] BLACK TORCH S01 CR [1080p WEBRip AV1 Opus 2.0] [Multi-Audio...` | **6614.08 MB** | [🌐 Tosho](https://animetosho.net/view/715693) • [🐱 Nyaa](https://nekobt.to/torrents/16173347145996) |
+| `[LbE3L] Hanaori-san Still Wants to Fight in the Next Life S01 CR [1...` | **4083.22 MB** | [🌐 Tosho](https://animetosho.net/view/715692) • [🐱 Nyaa](https://nekobt.to/torrents/16173282252043) |
 
 ---
 <div align="center">
